@@ -30,6 +30,8 @@ waterbirds project.
   Observations metric and quality-rule contract.
 - [product_access_probe_003.md](product_access_probe_003.md): record of Goal
   003 public metadata and product-access checks.
+- [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
+  the frozen Birdata and EOD download.
 - [decision_memo_028_floodplain_hydrology.md](decision_memo_028_floodplain_hydrology.md):
   1987–2025 Water Observations for 17 floodplain breeding complexes.
 - [decision_memo_027_wetland_frame_hydrology.md](decision_memo_027_wetland_frame_hydrology.md):
