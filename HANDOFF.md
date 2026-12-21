@@ -8,9 +8,14 @@ Updated: 2026-12-21
 > GBIF: Birdata protocol surveys (primary), the EOD eBird copy (secondary) and
 > the 1983–2018 Australian Waterbird Surveys (validation). See
 > `docs/decision_memo_026_public_bird_data.md`. Sections below that describe
-> the project as awaiting an eBird request are historical. Current work:
-> widen the wetland set around aerial-survey wetlands and extend hydrology to
-> 1987–2024.
+> the project as awaiting an eBird request are historical. Done the same day:
+> a 355-wetland aerial-survey frame with 1987–2025 DEA Waterbodies hydrology
+> (Memo 027), and 17 floodplain breeding complexes with 1987–2025 Water
+> Observations metrics (Memo 028, run on Nectar). Validation now uses the
+> richer 1983–2019 figshare release of the aerial surveys. Next: assign
+> Birdata and eBird records from the frozen GBIF download
+> (`docs/gbif_downloads_026_manifest.json`) to wetlands, then build
+> checklist-level data for the observation model.
 
 This is the restart note for a fresh agent working directly in
 `/Users/bwbrook/papers/nomadic_waterbirds`. Start here rather than rebuilding
