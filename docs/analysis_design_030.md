@@ -1,6 +1,6 @@
 # Analysis Design 030: Aerial-Survey Reaction Norms, Citizen-Science Transfer Test
 
-Date: 2026-12-22. Status: draft for independent review. Supersedes the
+Date: 2026-12-22. Status: superseded by `analysis_design_031.md` after independent review. Supersedes the
 model-family and validation parts of `analysis_plan.md`.
 
 ## 1. Why the design changes
