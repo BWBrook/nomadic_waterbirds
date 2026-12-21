@@ -76,6 +76,18 @@ def monthly(d: pd.DataFrame) -> pd.DataFrame:
     g.index.name = "month"
     g[["n_scene", "n_valid"]] = g[["n_scene", "n_valid"]].fillna(0).astype(int)
     g.loc[g.n_valid == 0, ["prop_wet", "prop_wet_max"]] = np.nan
+    g = derive(g)
+    g["quality"] = np.select([g.n_valid >= 2, g.n_valid == 1], ["high", "minimum"], "missing")
+    return g.reset_index()
+
+
+def derive(g: pd.DataFrame) -> pd.DataFrame:
+    """Lag, run-length, novelty and drying metrics on a complete monthly index.
+
+    Shared by the Waterbodies route and the floodplain Water Observations
+    route (scripts/floodplain_hydrology_027.py). `g` needs a `prop_wet` column
+    that is NaN for unobserved months.
+    """
     p = g.prop_wet
     g["wet_prop_lag_1m"] = p.shift(1)
     g["wet_prop_lag_3m"] = p.shift(3)
@@ -102,8 +114,7 @@ def monthly(d: pd.DataFrame) -> pd.DataFrame:
     g["wetting_delta_1m"] = p - g.wet_prop_lag_1m
     g["drying_velocity_1m"] = g.wet_prop_lag_1m - p
     g["drying_velocity_3m"] = g.wet_prop_trailing_3m - p
-    g["quality"] = np.select([g.n_valid >= 2, g.n_valid == 1], ["high", "minimum"], "missing")
-    return g.reset_index()
+    return g
 
 
 def regional(m: pd.DataFrame, frame: pd.DataFrame) -> pd.DataFrame:

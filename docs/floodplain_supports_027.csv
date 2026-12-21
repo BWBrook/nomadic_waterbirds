@@ -1,0 +1,18 @@
+support_id,support_type,name,source,area_km2,geometry_sha256
+fp_macquarie,ramsar,The Macquarie Marshes,DCCEEW Ramsar Wetlands service REFCODE=337,193.04,0e242308efbcf433e11486abf0a13c6f351e9120f9de538be139171f66960c96
+fp_narran,ramsar,Narran Lake Nature Reserve,DCCEEW Ramsar Wetlands service REFCODE=1291,84.54,1cc9c56c09e11ac2f12129cbef89533090ed756e48c81a7ba44c96baba74bb66
+fp_gwydir,ramsar,Gwydir Wetlands: Gingham and Lower Gwydir (Big Leather) Watercourses,DCCEEW Ramsar Wetlands service REFCODE=993,8.42,ec10edd8e28dbfd39ab51dd100880116370b4f2c7e63e71f2487aa251858c8a1
+fp_kerang,ramsar,Kerang Wetlands,DCCEEW Ramsar Wetlands service REFCODE=265,97.93,d2a6b8919d68a1ff82299c5424982ff3f53908f1714c79f3f0b78c18e3afd5b1
+fp_currawinya,ramsar,Currawinya Lakes (Currawinya National Park),DCCEEW Ramsar Wetlands service REFCODE=791,1508.64,97a6f5a65f45163c48dc377c461d742ca105a56eedee299351315960c3edbfc6
+fp_barmah,ramsar,Barmah Forest,DCCEEW Ramsar Wetlands service REFCODE=262,293.05,0de88864e2c68a0cb6f83a5f58d9b835862387c7d12d2eaeeb7437120f37f2f8
+fp_central_murray_forests,ramsar,NSW Central Murray State Forests,DCCEEW Ramsar Wetlands service REFCODE=995,838.73,771d12cb3d195d80f010890681965a244cf2f2bb0a308d66fbb69bb82c5d5fab
+fp_paroo_river,ramsar,Paroo River Wetlands,DCCEEW Ramsar Wetlands service REFCODE=1716,1381.91,425d1be9c81119d50a956698f06906247badf84c5e091ed480f75ff2b58ab9de
+fp_coorong_lower_lakes,ramsar,"The Coorong, and Lakes Alexandrina and Albert Wetland",DCCEEW Ramsar Wetlands service REFCODE=321,1426.42,f0dc069a6f15402886b41be2d5124ffdbeeb612592d3068e6987abc928d19d7c
+fp_hattah,ramsar,Hattah-Kulkyne Lakes,DCCEEW Ramsar Wetlands service REFCODE=264,9.77,e0534a62a8f75d80c27231b9e42eb5b7d4ea398c8a7c0c00e03b752782dcef77
+fp_riverland,ramsar,Riverland,DCCEEW Ramsar Wetlands service REFCODE=377,306.65,f1f1dfc8949f4371b0372e9a38589d960983d4e04a4c8a1583c1c93f2a2935eb
+fp_fivebough,ramsar,Fivebough and Tuckerbil Swamps,DCCEEW Ramsar Wetlands service REFCODE=1224,6.2,12260934153110bc8f62d54d1d4b3e296d927b776785d33af0570fc1db68bda6
+fp_lowbidgee,aerial_footprint,Lowbidgee,hull of 97 aerial-survey points (3 outliers > 60 km dropped) from names (Lowbidgee; Lowbidgee Floodplain; Talpee Creek; Caira Cutting Floodplain; Pollen Creek; Nimming Creek; Waugorah Creek) + 3000 m,2081.12,dbefc3be5a13513d65484c5f94e763694f0491e2d0c0a723ecfd134069ab7211
+fp_booligal,aerial_footprint,Booligal,hull of 71 aerial-survey points (3 outliers > 60 km dropped) from names (Booligal; Booligal wetlands) + 3000 m,3410.98,4738969ce5a49e4095299846e66cac3f1b576467c4ed625224b858a5c917390d
+fp_lake_cowal,aerial_footprint,Lake Cowal,hull of 5 aerial-survey points (0 outliers > 60 km dropped) from names (Lake Cowal) + 3000 m,131.04,3995b1f4cb0f34dda560a5c878642115c1e34bca919360a93875e7bd07c6b491
+fp_lake_brewster,aerial_footprint,Lake Brewster,hull of 5 aerial-survey points (0 outliers > 60 km dropped) from names (Lake Brewster) + 3000 m,97.13,4c2c5e4c29b329326997a21957be9a5881d2e46d794d0b7ad16e2784c8b718dd
+fp_paroo_overflow,aerial_footprint,Paroo Overflow Lakes,hull of 14 aerial-survey points (0 outliers > 60 km dropped) from names (Paroo Overflow Lakes) + 3000 m,1414.01,b23c317d04877071e271b650cd70805c583ffcdb1adb5455c71ca3161d08bca9
