@@ -14,6 +14,10 @@
 # percent full (pf). Two independent measurements of current water reduce the
 # chance that lag terms soak up measurement error (docs/simulate_memory_032*.md).
 #
+# History terms are common to the guild. Species random slopes on refill and
+# drying gave singular fits with 4-10 species per guild, so species
+# heterogeneity is examined separately rather than in these models.
+#
 # Outputs: artifacts/models_033/<guild>_<model>.rds and a coefficient CSV.
 
 suppressPackageStartupMessages({
@@ -51,10 +55,9 @@ base <- "count ~ species + species:log_area + wetland_class + species:trend_regi
 forms <- list(
   static  = base,
   now     = paste(base, "+ species:(now_b + now_w + pf_w)"),
-  hist    = paste(base, "+ species:(now_b + now_w + pf_w) + refill + drying + filling + w7_12_w + w13_24_w",
-                  "+ (0 + refill + drying | species)"),
+  hist    = paste(base, "+ species:(now_b + now_w + pf_w) + refill + drying + filling + w7_12_w + w13_24_w"),
   histreg = paste(base, "+ species:(now_b + now_w + pf_w) + refill + drying + filling + w7_12_w + w13_24_w",
-                  "+ now_w:reg250 + reg250 + (0 + refill + drying | species)")
+                  "+ now_w:reg250 + reg250")
 )
 res <- list()
 for (m in models) {

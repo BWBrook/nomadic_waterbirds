@@ -21,11 +21,13 @@
     "total_records": 41410
   },
   "birds_floodplain": {
-    "dataset_count": 0,
-    "doi": null,
+    "citation": "GBIF.org (2026-12-21) GBIF Occurrence Download https://doi.org/10.15468/dl.vhg5e5",
+    "dataset_count": 2,
+    "doi": "10.15468/dl.vhg5e5",
     "format": "DWCA",
-    "gbif_size_bytes": 0,
+    "gbif_size_bytes": 287208376,
     "key": "0011730-261214114630708",
+    "local_path": "data/gbif/birds_floodplain_0011730-261214114630708.zip",
     "predicate": {
       "predicates": [
         {
@@ -112,7 +114,8 @@
       ],
       "type": "and"
     },
-    "status": "RUNNING",
+    "sha256": "a05d315c960b23a48ed35242f8dd108edce796c3ad9ce6766d62d3f6e13cf3fd",
+    "status": "SUCCEEDED",
     "submitted": "2026-12-21T20:06:45Z",
     "total_records": 1075795
   },
