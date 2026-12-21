@@ -30,6 +30,10 @@ waterbirds project.
   Observations metric and quality-rule contract.
 - [product_access_probe_003.md](product_access_probe_003.md): record of Goal
   003 public metadata and product-access checks.
+- [decision_memo_027_wetland_frame_hydrology.md](decision_memo_027_wetland_frame_hydrology.md):
+  wider aerial-survey wetland frame and 1987–2025 DEA Waterbodies hydrology.
+- [gbif_downloads_026_manifest.json](gbif_downloads_026_manifest.json): DOIs,
+  queries and checksums of every GBIF download.
 - [decision_memo_026_public_bird_data.md](decision_memo_026_public_bird_data.md):
   2026-12-21 decision to use only open public bird data (GBIF), superseding
   the eBird Basic Dataset request route.

@@ -1,0 +1,2007 @@
+{
+ "format": "DWCA",
+ "predicate": {
+  "type": "and",
+  "predicates": [
+   {
+    "type": "in",
+    "key": "DATASET_KEY",
+    "values": [
+     "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+     "4fa7b334-ce0d-4e88-aaae-2e0c138d049e"
+    ]
+   },
+   {
+    "type": "or",
+    "predicates": [
+     {
+      "type": "geoDistance",
+      "latitude": -20.5908,
+      "longitude": 139.54216,
+      "distance": "4.57km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.59184,
+      "longitude": 142.99721,
+      "distance": "1.65km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.60211,
+      "longitude": 143.08513,
+      "distance": "1.16km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.45604,
+      "longitude": 145.37234,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.48102,
+      "longitude": 145.72478,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.54562,
+      "longitude": 145.55994,
+      "distance": "1.67km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.39209,
+      "longitude": 148.47094,
+      "distance": "1.56km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.37249,
+      "longitude": 148.34081,
+      "distance": "6.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -20.48049,
+      "longitude": 147.30183,
+      "distance": "3.66km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.39438,
+      "longitude": 138.8113,
+      "distance": "1.62km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.61609,
+      "longitude": 138.87307,
+      "distance": "1.11km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.40632,
+      "longitude": 143.24965,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.43936,
+      "longitude": 143.40559,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.44356,
+      "longitude": 143.59765,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.53399,
+      "longitude": 144.35388,
+      "distance": "1.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.41572,
+      "longitude": 145.71712,
+      "distance": "3.90km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.51668,
+      "longitude": 145.35783,
+      "distance": "3.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.59056,
+      "longitude": 145.68633,
+      "distance": "3.42km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.50387,
+      "longitude": 146.94111,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.56621,
+      "longitude": 146.56824,
+      "distance": "1.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.60583,
+      "longitude": 146.70936,
+      "distance": "1.22km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.41477,
+      "longitude": 148.65114,
+      "distance": "1.27km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.45305,
+      "longitude": 148.52217,
+      "distance": "1.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.42677,
+      "longitude": 148.95335,
+      "distance": "1.38km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -22.42112,
+      "longitude": 149.53214,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.44293,
+      "longitude": 139.34924,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.45019,
+      "longitude": 139.52502,
+      "distance": "1.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.48361,
+      "longitude": 138.65793,
+      "distance": "5.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.43348,
+      "longitude": 140.77983,
+      "distance": "1.59km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.58215,
+      "longitude": 138.6412,
+      "distance": "6.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.5886,
+      "longitude": 141.82968,
+      "distance": "1.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.41104,
+      "longitude": 149.41853,
+      "distance": "1.30km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.55005,
+      "longitude": 148.37184,
+      "distance": "2.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.56497,
+      "longitude": 150.03132,
+      "distance": "1.45km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.56781,
+      "longitude": 150.06793,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.61408,
+      "longitude": 149.79357,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.61859,
+      "longitude": 149.94283,
+      "distance": "1.91km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.52483,
+      "longitude": 151.98076,
+      "distance": "1.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.57103,
+      "longitude": 152.0274,
+      "distance": "1.30km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.61903,
+      "longitude": 152.09628,
+      "distance": "1.16km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -24.62296,
+      "longitude": 152.10379,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.42524,
+      "longitude": 140.2675,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.40155,
+      "longitude": 139.46218,
+      "distance": "7.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.47175,
+      "longitude": 140.19346,
+      "distance": "1.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.52592,
+      "longitude": 139.29053,
+      "distance": "2.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.47716,
+      "longitude": 141.70056,
+      "distance": "1.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.57768,
+      "longitude": 140.19985,
+      "distance": "1.97km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.60568,
+      "longitude": 140.06785,
+      "distance": "1.55km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.50458,
+      "longitude": 144.32716,
+      "distance": "1.36km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.58411,
+      "longitude": 143.94671,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.55478,
+      "longitude": 144.30968,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.58565,
+      "longitude": 144.30771,
+      "distance": "1.43km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.44975,
+      "longitude": 146.22816,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.49311,
+      "longitude": 146.03694,
+      "distance": "1.11km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.4855,
+      "longitude": 146.09936,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.50549,
+      "longitude": 146.32845,
+      "distance": "1.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.46585,
+      "longitude": 147.93525,
+      "distance": "1.74km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.6147,
+      "longitude": 147.55224,
+      "distance": "1.07km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.56018,
+      "longitude": 148.64109,
+      "distance": "1.09km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.59651,
+      "longitude": 148.78704,
+      "distance": "1.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.59708,
+      "longitude": 148.80949,
+      "distance": "1.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.4134,
+      "longitude": 151.82622,
+      "distance": "1.97km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.44337,
+      "longitude": 151.74799,
+      "distance": "2.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.36041,
+      "longitude": 152.01243,
+      "distance": "4.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -26.56925,
+      "longitude": 152.91924,
+      "distance": "1.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.30148,
+      "longitude": 139.17219,
+      "distance": "4.54km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.38246,
+      "longitude": 139.29634,
+      "distance": "6.62km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.58294,
+      "longitude": 138.55171,
+      "distance": "3.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.44242,
+      "longitude": 143.90788,
+      "distance": "1.69km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.49857,
+      "longitude": 144.1892,
+      "distance": "1.19km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.56528,
+      "longitude": 143.91801,
+      "distance": "1.71km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.54139,
+      "longitude": 144.33001,
+      "distance": "1.41km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.58097,
+      "longitude": 143.95842,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.50042,
+      "longitude": 144.98947,
+      "distance": "1.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.52731,
+      "longitude": 145.07866,
+      "distance": "1.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.49131,
+      "longitude": 146.26695,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.44054,
+      "longitude": 146.74206,
+      "distance": "1.54km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.70323,
+      "longitude": 144.23195,
+      "distance": "6.93km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.73074,
+      "longitude": 144.32785,
+      "distance": "6.69km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.59141,
+      "longitude": 148.90808,
+      "distance": "2.61km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.53165,
+      "longitude": 149.86302,
+      "distance": "1.45km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.43675,
+      "longitude": 151.19085,
+      "distance": "1.22km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.60525,
+      "longitude": 149.94439,
+      "distance": "1.56km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.57494,
+      "longitude": 150.41171,
+      "distance": "1.46km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.58204,
+      "longitude": 150.4149,
+      "distance": "1.69km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.43931,
+      "longitude": 151.23378,
+      "distance": "4.41km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -28.62271,
+      "longitude": 150.16788,
+      "distance": "1.83km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -29.30452,
+      "longitude": 149.50297,
+      "distance": "1.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -29.32682,
+      "longitude": 149.81047,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -29.53992,
+      "longitude": 149.6755,
+      "distance": "1.46km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -29.57764,
+      "longitude": 149.49617,
+      "distance": "1.59km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.41984,
+      "longitude": 141.7389,
+      "distance": "1.70km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.45722,
+      "longitude": 141.61555,
+      "distance": "2.49km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.52024,
+      "longitude": 141.80417,
+      "distance": "1.63km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.55836,
+      "longitude": 141.40158,
+      "distance": "1.67km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.58718,
+      "longitude": 141.38406,
+      "distance": "1.43km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.4432,
+      "longitude": 143.75282,
+      "distance": "3.50km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.6041,
+      "longitude": 143.94992,
+      "distance": "2.36km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.57317,
+      "longitude": 143.75714,
+      "distance": "5.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.53274,
+      "longitude": 143.83088,
+      "distance": "5.61km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.61963,
+      "longitude": 144.04624,
+      "distance": "2.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.54543,
+      "longitude": 144.9769,
+      "distance": "1.67km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.64538,
+      "longitude": 143.96097,
+      "distance": "2.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.69237,
+      "longitude": 143.69952,
+      "distance": "3.36km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.72763,
+      "longitude": 143.65445,
+      "distance": "6.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.44058,
+      "longitude": 148.2123,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.58034,
+      "longitude": 147.1971,
+      "distance": "1.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.43982,
+      "longitude": 148.62241,
+      "distance": "1.29km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.44637,
+      "longitude": 148.63437,
+      "distance": "1.17km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.79623,
+      "longitude": 143.5957,
+      "distance": "8.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.37091,
+      "longitude": 149.62469,
+      "distance": "1.21km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.58077,
+      "longitude": 147.85768,
+      "distance": "1.14km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.42861,
+      "longitude": 151.59911,
+      "distance": "1.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -30.53197,
+      "longitude": 150.69271,
+      "distance": "4.68km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.1793,
+      "longitude": 142.63761,
+      "distance": "3.92km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.25702,
+      "longitude": 142.38984,
+      "distance": "2.90km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.27274,
+      "longitude": 142.54121,
+      "distance": "4.98km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.27903,
+      "longitude": 142.61318,
+      "distance": "4.97km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.38682,
+      "longitude": 142.25659,
+      "distance": "3.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.34221,
+      "longitude": 142.32822,
+      "distance": "11.65km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.41243,
+      "longitude": 142.26175,
+      "distance": "3.40km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.45484,
+      "longitude": 142.33168,
+      "distance": "3.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.52073,
+      "longitude": 142.09881,
+      "distance": "1.98km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.47162,
+      "longitude": 142.22759,
+      "distance": "9.28km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.52127,
+      "longitude": 141.98059,
+      "distance": "4.43km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.58043,
+      "longitude": 142.21318,
+      "distance": "2.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.50488,
+      "longitude": 143.36792,
+      "distance": "5.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.58583,
+      "longitude": 143.35764,
+      "distance": "3.35km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.66883,
+      "longitude": 142.18089,
+      "distance": "5.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.53163,
+      "longitude": 144.81019,
+      "distance": "1.31km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.55127,
+      "longitude": 144.69546,
+      "distance": "1.14km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.54597,
+      "longitude": 144.79501,
+      "distance": "1.52km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.49005,
+      "longitude": 145.6096,
+      "distance": "1.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.51196,
+      "longitude": 145.73158,
+      "distance": "1.21km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.3907,
+      "longitude": 150.93939,
+      "distance": "1.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.3708,
+      "longitude": 150.98899,
+      "distance": "3.82km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.68121,
+      "longitude": 149.17424,
+      "distance": "8.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -32.457,
+      "longitude": 152.35007,
+      "distance": "9.54km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.25085,
+      "longitude": 147.0557,
+      "distance": "3.04km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.95668,
+      "longitude": 140.94395,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.92039,
+      "longitude": 140.94363,
+      "distance": "4.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.96923,
+      "longitude": 140.92626,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.98917,
+      "longitude": 141.01538,
+      "distance": "1.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.00576,
+      "longitude": 141.04418,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.05068,
+      "longitude": 140.80893,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.08363,
+      "longitude": 140.72572,
+      "distance": "1.95km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.09716,
+      "longitude": 141.2866,
+      "distance": "1.49km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.11146,
+      "longitude": 141.80871,
+      "distance": "1.38km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.11445,
+      "longitude": 141.90415,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.11805,
+      "longitude": 141.8305,
+      "distance": "1.52km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.20482,
+      "longitude": 140.78129,
+      "distance": "2.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.59077,
+      "longitude": 147.43379,
+      "distance": "12.07km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.29337,
+      "longitude": 140.58043,
+      "distance": "1.47km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.05398,
+      "longitude": 144.65979,
+      "distance": "2.97km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.36585,
+      "longitude": 140.43863,
+      "distance": "1.56km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.42997,
+      "longitude": 140.56813,
+      "distance": "1.47km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.38332,
+      "longitude": 142.29467,
+      "distance": "2.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.40306,
+      "longitude": 142.30868,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.4352,
+      "longitude": 142.31105,
+      "distance": "1.59km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.4573,
+      "longitude": 142.32864,
+      "distance": "1.22km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.35455,
+      "longitude": 143.70032,
+      "distance": "2.86km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.471,
+      "longitude": 142.33812,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.47845,
+      "longitude": 142.33411,
+      "distance": "1.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.38635,
+      "longitude": 143.65268,
+      "distance": "1.98km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.4212,
+      "longitude": 143.76149,
+      "distance": "2.00km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.53125,
+      "longitude": 142.8418,
+      "distance": "3.36km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.48155,
+      "longitude": 143.58113,
+      "distance": "2.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.53885,
+      "longitude": 142.88015,
+      "distance": "3.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.55099,
+      "longitude": 142.90127,
+      "distance": "1.45km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.48837,
+      "longitude": 143.72926,
+      "distance": "1.91km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.42544,
+      "longitude": 145.13411,
+      "distance": "1.74km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.49055,
+      "longitude": 144.81775,
+      "distance": "1.16km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.56506,
+      "longitude": 143.72105,
+      "distance": "3.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.58326,
+      "longitude": 143.91394,
+      "distance": "1.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.59605,
+      "longitude": 143.78644,
+      "distance": "2.69km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.70353,
+      "longitude": 142.3551,
+      "distance": "2.86km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.61198,
+      "longitude": 143.88467,
+      "distance": "2.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.73789,
+      "longitude": 142.37938,
+      "distance": "1.88km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.7579,
+      "longitude": 142.3611,
+      "distance": "1.83km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.72435,
+      "longitude": 143.6005,
+      "distance": "4.16km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.42073,
+      "longitude": 147.53474,
+      "distance": "1.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.52975,
+      "longitude": 146.43199,
+      "distance": "2.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.61218,
+      "longitude": 146.48609,
+      "distance": "1.53km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.57494,
+      "longitude": 147.00814,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.65703,
+      "longitude": 146.5962,
+      "distance": "4.27km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.46159,
+      "longitude": 149.51817,
+      "distance": "1.22km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.36866,
+      "longitude": 150.77202,
+      "distance": "3.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.41183,
+      "longitude": 150.67722,
+      "distance": "3.46km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.52844,
+      "longitude": 150.40295,
+      "distance": "1.44km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.48953,
+      "longitude": 150.89914,
+      "distance": "1.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.64205,
+      "longitude": 150.49819,
+      "distance": "2.85km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.61955,
+      "longitude": 150.83485,
+      "distance": "1.38km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.34438,
+      "longitude": 142.82901,
+      "distance": "11.21km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.51407,
+      "longitude": 143.75267,
+      "distance": "3.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.58031,
+      "longitude": 143.77295,
+      "distance": "3.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.61027,
+      "longitude": 143.7878,
+      "distance": "2.28km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.60273,
+      "longitude": 143.82268,
+      "distance": "3.07km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.64047,
+      "longitude": 143.77211,
+      "distance": "3.07km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.64415,
+      "longitude": 143.86839,
+      "distance": "2.27km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.65484,
+      "longitude": 143.80307,
+      "distance": "2.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.65042,
+      "longitude": 143.73808,
+      "distance": "3.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.67888,
+      "longitude": 143.88017,
+      "distance": "2.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.69763,
+      "longitude": 143.82093,
+      "distance": "1.81km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.69392,
+      "longitude": 143.74202,
+      "distance": "2.92km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.72627,
+      "longitude": 143.66684,
+      "distance": "1.78km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.83151,
+      "longitude": 145.09869,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.85062,
+      "longitude": 144.95792,
+      "distance": "1.06km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.83641,
+      "longitude": 145.12686,
+      "distance": "2.74km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.88223,
+      "longitude": 145.03805,
+      "distance": "2.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.0473,
+      "longitude": 141.90574,
+      "distance": "10.84km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.90643,
+      "longitude": 144.96157,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.93932,
+      "longitude": 144.93244,
+      "distance": "3.43km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.9348,
+      "longitude": 144.97312,
+      "distance": "3.47km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.37746,
+      "longitude": 139.76421,
+      "distance": "2.71km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.38726,
+      "longitude": 139.83739,
+      "distance": "2.70km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.42857,
+      "longitude": 139.78854,
+      "distance": "1.72km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.45494,
+      "longitude": 139.79907,
+      "distance": "2.01km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4033,
+      "longitude": 140.93835,
+      "distance": "1.31km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.46463,
+      "longitude": 139.92434,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.49116,
+      "longitude": 139.81655,
+      "distance": "2.40km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.38635,
+      "longitude": 141.95002,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.24685,
+      "longitude": 142.96774,
+      "distance": "8.52km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4189,
+      "longitude": 141.45951,
+      "distance": "1.28km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.42812,
+      "longitude": 141.40934,
+      "distance": "1.60km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.50915,
+      "longitude": 139.98482,
+      "distance": "1.62km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.42775,
+      "longitude": 141.55726,
+      "distance": "1.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4071,
+      "longitude": 141.9418,
+      "distance": "1.27km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.40607,
+      "longitude": 141.95555,
+      "distance": "1.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.37086,
+      "longitude": 142.93198,
+      "distance": "1.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53137,
+      "longitude": 139.83031,
+      "distance": "2.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.37723,
+      "longitude": 142.92072,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.41242,
+      "longitude": 142.91588,
+      "distance": "1.30km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.61615,
+      "longitude": 139.85947,
+      "distance": "2.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.44826,
+      "longitude": 143.07414,
+      "distance": "1.22km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4582,
+      "longitude": 143.00627,
+      "distance": "1.56km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.36389,
+      "longitude": 144.29551,
+      "distance": "1.40km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.36201,
+      "longitude": 144.33208,
+      "distance": "1.29km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.45744,
+      "longitude": 143.06359,
+      "distance": "1.62km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.46581,
+      "longitude": 143.01045,
+      "distance": "1.57km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.46024,
+      "longitude": 143.03237,
+      "distance": "2.11km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53642,
+      "longitude": 142.0295,
+      "distance": "1.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.46629,
+      "longitude": 143.06079,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.38774,
+      "longitude": 144.3089,
+      "distance": "2.05km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.57751,
+      "longitude": 141.97825,
+      "distance": "1.35km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.5157,
+      "longitude": 142.93929,
+      "distance": "2.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.60132,
+      "longitude": 141.94868,
+      "distance": "1.28km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53965,
+      "longitude": 142.92653,
+      "distance": "1.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.5465,
+      "longitude": 142.91835,
+      "distance": "1.28km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.6145,
+      "longitude": 141.96296,
+      "distance": "1.45km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.61642,
+      "longitude": 141.92712,
+      "distance": "1.19km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.55099,
+      "longitude": 142.92434,
+      "distance": "1.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.54334,
+      "longitude": 143.08671,
+      "distance": "1.30km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.61672,
+      "longitude": 142.02483,
+      "distance": "1.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.58062,
+      "longitude": 142.91266,
+      "distance": "1.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.62144,
+      "longitude": 142.46366,
+      "distance": "1.35km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.45584,
+      "longitude": 144.81473,
+      "distance": "1.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.43538,
+      "longitude": 144.83292,
+      "distance": "3.41km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.58693,
+      "longitude": 143.20963,
+      "distance": "1.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.43135,
+      "longitude": 145.35137,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4747,
+      "longitude": 144.83657,
+      "distance": "1.89km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.47793,
+      "longitude": 144.87967,
+      "distance": "1.62km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.49218,
+      "longitude": 144.96882,
+      "distance": "1.50km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.50227,
+      "longitude": 144.90324,
+      "distance": "1.46km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.4779,
+      "longitude": 145.23439,
+      "distance": "1.85km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.51919,
+      "longitude": 144.85581,
+      "distance": "1.93km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.51806,
+      "longitude": 144.97104,
+      "distance": "1.43km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.36761,
+      "longitude": 146.74058,
+      "distance": "1.39km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.52414,
+      "longitude": 144.89729,
+      "distance": "2.00km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.49828,
+      "longitude": 144.80911,
+      "distance": "4.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.45585,
+      "longitude": 146.09098,
+      "distance": "8.19km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53289,
+      "longitude": 145.85009,
+      "distance": "1.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.52312,
+      "longitude": 145.98436,
+      "distance": "1.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.55512,
+      "longitude": 145.09715,
+      "distance": "7.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.56128,
+      "longitude": 145.89097,
+      "distance": "1.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.37716,
+      "longitude": 148.78604,
+      "distance": "1.45km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.37155,
+      "longitude": 149.04503,
+      "distance": "1.21km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53362,
+      "longitude": 147.4738,
+      "distance": "1.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.3729,
+      "longitude": 148.6252,
+      "distance": "5.40km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.39036,
+      "longitude": 149.05819,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.41034,
+      "longitude": 149.11542,
+      "distance": "1.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.44406,
+      "longitude": 148.94753,
+      "distance": "1.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.45211,
+      "longitude": 148.94717,
+      "distance": "1.52km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.52533,
+      "longitude": 148.58691,
+      "distance": "1.47km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53407,
+      "longitude": 148.99466,
+      "distance": "1.15km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.51521,
+      "longitude": 149.23856,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.51444,
+      "longitude": 149.28077,
+      "distance": "1.10km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53191,
+      "longitude": 149.13925,
+      "distance": "1.42km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.54782,
+      "longitude": 148.99776,
+      "distance": "1.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.53874,
+      "longitude": 149.11941,
+      "distance": "1.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.56003,
+      "longitude": 149.07689,
+      "distance": "1.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.56067,
+      "longitude": 149.09756,
+      "distance": "1.17km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.48419,
+      "longitude": 149.72764,
+      "distance": "1.75km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.59895,
+      "longitude": 147.58994,
+      "distance": "6.87km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.6183,
+      "longitude": 149.04962,
+      "distance": "1.96km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -36.54134,
+      "longitude": 150.04972,
+      "distance": "1.34km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.37601,
+      "longitude": 142.16662,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.38997,
+      "longitude": 142.47784,
+      "distance": "1.40km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.43197,
+      "longitude": 142.59757,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.38756,
+      "longitude": 144.16811,
+      "distance": "1.08km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.41009,
+      "longitude": 144.18863,
+      "distance": "1.24km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.46529,
+      "longitude": 143.68954,
+      "distance": "1.13km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.54199,
+      "longitude": 143.71596,
+      "distance": "1.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.61271,
+      "longitude": 142.98535,
+      "distance": "1.17km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.3965,
+      "longitude": 145.81357,
+      "distance": "1.21km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.40775,
+      "longitude": 145.90805,
+      "distance": "1.23km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.4548,
+      "longitude": 145.44602,
+      "distance": "1.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.46747,
+      "longitude": 145.27804,
+      "distance": "1.46km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.48083,
+      "longitude": 145.15962,
+      "distance": "1.12km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.6027,
+      "longitude": 143.65302,
+      "distance": "1.35km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.50132,
+      "longitude": 145.17456,
+      "distance": "1.37km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.50495,
+      "longitude": 145.1602,
+      "distance": "1.39km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.50162,
+      "longitude": 145.23478,
+      "distance": "1.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.48719,
+      "longitude": 145.44481,
+      "distance": "1.09km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.51242,
+      "longitude": 145.33979,
+      "distance": "1.20km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.40009,
+      "longitude": 147.14758,
+      "distance": "1.84km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.41399,
+      "longitude": 147.13321,
+      "distance": "1.64km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.50558,
+      "longitude": 147.02486,
+      "distance": "1.41km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.4952,
+      "longitude": 147.00742,
+      "distance": "3.69km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -38.60762,
+      "longitude": 146.72803,
+      "distance": "1.32km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.96154,
+      "longitude": 140.93206,
+      "distance": "1.48km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -33.98875,
+      "longitude": 140.86408,
+      "distance": "1.74km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.06448,
+      "longitude": 141.13464,
+      "distance": "3.33km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.09157,
+      "longitude": 141.77057,
+      "distance": "1.73km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.18274,
+      "longitude": 140.77362,
+      "distance": "1.51km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.13088,
+      "longitude": 141.65094,
+      "distance": "3.25km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.2456,
+      "longitude": 140.36743,
+      "distance": "3.26km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.14701,
+      "longitude": 141.42016,
+      "distance": "3.90km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.30252,
+      "longitude": 140.67132,
+      "distance": "2.76km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -34.40743,
+      "longitude": 140.44979,
+      "distance": "1.88km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.62163,
+      "longitude": 139.28307,
+      "distance": "12.18km"
+     },
+     {
+      "type": "geoDistance",
+      "latitude": -35.48052,
+      "longitude": 139.13787,
+      "distance": "24.26km"
+     }
+    ]
+   }
+  ]
+ }
+}

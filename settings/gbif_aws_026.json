@@ -1,0 +1,6 @@
+{
+  "format": "DWCA",
+  "predicate": {"type": "in", "key": "DATASET_KEY", "values": [
+    "dc269b2f-de33-4c46-9b42-1954d723de0d",
+    "0a6a9256-73be-4f7c-83af-a29db0a222c6"]}
+}
