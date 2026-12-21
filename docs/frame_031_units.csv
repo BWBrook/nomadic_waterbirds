@@ -1,0 +1,225 @@
+uid,names,aws_ids,n_aws_ids,aws_area_ha,wb_area_m2,lat,lon,rho_wetness,wetland_class,band
+r17rww4xd_v3,Granites Lagoon,1187,1,390.0,2224800.0,-36.61694,139.8592,0.31,coastal,2
+r1e2jvtm6_v3,Old Main Road L,1186,1,297.0,3196800.0,-36.52195,139.8272,0.108,natural,2
+r1e2msgrd_v3,Evondale Lagoon,1185,1,285.0,2727900.0,-36.49472,139.8164,0.51,coastal,2
+r1e2t5wdd_v3,Evondale Lagoon,1184,1,152.0,1438200.0,-36.45611,139.7975,0.268,coastal,2
+r1e2ubqum_v3,Coolatoo Lagoon,1183,1,140.0,722700.0,-36.43139,139.7894,0.385,coastal,2
+r1e2ypfkz_v3,Tilleys Swamp N,1188,1,1375.0,4024800.0,-36.38222,139.8403,0.683,natural,2
+r1e3h3tjy_v3,Coolatoo Lagoon N,1182,1,320.0,4067100.0,-36.37695,139.7625,0.556,coastal,2
+r1e833tyf_v3,Smith Swamp,1192,1,154.0,535500.0,-36.50083,139.995,0.755,natural,2
+r1gu7zbk3_v3,Spectacle Lakes,2768,1,46.79999924,440100.0,-34.36666,140.4344,0.672,natural,3
+r1guk026m_v3,Pyap Lagoon,2769,1,60.0,1078200.0,-34.4075,140.4558,0.373,coastal,3
+r1gunsnwf_v3,Horseshoe Lagoo,2770,1,60.0,305100.0,-34.43056,140.5644,0.491,natural,3
+r1jjejfed_v3,Goose Lagoon,1,1,14.0,78300.0,-38.37639,142.1619,0.565,coastal,1
+r1jmd5m4q_v3,Lady Bay Lagoon,6,1,16.0,225900.0,-38.39083,142.4742,0.261,coastal,1
+r1kztwhjv_v3,"Salt Lake, W of Wimmera",1271,1,7.0,49500.0,-36.61417,141.9281,0.346,saline,2
+r1kzwqw30_v3,Wimmera Swamp,1273,1,54.0,277200.0,-36.61611,141.9617,0.652,natural,2
+r1kzxy5k6_v3,Wimmera Swamp E,1277,1,30.0,164700.0,-36.61778,142.0231,0.698,natural,2
+r1kzy0gvu_v3,Wimmera Lagoon,1269,1,43.0,109800.0,-36.60278,141.9475,0.667,coastal,2
+r1kzyv32t_v3,Ellis Crossing Swamp S,1267,1,120.0,171900.0,-36.58445,141.9695,0.847,natural,2
+r1mr9v6bg_v3,Lake Marma,1282,1,10.0,174600.0,-36.62222,142.4622,0.355,natural,2
+r1mxuh9yd_v3,Traynors Lagoon,1310,1,99.0,189900.0,-36.58445,142.9169,0.723,coastal,2
+r1mzfgd1f_v3,St Arnaud Reservoir,1315,1,5.0,149400.0,-36.57833,143.2017,0.165,reservoir_dam,2
+r1nhwrdu8_v3,West Barwon Reservoir,40,1,220.0,734400.0,-38.54222,143.7164,0.68,reservoir_dam,1
+r1njjtxe9_v3,Gerangamete Flats Dam,34,1,12.0,25200.0,-38.46667,143.6933,0.696,reservoir_dam,1
+r1nt3pdvn_v3,Coal Mine Lagoon,49,1,5.0,82800.0,-38.41167,144.185,0.3,reservoir_dam,1
+r1nt8eu02_v3,Coal Mine Lagoon,50,1,5.0,9000.0,-38.39083,144.1661,0.06,reservoir_dam,1
+r1phznqkm_v3,Phelan Bluff Lagoon West,55,1,5.0,208800.0,-38.50667,145.1567,0.546,coastal,1
+r1pjp4y10_v3,Black Hill Lagoon,56,1,10.0,21600.0,-38.4825,145.157,0.383,coastal,1
+r1pkbyuxz_v3,Racing Circuit,57,1,15.0,46800.0,-38.50167,145.2333,0.137,natural,1
+r1pm1vhnz_v3,Rhyll Swamp,58,1,50.0,293400.0,-38.47333,145.2856,0.461,natural,1
+r1s0zhupm_v3,Choopawhip Lagoon,1230,1,21.0,130500.0,-36.40583,140.9358,0.64,coastal,2
+r1s8cb7nu_v3,Merwyn Swamp,1243,1,97.0,495900.0,-36.43,141.407,0.837,natural,2
+r1s8ffpst_v3,Lake Lawloit,1245,1,49.0,107100.0,-36.42083,141.4572,0.931,natural,2
+r1s8v0wc5_v3,Kinimakatka Swamp,1247,1,75.0,84600.0,-36.43167,141.5522,0.881,natural,2
+r1sbpuwxz_v3,Reedy Swamp,1265,1,42.0,368100.0,-36.53667,142.0275,0.784,natural,2
+r1scn0hf5_v3,Gerang Gerung Swamp,1254,1,60.0,143100.0,-36.38417,141.9503,0.603,natural,2
+r1t8h4vvq_v3,Avon Plains Central Lagoon,1308,1,9.0,110700.0,-36.54833,142.9158,0.616,coastal,2
+r1t8h6474_v3,Avon Plains S Lagoon,1309,1,24.0,188100.0,-36.55278,142.9244,0.745,coastal,2
+r1t8hk5vj_v3,Avon Plains N Lagoon,1307,1,34.0,363600.0,-36.54139,142.9242,0.795,coastal,2
+r1t8k8t0x_v3,Lake Batyo Caty,1304,1,216.0,1850400.0,-36.51861,142.9375,0.58,natural,2
+r1t8u5k4m_v3,Laen East Lagoon S,1291,1,10.0,129600.0,-36.41306,142.9125,0.17,coastal,2
+r1t8w3953_v3,Lake Kimbolton SW,1300,1,69.0,460800.0,-36.46806,143.0061,0.742,natural,2
+r1t8w4vzx_v3,Lake Kimbolton,1301,1,10.0,437400.0,-36.46111,143.0058,0.815,natural,2
+r1t8wf8gz_v3,Lake Kimbolton (Lake Cope Cope),1299,1,202.0,1731600.0,-36.46083,143.0308,0.587,natural,2
+r1t8x3t8w_v3,Lake Nurrumbeet,1294,1,105.0,318600.0,-36.46695,143.0592,0.853,natural,2
+r1t8xsz3t_v3,Lake Goassy N,1296,1,20.0,70200.0,-36.45111,143.0725,0.828,natural,2
+r1t9h1xxq_v3,Laen East Lagoon,1288,1,10.0,151200.0,-36.37917,142.9203,0.165,coastal,2
+r1t9h6zuk_v3,Laen East Lagoon,1289,1,5.0,46800.0,-36.37222,142.9283,0.341,coastal,2
+r1tb052xd_v3,St Arnaud Water Reservoir,1313,1,20.0,122400.0,-36.54556,143.0833,0.836,reservoir_dam,2
+r1v5ygks9_v3,Police Bend S,2805,1,12.0,14400.0,-34.47805,142.3339,0.88,natural,3
+r1v5yuxry_v3,Nangiloc N,2804,1,3.0,29700.0,-34.47111,142.3392,0.742,natural,3
+r1v5yz0xc_v3,Spence Bend S,2803,1,5.0,66600.0,-34.45778,142.328,0.501,natural,3
+r1ve7y1tc_v3,Lake Benanee East,2816,1,31.0,281700.0,-34.55167,142.8989,0.77,natural,3
+r1vee26ht_v3,Lake Benanee,2815,1,790.0,7833600.0,-34.54083,142.8797,0.139,natural,3
+r1vhmuxyd_v3,Karadoc Swamp,2789,1,1266.0,4173300.0,-34.38,142.3,0.654,natural,3
+r1vhn77b2_v3,Old Dry Lake,2802,1,110.0,480600.0,-34.43778,142.3086,0.619,natural,3
+r1w95s0v1_v3,Tang Tang Swamp,1330,1,35.0,218700.0,-36.36611,144.2942,0.87,natural,2
+r1w9hk7rv_v3,Winghee Swamp,1333,1,21.0,119700.0,-36.36204,144.3323,0.009,natural,2
+r1wbr5wy0_v3,Lake Cooper,1349,1,1060.0,14744700.0,-36.49389,144.8089,0.824,natural,2
+r1wbrzfz8_v3,Horseshoe Lake,1351,1,169.0,1098000.0,-36.47639,144.84,0.884,natural,2
+r1wbx76v7_v3,South Fresh Lake,1348,1,33.0,366300.0,-36.45806,144.8125,0.892,natural,2
+r1wbxz0he_v3,Greens Lake N; Greens Lake S,1344;1346,2,420.0,8125199.999999999,-36.439305000000004,144.8354,0.2655,natural,2
+r1x00rbu3_v3,Lake Stewart,1353,1,81.0,1196099.9999999998,-36.51972,144.8556,0.321,natural,2
+r1x01nyzx_v3,One Tree Swamp,1355,1,589.0,1409400.0,-36.53167,144.8942,0.823,natural,2
+r1x02z6ht_v3,Wallenjoe Swamp,1374,1,314.0,530100.0,-36.47667,144.88,0.874,natural,2
+r1x036gqf_v3,Two Tree Swamp,1356,1,63.0,292500.0,-36.50472,144.9061,0.699,natural,2
+r1x06bhdy_v3,Moora Park Swamp SE,1362,1,31.0,254700.0,-36.52167,144.97,0.631,natural,2
+r1x0jc2e0_v3,Waranga Basin,1376,1,5285.0,56695500.0,-36.54861,145.1006,0.67,reservoir_dam,2
+r1x22zkky_v3,,1381,1,37.5,1009800.0,-36.47917,145.2375,0.069,natural,2
+r1x2excsh_v3,,1378,1,5.555555556,33300.0,-36.43389,145.3522,0.391,natural,2
+r1x8nvku9_v3,Morphett Swamp,1391,1,10.0,164700.0,-36.53333,145.85,0.56,natural,2
+r1x8pb4x4_v3,Morphett Swamp SE,1390,1,5.0,15300.0,-36.55833,145.8833,0.034,natural,2
+r1xbs7kjq_v3,Lake Mokoan,1403,1,2641.0,72152100.0,-36.47445,146.0622,0.908,reservoir_dam,2
+r1y5g6bde_v3,Paika Lake,2828,1,300.0,4257000.0,-34.485,143.5806,0.665,natural,3
+r1y5pvyp6_v3,"Swamp, SE of Lake Tala",2872,1,541.0,3971700.0,-34.60695,143.7808,0.601,natural,3
+r1y5y9s6y_v3,Breer Swamp,2851,1,250.0,1163700.0,-34.49083,143.7278,0.848,natural,3
+r1y745jde_v3,Loorica Lake,2886,1,218.0,1638000.0,-34.61361,143.8844,0.834,natural,3
+r1y76b6cy_v3,Avalon Swamp,2894,1,40.0,190800.0,-34.58361,143.9108,0.651,natural,3
+r1ygz3jn4_v3,Hay Sewage Ponds,2924,1,10.0,34200.0,-34.48389,144.8164,0.024,treatment_pond,3
+r1yhkuhtn_v3,Marimley Lake,2837,1,156.0,1348200.0,-34.38889,143.6511,0.418,natural,3
+r1yhpmgfj_v3,Piggery Lake,2850,1,150.0,1398600.0,-34.42722,143.7583,0.647,natural,3
+r1yhtczqk_v3,Tori S,2845,1,68.0,4838400.0,-34.37,143.7017,0.723,natural,3
+r1zhnt53q_v3,,2955,1,205.0,765000.0,-34.42778,145.1328,0.268,natural,3
+r30k6gsn7_v3,,111,1,15.0,145800.0,-38.61222,146.7331,0.343,natural,1
+r30scwk0z_v3,Jack Smith Lake,102,1,72.0,238500.0,-38.50834,147.0228,0.801,natural,1
+r30t10pt3_v3,Jack Smith Lake,100,1,1461.0,10099800.0,-38.4925,147.0056,0.774,natural,1
+r30tkngnk_v3,Lake Denison South Arm,99,1,36.0,574200.0,-38.41583,147.1317,0.776,natural,1
+r30ts3mx7_v3,Lake Denison,97,1,95.0,995400.0,-38.4,147.1458,0.675,natural,1
+r32zy3rex_v3,Lake Dartmouth,1426,1,5125.0,48089700.0,-36.57583,147.5586,0.747,reservoir_dam,2
+r33zxtyeh_v3,Avon Lake; Dukes Lake,1455;1457,2,184.0,1274400.0,-36.611385,149.0532,0.851,natural,2
+r38355mpr_v3,Lake Kerferd,1421,1,6.0,207000.0,-36.36945,146.7406,0.082,natural,2
+r38b5v70k_v3,Lake Banimboola,1425,1,88.0,779400.0,-36.53556,147.4747,0.399,natural,2
+r398jnv8w_v3,Lake Jillamatong,1427,1,54.0,312300.0,-36.52611,148.5858,0.584,natural,2
+r399n498d_v3,Lake Jindabyne,1428,1,1865.0,26977500.0,-36.38583,148.6278,0.183,reservoir_dam,2
+r39bnd8ve_v3,Maffra Lake E,1453,1,9.5,73800.0,-36.54917,148.9942,0.646,natural,2
+r39bnmnte_v3,Maffra Lakes N,1454,1,22.29999924,32400.0,-36.53361,148.9939,0.324,natural,2
+r39btkh50_v3,Buckleys Lake,1446,1,63.0,381600.0,-36.45083,148.9442,0.816,natural,2
+r39bzzkfg_v3,The Twins Lake E,1440,1,12.0,78300.0,-36.39056,149.0569,0.959,natural,2
+r39c19wxw_v3,Lake Coolamatong,1429,1,34.0,285300.0,-36.37695,148.7836,0.939,natural,2
+r39cpdg22_v3,Cherry Tree's Lagoon,1433,1,1.0,59400.0,-36.37722,149.0372,0.688,coastal,2
+r3b4zfuh7_v3,Lake Coolah,2986,1,1400.0,14969700.0,-34.65667,146.5967,0.63,natural,3
+r3b5j75ct_v3,"Swamp, S of Kem",2990,1,4.0,391500.0,-34.60167,146.4867,0.484,natural,3
+r3b5s4h98_v3,Fivebough Swamp,2967,1,309.0,2606400.0,-34.53361,146.4278,0.59,natural,3
+r3be33b46_v3,Garwain Farm Dam,3003,1,4.0,150300.0,-34.56639,147.0053,0.141,reservoir_dam,3
+r3bujjzsb_v3,Gooramma N,3012,1,5.0,95400.0,-34.42,147.5417,0.522,natural,3
+r3d0026qr_v3,Old Springfield,1458,1,8.0,94500.0,-36.56833,149.0733,0.76,natural,2
+r3d00b3dc_v3,Old Springfield Lake E; Old Springfield Lake SE,1459;1460,2,15.0,42300.0,-36.55847,149.09555,0.465,natural,2
+r3d01k36q_v3,Boundary Lake,1463,1,15.0,92700.0,-36.54028,149.1169,0.925,natural,2
+r3d01txfk_v3,Coopers Lake; Coopers Lake E,1465;1466,2,34.0,250200.0,-36.53208,149.14024999999998,0.8045,natural,2
+r3d0c5ww3_v3,Myalla Lake,1442,1,22.0,161100.0,-36.40972,149.1133,0.762,natural,2
+r3d0k085w_v3,Curry Flat Lagoon E,1472,1,2.0,9000.0,-36.51556,149.2361,0.61,coastal,2
+r3d0kbybn_v3,Coonerange Siding Swamp E,1475,1,4.0,15300.0,-36.52167,149.28,0.113,natural,2
+r3d2rnk25_v3,Brogo Reservoir,1477,1,146.0,782100.0,-36.48306,149.7208,0.438,reservoir_dam,2
+r3f7fq7yd_v3,Crookwell Swamp East,3020,1,5.0,70200.0,-34.45833,149.5167,0.399,natural,3
+r3fgwd216_v3,Bong Bong Weir,3026,1,17.0,268200.0,-34.53417,150.3983,0.3,reservoir_dam,3
+r3g4btt7w_v3,Fitzroy Falls Reservoir,3031,1,400.0,4775400.0,-34.62667,150.5128,0.121,reservoir_dam,3
+r3g703dwd_v3,,3040,1,2.500000015,203400.0,-34.62167,150.8233,0.322,natural,3
+r3g7cc37u_v3,Coomaditchy Lagoon,3038,1,5.0,46800.0,-34.48972,150.8981,0.513,coastal,3
+r3ghhxxb9_v3,Avon Reservoir,3032,1,1384.0,8478000.0,-34.39333,150.6747,0.645,reservoir_dam,3
+r3ghqzku4_v3,Cordeaux Reservoir,3034,1,634.0,6745500.0,-34.37472,150.765,0.622,reservoir_dam,3
+r4ft2udk3_v3,Lake Killapaninna,7624,1,325.0,5918400.0,-28.58278,138.5511,0.916,natural,6
+r4fyyzyh5_v3,Lake Walpayapeninna,7638,1,250.0,17491500.0,-28.38305,139.1933,0.794,natural,6
+r4gn9c0s2_v3,Lake Hope or Pando,7642,1,3164.0,44161200.0,-28.39361,139.3156,0.885,natural,6
+r4hyyzejg_v3,Nettlegoe Lake,5247,1,1434.0,16416900.0,-32.52417,141.9794,0.853,natural,4
+r4jn5kufq_v3,Kangaroo Lake,5259,1,502.0,30065400.0,-32.62,142.185,0.779,natural,4
+r4jncxc1n_v3,New Lake,5258,1,103.0,1329299.9999999998,-32.52333,142.0967,0.782,natural,4
+r4jnshumr_v3,Stir Tank Lake S,5260,1,417.0,3183300.0,-32.5875,142.2144,0.863,natural,4
+r4jpk2wzp_v3,Lake Cawndilla,5262,1,8601.0,95667300.00000001,-32.47694,142.2345,0.921,natural,4
+r4jpqgfbb_v3,Emu Lake,5273,1,825.0,7512300.0,-32.45778,142.3297,0.922,natural,4
+r4jpt5rzg_v3,Eurobilli Lake,5269,1,118.0,8075700.0,-32.39528,142.2706,0.927,natural,4
+r4jpv0hj5_v3,Dry Lake,5266,1,376.0,6747300.0,-32.38639,142.2544,0.869,natural,4
+r4jyw5vvg_v3,Brummeys Lake,5291,1,1193.0,7731000.0,-32.59611,143.3547,0.716,natural,4
+r4jzn6tm6_v3,Eucalyptus Lake; Victoria Lake; Waterloo Lake,5293;5294;5296,3,2502.0,23697900.0,-32.50611,143.3561,0.898,natural,4
+r4m0nb230_v3,Menindee Lake,5267,1,4710.0,158256900.0,-32.37667,142.3286,0.897,natural,4
+r4nyudhp0_v3,Murrigobunyah T,5326,1,3.0,26100.0,-32.55416,144.6914,0.643,natural,4
+r4nyyghw0_v3,Wing Ding West,5334,1,20.0,376200.0,-32.54945,144.7953,0.607,natural,4
+r4nyzjz9d_v3,No Rain Tank,5329,1,4.0,134100.0,-32.53611,144.8169,0.826,natural,4
+r4px1mmev_v3,Dam,5348,1,0.5,13500.0,-32.48861,145.6003,0.383,reservoir_dam,4
+r4pxh1qs0_v3,Stanfords Station Dam,5344,1,5.0,60300.0,-32.515,145.7303,0.649,reservoir_dam,4
+r4s9crb8z_v3,Paradise Lake,6231,1,64.0,257400.0,-30.58,141.3883,0.812,natural,5
+r4sd1tj2x_v3,Swan Lake,6230,1,104.0,632700.0,-30.56056,141.3986,0.895,natural,5
+r4sdwx3mc_v3,Lake Pinpira,6258,1,339.0,3080700.0,-30.46056,141.6144,0.904,natural,5
+r4sf6gfwu_v3,Windaunka Lake,6268,1,172.0,546300.0,-30.52722,141.8025,0.654,natural,5
+r4sfcq5pe_v3,Pimpara Lake Homestead,6264,1,12.0,679500.0,-30.42389,141.7367,0.924,natural,5
+r4w3evjjv_v3,Green Lake,6310,1,255.0,4166100.0,-30.64472,143.9581,0.906,natural,5
+r4w3gstnk_v3,Blue Lake,6308,1,199.0,2596500.0,-30.60444,143.9464,0.93,natural,5
+r4w3vcg7b_v3,Norma Downs Salt Lake,6311,1,462.0,4169700.0,-30.61778,144.0375,0.846,saline,5
+r4w4p62f2_v3,Yantabangee Lake,6300,1,1391.0,25017300.000000004,-30.56806,143.7628,0.833,natural,5
+r4w4z1vxe_v3,Tongo Lake,6293,1,627.0,8719200.0,-30.45034,143.7562,0.823,natural,5
+r4w62cwmy_v3,Mullawoolka Basin,6295,1,1717.0,29686500.0,-30.50361,143.813,0.843,reservoir_dam,5
+r4x45p2un_v3,Louth Waterhole,6325,1,40.0,628200.0,-30.54083,144.9714,0.74,natural,5
+r4ym6zvgk_v3,Boodgheere NW Swamp,7709,1,15.0,699300.0,-28.56194,143.9308,0.624,natural,6
+r4yq4wnwb_v3,Wathopa Swamp,7705,1,9.0,673200.0,-28.44528,143.9047,0.907,natural,6
+r4ytc5gru_v3,Claypan,7715,1,1.0,51300.0,-28.50139,144.1878,0.91,natural,6
+r4ytsk1ym_v3,,7716,1,5.0,232200.0,-28.54167,144.3292,0.585,natural,6
+r4zjg7dj5_v3,Mooning Bore No3 E Clayp,7738,1,30.0,577800.0,-28.50667,144.9869,0.785,natural,6
+r4zjtqg03_v3,Pitherty Bore N Claypan,7747,1,20.0,737100.0,-28.53056,145.0786,0.824,natural,6
+r5711eh72_v3,Andrewilla Waterhole,9316,1,301.0,2157300.0,-26.54,139.2567,0.056,natural,7
+r571v99rb_v3,Lake Uloowarran,9323,1,5125.0,63558900.0,-26.41,139.4667,0.689,natural,7
+r578ekd6c_v3,Lake Koonkera,9334,1,75.0,423900.0,-26.60667,140.0658,0.911,natural,7
+r578y3dmv_v3,Tywandra Waterh,9336,1,173.0,1306800.0,-26.57833,140.2017,1.0,natural,7
+r579qhvyb_v3,Mirranie Waterh,9338,1,3.0,55800.0,-26.47222,140.1922,0.509,natural,7
+r579xv7tv_v3,Mirkadarrie Wat,9341,1,4.0,143100.0,-26.425,140.2653,0.786,natural,7
+r5ds4ugqw_v3,Lake Torquinie,10791,1,2417.0,36383400.0,-24.55722,138.6303,0.687,natural,8
+r5dsenzss_v3,Mumbleberry Salt Lake,10793,1,1292.0,25193700.0,-24.47639,138.6567,0.927,saline,8
+r5ehfyr18_v3,Pippagitta Wate,10809,1,3.0,144900.0,-24.4425,139.3475,0.531,natural,8
+r5ehyuzp2_v3,Clergyman Water,10817,1,20.0,161100.0,-24.45333,139.525,0.754,natural,8
+r5fz24u7c_v3,Dip Waterhole,11758,1,2.0,18000.0,-22.615,138.8717,0.288,natural,9
+r5kc27zpq_v3,Purtanny Waterhole,9363,1,3.0,194400.0,-26.48389,141.6972,0.778,natural,7
+r5q2g8db3_v3,Naretha Water Facilities,9377,1,1.799999952,81900.0,-26.59083,143.9417,0.392,natural,7
+r5q8gvg57_v3,Lake Nancy,9385,1,5.0,31500.0,-26.555,144.3072,0.321,natural,7
+r5rc71hfe_v3,Woolshed Gully,9396,1,2.0,16200.0,-26.49361,146.0342,0.526,natural,7
+r5rckd6qf_v3,Old Gowrie Tank,9397,1,2.0,146700.0,-26.4875,146.0969,0.563,natural,7
+r5sj580bb_v3,Peleenah Waterhole,10823,1,253.0,487800.0,-24.4425,140.7828,0.335,natural,8
+r5su57v1p_v3,Lily Lagoon,10825,1,4.0,47700.0,-24.58945,141.8197,0.613,coastal,8
+r5zrgsyqg_v3,Lake Barcoorah,11822,1,800.0,7010100.0,-22.5125,145.3519,0.703,natural,9
+r5zx7pt89_v3,Lake Dunn,11823,1,443.0,8150400.0,-22.59667,145.6744,0.844,natural,9
+r64n4d965_v3,Lake Burrendong Reservoir,5415,1,6059.0,70774200.0,-32.60889,149.1578,0.842,reservoir_dam,4
+r65rgg4fd_v3,Lake Liddell,5421,1,1330.0,11069100.0,-32.36778,151.0017,0.094,natural,4
+r68dj918t_v3,The Big Lagoon,6353,1,20.0,74700.0,-30.57917,147.1953,0.583,coastal,5
+r696udkyv_v3,Gidginbill Dam,6376,1,62.0,151200.0,-30.445,148.2183,0.256,reservoir_dam,5
+r69dvfxe3_v3,Midgee Lake E,6396,1,2.0,121500.0,-30.44278,148.6219,0.36,natural,5
+r69dy32jp_v3,Benah Lake W,6397,1,1.0,42300.0,-30.44722,148.635,0.686,natural,5
+r6bq5nw3f_v3,Warrambah E Claypan No.A; Warrambah E Claypan No.C,7788;7790,2,56.0,402300.0,-28.444445,146.7483,0.788,natural,6
+r6cvk7pe1_v3,Thallon Waterholes,7825,1,46.0,3624300.0,-28.59167,148.8994,0.795,natural,6
+r6d7hz1ks_v3,Jones Lagoon,6406,1,15.0,60300.0,-30.3725,149.6219,0.678,coastal,5
+r6e4m1g46_v3,Split Rock Reservoir,6433,1,200.0,18867600.0,-30.5675,150.68,0.578,reservoir_dam,5
+r6efcsxhe_v3,Dumaresq Dam,6449,1,30.0,87300.0,-30.43583,151.5964,0.014,reservoir_dam,5
+r6ftdjyzj_v3,Callandoon Branch,7846,1,20.0,280800.0,-28.52528,149.8558,0.037,natural,6
+r6ftk0d4m_v3,,7924,1,6.25,442800.0,-28.60667,149.95,0.063,natural,6
+r6fv1jkut_v3,Booboora Lagoon,7874,1,133.0,958500.0,-28.61833,150.1717,0.158,coastal,6
+r6fvqubc9_v3,,7915,1,10.0,667800.0,-28.58055,150.425,0.825,natural,6
+r6fvqwn6y_v3,,7916,1,10.0,294300.0,-28.575,150.4139,0.469,natural,6
+r6gw1qv14_v3,Coolmunda Dam,7899,1,1640.0,16206300.0,-28.42861,151.2258,0.717,reservoir_dam,6
+r6hr6g3uq_v3,Bombah Broadwater Lake; Boolambayte Lake; Myall Lake,5424;5427;5428,3,9740.0,101762100.0,-32.47222,152.3133,,coastal,4
+r7211yc4k_v3,Mortlake Lake,9400,1,5.0,73800.0,-26.50667,146.325,0.779,natural,7
+r72btduq0_v3,Torwood Stn Dam,9413,1,1.0,7200.0,-26.61333,147.56,0.752,reservoir_dam,7
+r731qq51m_v3,Mitchell Racecourse Dam,9421,1,9.0,767700.0,-26.47583,147.953,0.433,reservoir_dam,7
+r738ykv5u_v3,Hodgson Waterholes,9430,1,5.0,11700.0,-26.56194,148.6389,0.601,natural,7
+r73b9wr2j_v3,Armidale Sewage Ponds,9446,1,4.0,13500.0,-26.60111,148.7775,0.08,treatment_pond,7
+r73bdnpub_v3,Golf course Lagoon SE,9445,1,12.0,54900.0,-26.60056,148.8075,0.071,coastal,7
+r77ct45s2_v3,Gordonbrook Dam,9478,1,127.0,1854000.0,-26.435,151.7411,0.179,reservoir_dam,7
+r77cwzs6z_v3,Woolroolin Swamp,9481,1,126.0,1300499.9999999998,-26.41306,151.8242,0.656,natural,7
+r79s26c1d_v3,Meteor Waterhole,10859,1,20.0,1557900.0000000002,-24.55389,148.3675,0.723,natural,8
+r7bpx5zwr_v3,Four Mile Water,11833,1,9.0,95400.0,-22.56972,146.5664,0.645,natural,9
+r7brzxr38_v3,Beresford Tank,11837,1,3.9285714284999997,81000.0,-22.505,146.9392,0.183,natural,9
+r7debxhke_v3,Roundstone Stn Lagoon,10878,1,12.5,321300.0,-24.6175,149.7925,0.794,coastal,8
+r7dm0h572_v3,Barranga Stn Swamp,10866,1,50.0,129600.0,-24.41195,149.4158,0.997,natural,8
+r7dsnzs4h_v3,"Moura Mine Dam, E",10893,1,15.0,150300.0,-24.57,150.0683,0.102,reservoir_dam,8
+r7dsq016x_v3,"Moura Mine Dam, W",10889,1,24.0,286200.0,-24.56444,150.0283,0.48,reservoir_dam,8
+r7k8zg0qu_v3,Kulangoor Reservoir,9487,1,61.0,567000.0,-26.57361,152.9169,0.498,reservoir_dam,7
+r7s5vjw8g_v3,,10911,1,6.0,29700.0,-24.62306,152.1033,0.068,natural,8
+r7sh5qyzr_v3,Bauer Tank,10905,1,10.0,123300.0,-24.56583,152.0322,0.325,natural,8
+rh74z7e9b_v3,Lake Moondarra,12679,1,1715.0,17836200.0,-20.58361,139.5486,0.808,natural,10
+rhjbe9p1z_v3,Apsley Downs No.6 Bore,11797,1,0.200000003,5400.0,-22.40583,143.2486,0.371,natural,9
+rhjbr70c2_v3,Hudsons Tank,11800,1,1.0,5400.0,-22.44194,143.4047,0.169,natural,9
+rhmdvgr7u_v3,,12715,1,64.0,590400.0,-20.59556,142.9903,0.784,natural,10
+rhp87z7gp_v3,Lake Galilee SW,11826,1,2105.0,11730600.0,-22.41611,145.7028,0.731,natural,9
+rhr7sh0gj_v3,Capeville Station Dam,12725,1,4.0,32400.0,-20.45555,145.37,0.695,reservoir_dam,10
+rhre07c90_v3,Rileys Swamp,12720,1,58.0,628200.0,-20.54972,145.5586,0.659,natural,10
+rk1878w99_v3,Leichhardt Down,11848,1,2.0,54000.0,-22.45278,148.5183,0.519,natural,9
+rk18qxs2w_v3,Bombandy N Swamp,11850,1,17.0,99900.0,-22.41528,148.6492,0.783,natural,9
+rk3efx9px_v3,,12770,1,39.0,433800.0,-20.39178,148.4713,0.301,natural,10
+rk3kpe63x_v3,Proserpine Dam,12766,1,1479.0,38414699.99999999,-20.38778,148.3511,0.596,reservoir_dam,10
+rk426wmgx_v3,Waverly Plains Swamp,11868,1,65.0,153900.0,-22.4175,149.5256,0.539,natural,9

@@ -1,0 +1,128 @@
+aws_wetland_id,locality,subunit,uid,exclusion
+10895,Callide Reservoir,-,r7ej7yq88_v3,area_mismatch
+11,Lake Gillear,-,r1jmkgsms_v3,negative_wetness_agreement
+1480,Murrah Lagoon,-,r3d8nmc28_v3,area_mismatch
+9383,Lake Youngwoman,-,r5q9hnzzd_v3,negative_wetness_agreement
+11866,Waverly Lagoon,-,rk429ezdk_v3,area_mismatch
+3028,Wingecarribee Swamp,-,r3g530gqz_v3,area_mismatch
+2813,Dry Lake,-,r1ved3y0z_v3,negative_wetness_agreement
+11754,Lake Katherine,-,rh48wepr3_v3,negative_wetness_agreement
+10883,Moura Weir,-,r7deun343_v3,negative_wetness_agreement
+110,St Margaret Isl,C,r30kkcs5d_v3,area_mismatch
+1478,Wapengo Lagoon,-,r36xv3z6c_v3,area_mismatch
+3037,Dunmore Lagoon,A,r3g71j6w9_v3,area_mismatch
+9490,Lake Cooroibah Lake,-,r7kcfp3fn_v3,area_mismatch
+2852,Lake Tala,-,r1y5q7wkp_v3,negative_wetness_agreement
+1479,Bunga Lagoon,-,r3d8n7ygk_v3,negative_wetness_agreement
+9371,Mt Howitt Stn F,-,r5m1hmwgh_v3,area_mismatch
+12763,Proserpine Plain Swamp,-,rk3er73qc_v3,area_mismatch
+107,Woodside Beach Lagoon,-,r30s8jphd_v3,area_mismatch
+12749,Burdekin Dam,G,rk2erztut_v3,negative_wetness_agreement
+3023,Burradoo Weir,-,r3fgtjscy_v3,area_mismatch
+86,Fairbank Lagoon,-,r1pv80p48_v3,negative_wetness_agreement
+9384,Lake Houdraman,-,r5q8gb1xm_v3,negative_wetness_agreement
+3035,Tom Thumb Lagoon,-,r3g7cxupt_v3,area_mismatch
+54,"Drainage Canal, Phillip",B,r1phzx0cs_v3,linear_or_generic
+9489,Six Mile Dam,-,r7kcb5qgz_v3,area_mismatch
+11755,Smokey Waterhol,-,rh48pceyf_v3,area_mismatch
+1347,The Fresh Lake,-,r1wbxz0he_v3,area_mismatch
+11881,Glenprairie Stn,A,r7fxew8v1_v3,area_mismatch
+11880,Glenprairie Stn Barrage,-,r7fxegtt4_v3,area_mismatch
+105,Game Reserve Swamp S,-,r30s8zcq3_v3,area_mismatch
+1389,Benalla Dam N,A,r1xb1znt6_v3,negative_wetness_agreement
+9399,Charleville Sewage Works,F,r5rcx8bp5_v3,negative_wetness_agreement
+1209,Lever Swamp,-,r17zc45d6_v3,area_mismatch
+83,Holmes Hill Dam,-,r1ptw44hn_v3,area_mismatch
+11825,Lake Galilee,-,rhp8jh1se_v3,area_mismatch
+1257,Lock Iel (salt),-,r1sbyk2zk_v3,linear_or_generic
+81,Holmes Hill Lagoon N,-,r1ptw44hn_v3,negative_wetness_agreement
+24,Prison Dam,A,r1jub0smq_v3,area_mismatch
+1270,Salt Lake,A,r1kztdqdz_v3,area_mismatch
+10884,,A,r7dshb35t_v3,area_mismatch
+1252,Kiata Swamp,-,r1sbfmdrm_v3,area_mismatch
+6371,Lochinvar Irrigation Dam,C,r68fz1j8y_v3,area_mismatch
+6370,Lochinvar Irrigation Dam,B,r68fxph2v_v3,area_mismatch
+9325,Moongara Waterhole,B,r5730fsyu_v3,area_mismatch
+5264,Spectacles Tank Lagoon,-,r4jpk2wzp_v3,area_mismatch
+1369,Little Wallenjoe Swamp,-,r1x02mr47_v3,area_mismatch
+10882,Bears Lagoon,-,r7ds3c7m7_v3,area_mismatch
+5419,Freshwater Dam,A,r65rdxqww_v3,aerial_area_zero;area_mismatch;negative_wetness_agreement
+104,Jack Smith Lake Game Reserve,D,r30t4ywyt_v3,area_mismatch
+6369,Lochinvar Irrigation Dam,A,r68fxvd05_v3,area_mismatch
+1263,Lock Iel East Lagoon,-,r1sbvuqc7_v3,linear_or_generic
+12712,Silver Hills Station Dam,C,rhmdzcx2j_v3,negative_wetness_agreement
+11756,Weaner Waterhole,-,r5fxzkhkn_v3,area_mismatch
+9483,,E,r7k451hpd_v3,aerial_area_zero;area_mismatch
+2801,Bullock Swamp,-,r1vhp1bwm_v3,area_mismatch
+1406,Gapsted Lagoon,-,r380nrg20_v3,area_mismatch
+6372,Keewong W,D,r694h8fwj_v3,negative_wetness_agreement
+9366,"Marboo Waterhole, Cooper",D,r5kcs39kn_v3,area_mismatch
+1361,Moora Park Swam,A,r1x0740cf_v3,area_mismatch
+11873,Railway Dam,B,r7frs7yv4_v3,area_mismatch
+53,Coronet Bay Lagoon,A,r1pmjxw8d_v3,negative_wetness_agreement
+2771,Golf Course South Pond,A,r1uh0tmfy_v3,area_mismatch
+9369,Goonaghooheeny Billabong,-,r5kcrfhtj_v3,area_mismatch
+7902,MacIntyre Brook,A,r6gw0rmb4_v3,negative_wetness_agreement
+6385,Merrah Dam,-,r696nkztq_v3,area_mismatch
+9367,"Tarquoh Waterhole, Cooper",E,r5kbfj7td_v3,area_mismatch
+1327,Thunder Swamp,-,r1w8enge1_v3,area_mismatch
+11808,Bangall Ck W/hs,A,r5yxucg61_v3,negative_wetness_agreement
+1476,Cochrane Lake,-,r36rbyg9j_v3,area_mismatch
+9402,Merrigang Lagoon,-,r722ch9m2_v3,area_mismatch
+5367,Minalong Lagoon,-,r60x57v16_v3,area_mismatch
+43,Olangolah Weir,-,r1nhmd6ez_v3,area_mismatch
+25,Port Campbell S,B,r1jsmdyb8_v3,negative_wetness_agreement
+69,,W,r1pkgm10y_v3,negative_wetness_agreement
+9319,"Goyders Lagoon,",C,r571kb4dy_v3,area_mismatch
+9318,"Goyders Lagoon, Diamantina",B,r570u1hjf_v3,area_mismatch
+6401,Gwabegar Lagoon,-,r69cys9hf_v3,area_mismatch
+5328,Kajuligah Homestead Tank,B,r4nyeekx0_v3,area_mismatch
+11857,Lake Plattaway,-,rk1bmt2d8_v3,negative_wetness_agreement
+1375,Mansfield Swamp,-,r1x0bdgen_v3,area_mismatch
+10850,Mt Pleasant Tank NE,B,r79u81w49_v3,area_mismatch
+48,Reserved Forest,-,r1nhkusgn_v3,negative_wetness_agreement
+6381,Lochlomond Swamp,E,r696d018z_v3,area_mismatch
+1360,Moora Park Swamp,-,r1x068j62_v3,area_mismatch
+5358,Moothumbil Lago,-,r60pf5ur7_v3,area_mismatch
+6375,Nedgera Swamp,G,r694x548y_v3,area_mismatch
+11780,Ninmaroo Waterhole,-,r5gx6qq9q_v3,area_mismatch
+7789,Warrambah E Claypan,B,r6bq63n4w_v3,area_mismatch
+5314,Belah Tank,-,r4ny3s0km_v3,area_mismatch
+7785,Camden Drain Dam,B,r6bjbmk65_v3,linear_or_generic;negative_wetness_agreement
+11802,Fairymead Tank,G,rhn07dk8g_v3,aerial_area_zero;area_mismatch;negative_wetness_agreement
+10910,Fresh Water Dam,A,r7s5vn1pu_v3,negative_wetness_agreement
+1189,Tilleys Swamp E,-,r1e2wmq2f_v3,area_mismatch
+1335,Waranga Western,B,r1w8gzfd1_v3,negative_wetness_agreement
+7931,Billmudgel Swamp N,-,r6vjvvunk_v3,area_mismatch
+7708,Boodgheere Bore Drain S,A,r4ym7ugrf_v3,linear_or_generic
+1285,Burrereo Lagoon W,-,r1t2r97q3_v3,area_mismatch
+2908,Irrigation Lake,-,r1yk6r3es_v3,area_mismatch
+1295,Lake Grassy,A,r1t8x7psp_v3,aerial_area_zero;area_mismatch
+2923,Rudds Point S,G,r1z7txq2u_v3,area_mismatch
+1366,,F,r1x06ug1d_v3,negative_wetness_agreement
+7914,,M,r6fvry2f1_v3,area_mismatch
+7929,,A,r6gqpncvp_v3,area_mismatch
+1328,,A,r1w8gzfd1_v3,area_mismatch
+1382,Doctors Swamp,-,r1rpxwq8b_v3,area_mismatch
+7878,Irrigation Dam,B,r6fv7m24g_v3,area_mismatch
+9324,Lake Uloowarran,A,r571v99rb_v3,area_mismatch
+12734,Tonkaberri Cree,E,rhrekp993_v3,negative_wetness_agreement
+11836,Wilburn Dam,-,r7br6kwx8_v3,negative_wetness_agreement
+10908,,D,r7sh6rmh8_v3,negative_wetness_agreement
+1194,,C,r1e81cuk8_v3,area_mismatch
+12688,,F,rhk5f886j_v3,area_mismatch
+2797,,Q,r1vhq345b_v3,aerial_area_zero;area_mismatch;negative_wetness_agreement
+5399,"Bradys Cowal Swamp, Kako",-,r61pquv42_v3,area_mismatch
+1451,Buckleys Lake N,E,r39btms61_v3,aerial_area_zero;area_mismatch
+7693,Bulloo Overflow,B,r4vvfpb50_v3,area_mismatch
+2902,Caira Cutting Floodplain,F,r1ye92ebd_v3,area_mismatch
+10840,MALVERNTON BORE,G,r5xhswqrt_v3,area_mismatch
+7770,Pitherty Bore No.3 Clayp,-,r4zmbweky_v3,area_mismatch
+6269,Swan Lake,A,r4sf1jgsn_v3,area_mismatch
+12737,Washpool Dam,H,rhrgk6krw_v3,area_mismatch
+2918,Weedyabregan Lagoon,B,r1zkp8hrj_v3,area_mismatch
+9395,Woolshed Tanks S,B,r5rc4hrs1_v3,area_mismatch
+7820,,B,r6cv6rhmw_v3,area_mismatch
+18411,,I,r6ftq4x77_v3,area_mismatch
+18113,,L,r1e881cf1_v3,aerial_area_zero;area_mismatch
+76,,C,r1pmj9tev_v3,aerial_area_zero;area_mismatch

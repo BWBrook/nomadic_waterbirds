@@ -40,13 +40,17 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-SUPPORTS = ROOT / "artifacts/floodplain_027/supports.geojson"
+# Another support set can be run by setting NW_SUPPORTS (a GeoJSON with
+# support_id) and NW_TAG (output name); used for the Design 031 lake units.
+TAG = os.environ.get("NW_TAG", "floodplain_027")
+NAME = os.environ.get("NW_NAME", "floodplain_hydrology_027")
+SUPPORTS = Path(os.environ.get("NW_SUPPORTS", ROOT / "artifacts/floodplain_027/supports.geojson"))
 WRS_ZIP = ROOT / "artifacts/floodplain_027/raw/WRS2_descending_0.zip"
 WRS_URL = ("https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/"
            "s3fs-public/atoms/files/WRS2_descending_0.zip")
-SHARDS = ROOT / "artifacts/floodplain_027/shards"
-OUT = ROOT / "artifacts/floodplain_027/output/floodplain_hydrology_027_monthly.csv.gz"
-SUMMARY = ROOT / "docs/floodplain_hydrology_027_summary.csv"
+SHARDS = ROOT / f"artifacts/{TAG}/shards"
+OUT = ROOT / f"artifacts/{TAG}/output/{NAME}_monthly.csv.gz"
+SUMMARY = ROOT / f"docs/{NAME}_summary.csv"
 BASE = "https://dea-public-data.s3.ap-southeast-2.amazonaws.com"
 PREFIX = "derivative/ga_ls_wo_3/1-6-0/{p}/{r}/{y}/{m}/"
 START, END = "1987-01", "2025-12"
@@ -213,7 +217,8 @@ def main() -> None:
     if a.supports:
         sup = sup[sup.support_id.isin(a.supports.split(","))]
     prs = pathrows(sup)
-    (ROOT / "artifacts/floodplain_027/pathrows.json").write_text(json.dumps(prs, indent=1))
+    (ROOT / f"artifacts/{TAG}").mkdir(parents=True, exist_ok=True)
+    (ROOT / f"artifacts/{TAG}/pathrows.json").write_text(json.dumps(prs, indent=1))
     tasks = [(sid, m, prs[sid]) for sid in sup.support_id for m in months(a.start, a.end)]
     # Largest supports first so the slowest tasks don't trail at the end.
     area = dict(zip(sup.support_id, sup.geometry.area))
