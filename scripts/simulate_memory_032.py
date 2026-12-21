@@ -44,8 +44,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import hydro_windows_032 as hw  # noqa: E402
 
 UNITS = ROOT / "docs/frame_031_units.csv"
-OUT = ROOT / ("docs/simulate_memory_032_pf.md" if __import__("os").environ.get("SIM_PF") == "1"
-              else "docs/simulate_memory_032.md")
+_os = __import__("os")
+OUT = ROOT / ("docs/simulate_memory_032" + ("_pf" if _os.environ.get("SIM_PF") == "1" else "")
+              + ("_limb" if _os.environ.get("SIM_LIMB") == "1" else "") + ".md")
 REPS = int(__import__("os").environ.get("SIM_REPS", 100))
 # SIM_PF=1 adds an independent second measure of current water, mimicking the
 # aerial observers' percent full (truth + N(0, PF_SD), clipped to [0, 1]), as an
@@ -53,13 +54,19 @@ REPS = int(__import__("os").environ.get("SIM_REPS", 100))
 # lag windows from standing in for mismeasured current water.
 WITH_PF = __import__("os").environ.get("SIM_PF") == "1"
 PF_SD = 0.25
-TERMS = ["now", "w1_3", "w4_6", "w7_12", "w13_24", "refill"] + (["pf"] if WITH_PF else [])
+# SIM_LIMB=1 replaces the short windows with the filling/drying limb dummies used
+# by the fitted models (R/fit_guild_033.R).
+WITH_LIMB = __import__("os").environ.get("SIM_LIMB") == "1"
+HYD = (["now", "w7_12", "w13_24", "refill", "drying", "filling"] if WITH_LIMB
+       else ["now", "w1_3", "w4_6", "w7_12", "w13_24", "refill"])
+TERMS = HYD + (["pf"] if WITH_PF else [])
 SCEN = {
     "A": {"now": 1.0},
     "A2": {"now": 1.0, "_detect": True},
     "B": {"now": 0.5, "w1_3": 0.8},
     "C": {"now": 0.5, "w7_12": 0.8},
     "D": {"now": 1.0, "refill": 0.7},
+    "E": {"now": 0.7, "drying": 0.6},
 }
 
 
@@ -82,7 +89,10 @@ def build(series: dict, vegetated: dict, rng, degrade_it: bool) -> pd.DataFrame:
         s = degrade(rel, vegetated[sid], rng) if degrade_it else rel
         for y in hw.YEARS:
             rows.append({"unit_id": sid, "year": y, **hw.windows(s, y)})
-    return pd.DataFrame(rows)
+    d = pd.DataFrame(rows)
+    d["drying"] = (d.limb == "drying").astype(float).where(d.limb.notna())
+    d["filling"] = (d.limb == "filling").astype(float).where(d.limb.notna())
+    return d
 
 
 def main() -> None:
@@ -109,7 +119,7 @@ def main() -> None:
             if beta.get("_detect"):
                 mu = mu * (1 - 0.4 * t["now"].fillna(0).values)
             y = rng.negative_binomial(1, 1 / (1 + mu))  # NB2 with alpha = 1
-            d = seen[[k for k in TERMS if k != "pf"]].copy()
+            d = seen[HYD].copy()
             if WITH_PF:
                 d["pf"] = np.clip(t["now"].values + rng.normal(0, PF_SD, len(t)), 0, 1)
             d["y"] = y
