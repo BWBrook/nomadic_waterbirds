@@ -44,9 +44,16 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import hydro_windows_032 as hw  # noqa: E402
 
 UNITS = ROOT / "docs/frame_031_units.csv"
-OUT = ROOT / "docs/simulate_memory_032.md"
-REPS = 100
-TERMS = ["now", "w1_3", "w4_6", "w7_12", "w13_24", "refill"]
+OUT = ROOT / ("docs/simulate_memory_032_pf.md" if __import__("os").environ.get("SIM_PF") == "1"
+              else "docs/simulate_memory_032.md")
+REPS = int(__import__("os").environ.get("SIM_REPS", 100))
+# SIM_PF=1 adds an independent second measure of current water, mimicking the
+# aerial observers' percent full (truth + N(0, PF_SD), clipped to [0, 1]), as an
+# extra covariate. This tests whether a second current-water measurement stops
+# lag windows from standing in for mismeasured current water.
+WITH_PF = __import__("os").environ.get("SIM_PF") == "1"
+PF_SD = 0.25
+TERMS = ["now", "w1_3", "w4_6", "w7_12", "w13_24", "refill"] + (["pf"] if WITH_PF else [])
 SCEN = {
     "A": {"now": 1.0},
     "A2": {"now": 1.0, "_detect": True},
@@ -102,7 +109,9 @@ def main() -> None:
             if beta.get("_detect"):
                 mu = mu * (1 - 0.4 * t["now"].fillna(0).values)
             y = rng.negative_binomial(1, 1 / (1 + mu))  # NB2 with alpha = 1
-            d = seen[TERMS].copy()
+            d = seen[[k for k in TERMS if k != "pf"]].copy()
+            if WITH_PF:
+                d["pf"] = np.clip(t["now"].values + rng.normal(0, PF_SD, len(t)), 0, 1)
             d["y"] = y
             ok = t["now"].notna().values
             d = d[ok].dropna()
