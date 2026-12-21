@@ -21,11 +21,13 @@
     "total_records": 41410
   },
   "birds_frame": {
-    "dataset_count": 0,
-    "doi": null,
+    "citation": "GBIF.org (2026-12-21) GBIF Occurrence Download https://doi.org/10.15468/dl.cvgj5k",
+    "dataset_count": 2,
+    "doi": "10.15468/dl.cvgj5k",
     "format": "DWCA",
-    "gbif_size_bytes": 0,
+    "gbif_size_bytes": 275796856,
     "key": "0010995-261214114630708",
+    "local_path": "data/gbif/birds_frame_0010995-261214114630708.zip",
     "predicate": {
       "predicates": [
         {
@@ -2030,7 +2032,8 @@
       ],
       "type": "and"
     },
-    "status": "RUNNING",
+    "sha256": "4235202d8623f912f08109d7707cdb98b4b1a62ce8b16e7381566c2fcb9e9004",
+    "status": "SUCCEEDED",
     "submitted": "2026-12-21T07:57:09Z",
     "total_records": 1049415
   }
