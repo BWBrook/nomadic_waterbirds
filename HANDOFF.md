@@ -1,6 +1,16 @@
 # Nomadic Waterbirds: Successor Handoff
 
-Updated: 2026-09-05
+Updated: 2026-12-21
+
+> **2026-12-21 update — read first.** Barry has ruled that the project must be
+> reproducible from openly downloadable public data only. The eBird Basic
+> Dataset request was never sent and is withdrawn. Bird data now come from
+> GBIF: Birdata protocol surveys (primary), the EOD eBird copy (secondary) and
+> the 1983–2018 Australian Waterbird Surveys (validation). See
+> `docs/decision_memo_026_public_bird_data.md`. Sections below that describe
+> the project as awaiting an eBird request are historical. Current work:
+> widen the wetland set around aerial-survey wetlands and extend hydrology to
+> 1987–2024.
 
 This is the restart note for a fresh agent working directly in
 `/Users/bwbrook/papers/nomadic_waterbirds`. Start here rather than rebuilding
@@ -205,7 +215,6 @@ only when the current request authorizes them.
 
 ## Immediate Successor Decision
 
-The project is `awaiting external input`, not `in execution`. Establish whether
-the eBird request is unsent, submitted, or delivered, then recommend one
-coherent scientific tranche. Do not reopen hydrology or engineering cleanup
+Superseded 2026-12-21: the project is back `in execution` on the public-data
+route in Decision Memo 026. There is no external input to wait for. Do not reopen hydrology or engineering cleanup
 unless the live science exposes a material need.
