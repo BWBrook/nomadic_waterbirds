@@ -32,6 +32,8 @@ waterbirds project.
   003 public metadata and product-access checks.
 - [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
   the frozen Birdata and EOD download.
+- [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed
+  before outcomes were seen.
 - [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
   observers' own water history, with no satellite history. Main result so far.
 - [regional_context_042.md](regional_context_042.md): regional water scarcity and
