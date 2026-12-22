@@ -54,6 +54,9 @@ def main() -> None:
          "Built by `scripts/summarise_validation_034.py` from `R/validate_guild_034.R` and "
          "`R/fit_guild_033.R`. Gains are held-out log-score differences per held-out row "
          "(positive = the richer model predicts better).", "",
+         "**The refill rows in sections 3 and 4 do not test H1.** Their reference class includes dry lakes. "
+         "See refill_check_035.md for the comparison at matched current water. The section 4 thresholds come from "
+         "single-species simulations and are approximate for multi-species guild models.", "",
          "## 1. Out-of-sample gain by model step", "",
          "| Guild | Fold type | Step | Rows | Mean gain/row (95% CI, unit bootstrap) | Median gain per unit-species | Share improved |",
          "| --- | --- | --- | ---: | --- | ---: | ---: |"]

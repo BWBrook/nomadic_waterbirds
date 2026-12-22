@@ -32,6 +32,10 @@ waterbirds project.
   003 public metadata and product-access checks.
 - [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
   the frozen Birdata and EOD download.
+- [refill_check_035.md](refill_check_035.md): refill effect at matched current
+  water, with its held-out test. Read before validation_034_summary.md.
+- [validation_034_summary.md](validation_034_summary.md): blocked validation of
+  the first guild models.
 - [analysis_design_031.md](analysis_design_031.md): current analysis design
   (hydrological memory at matched current water), with review dispositions.
 - [reviews/](reviews/): verbatim independent reviews by other-lab models.
