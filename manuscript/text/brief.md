@@ -1,6 +1,6 @@
 # After a dry year, fewer fish-eating birds
 
-> **Draft for review, 22 December 2026. Not peer reviewed, and not for citation.**
+> **Draft for review, 22 December 2026. Not peer reviewed, and not for citation.** A later recheck weakened the main result, and this text has not yet been updated.
 
 **A two-page summary.** Barry W. Brook, University of Tasmania, with the AI systems named at the end.
 
@@ -20,7 +20,7 @@ Each October, observers fly over eastern Australia, count waterbirds and note ho
 
 ![Each row shows how many birds were counted after a dry year, compared with the same wetlands after a wetter year. Points left of the dark line mean fewer birds. The bars show the plausible range. "New" wetlands are ones we had not looked at before.](../figures/fig1_groups.png){#fig-brief width=78%}
 
-Large waders, such as ibis, spoonbills and herons, were also fewer. We had expected more of them, and more ducks. Neither happened.
+Large waders, such as ibis and herons, were also fewer. We had expected more of them, and more ducks. Neither happened.
 
 ## How sure are we?
 

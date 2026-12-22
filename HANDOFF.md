@@ -17,7 +17,12 @@ Updated: 2026-12-21
 > (`docs/gbif_downloads_026_manifest.json`) to wetlands, then build
 > checklist-level data for the observation model.
 
-> **2026-12-22, latest.** Read `docs/fresh_result_061.md` first. Fish-eaters are
+> **2026-12-22, latest.** Read `docs/recheck_067.md` first. The second reviews
+> undercut the 36% result: with their faults fixed it is borderline and fades
+> under closer water matching. Do not rewrite `manuscript/` until Barry has chosen
+> the framing.
+>
+> **Superseded the same day.** See `docs/fresh_result_061.md`. Fish-eaters are
 > about 36% fewer (16-51%) at a typical wetland that was dry the previous
 > October. Large waders fall too. The 70% and 78% figures below and in the first
 > draft are withdrawn. Next: rewrite `manuscript/` around this, then a second

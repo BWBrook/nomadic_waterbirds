@@ -1,6 +1,6 @@
 # Fewer fish-eating birds, led by pelicans, on Australian wetlands that were dry a year earlier
 
-> **Draft for review, 22 December 2026. Not for citation.** An earlier draft reported a much larger effect. Section 3.4 explains why that figure was withdrawn.
+> **Draft for review, 22 December 2026. Not for citation.** A later recheck weakened the main result (`docs/recheck_067.md`), and this text has not yet been updated. An earlier draft reported a much larger effect. Section 3.4 explains why that figure was withdrawn.
 
 <div id="authors"></div>
 

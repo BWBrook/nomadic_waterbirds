@@ -42,7 +42,10 @@ waterbirds project.
   inconclusive, eBird fails to replicate; also the within-lake check.
 - [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed
   before outcomes were seen.
-- [fresh_result_061.md](fresh_result_061.md): **current main result**, with its
+- [recheck_067.md](recheck_067.md): **read first.** Recheck after the second reviews. The
+  stage 061 result is borderline once the faults are fixed. Placebo in time:
+  [placebo_066.md](placebo_066.md). Reviews: `reviews/draft_065_*.md`.
+- [fresh_result_061.md](fresh_result_061.md): the superseded main result, with its
   plan in [plan_fresh_061.md](plan_fresh_061.md). Replaces earlier effect sizes.
 - [plan_clean_060.md](plan_clean_060.md): the smaller clean test, not supported.
 - [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
