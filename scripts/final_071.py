@@ -126,12 +126,12 @@ def main():
     v = r67.visits(strict=True)
     a = pd.read_csv(ROOT / "data/figshare/aws_1983_2019_1a.csv", low_memory=False)
     a = a[(a.Program == "EAWS") & (a.Year >= 2008)].rename(columns={"Wetland ID": "id", "Year": "year"})
-    s = pd.read_csv(ROOT / "docs/wetland_frame_screen_026.csv").dropna(subset=["uid"]).set_index("aws_wetland_id").uid
-    a["uid"] = [s.get(i, f"id{i}") for i in a.id]
+    ids = r67.visits(strict=True).attrs["ids"]  # only sites kept in the sample
+    a = a[a.id.isin(ids)]; a["uid"] = a.id.map(ids)
     pel = a[a.Common_name == "Australian pelican"].groupby(["uid", "year"]).Sum_of_count.sum()
     v["pel"] = pel.reindex(pd.MultiIndex.from_frame(v[["uid", "year"]])).fillna(0).values
     v["nopel"] = (v.Pi - v.pel).clip(lower=0)
-    area = a.groupby(["uid", "id", "year"]).Wetland_Area.max().groupby(["uid", "id"]).agg(["min", "max", lambda q: q.isna().any()])
+    area = a.groupby(["uid", "id", "year"]).Wetland_Area.max().groupby(["uid", "id"]).agg(["min", "max", lambda q: q.isna().any() or (q <= 0).any()])
     bad = area[(area.iloc[:, 2]) | (area["max"] > 1.5 * area["min"])].index.get_level_values(0).unique()
     m = {c: r67.match(v, c) for c in (5, 10, 15, 20, 25, 100)}
     d = m[25]; J = []
@@ -158,6 +158,9 @@ def main():
     z = r67.visits(strict=True, drop_surveyed=True)
     for c in (25, 10):
         q = r67.match(z, c); add(f"check: no zero readings with a surveyed area, within {c}", P, q, L(q.Pi))
+    z = r67.visits(strict=True, checked_merges=True)
+    for c in (25, 10):
+        q = r67.match(z, c); add(f"check: sites merged only where the map match was checked, within {c}", P, q, L(q.Pi))
     for y in (2012, 2016):
         q = r67.match(v[v.year != y], 10); add(f"check: without {y}, within 10", P, q, L(q.Pi))
     add("check: without pelicans, within 10", P, m[10], L(m[10].nopel))
@@ -186,6 +189,10 @@ def main():
     for c in (25, 10):
         q = m[c].groupby(["uid", "refill"]).percent_full.mean().unstack()
         row(f"fullness_gap_within_wetlands_{c}", "all groups", round((q[1] - q[0]).mean(), 2), "refilled minus comparison, percentage points, each wetland weighted equally")
+        w = next(q for q in R if q["item"] == f"all_within_{c}" and q["group"] == P)
+        se = np.log(w["upper"] / w["lower"]) / 3.92
+        row(f"smallest_decline_likely_seen_{c}", P, round(100 * (1 - np.exp(-2.8 * se)), 1), "percent, 80% power, normal approximation from the interval width")
+        row(f"times_the_information_for_a_20_percent_decline_{c}", P, round((2.8 * se / np.log(1.25)) ** 2, 1), "same approximation")
     R += pd.read_csv(ROOT / "artifacts/size_071.csv").to_dict("records")
     for r in pd.read_csv(ROOT / "artifacts/recheck_067_ladder.csv").itertuples():
         R.append(dict(item=f"corrections one at a time: {r.step}", group=r.group, estimate=round(r.ratio, 4), lower=round(r.lo_bandyear, 4), upper=round(r.hi_bandyear, 4), p=round(r.p_bandyear, 3),

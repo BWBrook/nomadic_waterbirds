@@ -22,7 +22,7 @@ Updated: 2026-12-21
 > under closer water matching. Barry chose to write
 > it up as an unresolved effect, as a living paper, and to decide about a
 > journal once he has read it. That version is in `manuscript/`; its numbers
-> come from `scripts/final_068.py`. Do not submit it or post a preprint.
+> come from `scripts/final_071.py`. Do not submit it or post a preprint.
 >
 > **Superseded the same day.** See `docs/fresh_result_061.md`. Fish-eaters are
 > about 36% fewer (16-51%) at a typical wetland that was dry the previous

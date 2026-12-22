@@ -1,119 +1,151 @@
 item,group,estimate,lower,upper,p,n_refilled,n_comparison,wetlands,status,note
-all_within_25,Fish-eaters,0.6636,0.4478,0.9832,0.0392,135.0,244.0,112.0,current,clusters: band-year
-all_within_25,Large waders,0.6801,0.4646,0.9954,0.0479,135.0,244.0,112.0,current,clusters: band-year
-all_within_25,Ducks,0.6377,0.3843,1.0584,0.0794,135.0,244.0,112.0,current,clusters: band-year
-all_within_25,Herbivores,0.7139,0.3755,1.3576,0.3243,135.0,244.0,112.0,current,clusters: band-year
-all_within_25,Shorebirds,0.825,0.489,1.3921,0.5004,135.0,244.0,112.0,current,clusters: band-year
-all_within_25,Fish-eaters against the other four,0.9334,0.6426,1.3557,0.7184,135.0,244.0,112.0,current,clusters: band-year
-all_within_10,Fish-eaters,0.8354,0.5548,1.2579,0.3861,103.0,171.0,90.0,current,clusters: band-year
-all_within_10,Large waders,0.8475,0.5978,1.2014,0.3503,103.0,171.0,90.0,current,clusters: band-year
-all_within_10,Ducks,0.6607,0.3831,1.1394,0.1428,103.0,171.0,90.0,current,clusters: band-year
-all_within_10,Herbivores,0.6501,0.3333,1.2679,0.2013,103.0,171.0,90.0,current,clusters: band-year
-all_within_10,Shorebirds,0.8212,0.4703,1.4338,0.5682,103.0,171.0,90.0,current,clusters: band-year
-all_within_10,Fish-eaters against the other four,1.1298,0.8191,1.5584,0.4481,103.0,171.0,90.0,current,clusters: band-year
-new_within_25,Fish-eaters,0.5668,0.3552,0.9043,0.0168,51.0,72.0,42.0,current,clusters: band-year
-new_within_25,Large waders,0.4817,0.2439,0.9514,0.0324,51.0,72.0,42.0,current,clusters: band-year
-new_within_25,Ducks,0.4628,0.234,0.9155,0.0281,51.0,72.0,42.0,current,clusters: band-year
-new_within_25,Herbivores,0.6855,0.3491,1.3463,0.2637,51.0,72.0,42.0,current,clusters: band-year
-new_within_25,Shorebirds,0.928,0.6628,1.2992,0.6738,51.0,72.0,42.0,current,clusters: band-year
-new_within_25,Fish-eaters against the other four,0.9236,0.5243,1.6268,0.7853,51.0,72.0,42.0,current,clusters: band-year
-new_within_10,Fish-eaters,0.7077,0.4679,1.0704,0.1052,35.0,46.0,30.0,current,clusters: band-year
-new_within_10,Large waders,0.7976,0.5185,1.2271,0.3215,35.0,46.0,30.0,current,clusters: band-year
-new_within_10,Ducks,0.3501,0.1809,0.6777,0.0032,35.0,46.0,30.0,current,clusters: band-year
-new_within_10,Herbivores,0.607,0.3244,1.1358,0.1144,35.0,46.0,30.0,current,clusters: band-year
-new_within_10,Shorebirds,1.2567,0.8405,1.8791,0.2897,35.0,46.0,30.0,current,clusters: band-year
-new_within_10,Fish-eaters against the other four,1.0417,0.6479,1.6748,0.8615,35.0,46.0,30.0,current,clusters: band-year
-all_within_5,Fish-eaters,0.8058,0.4521,1.4362,0.4983,66.0,91.0,61.0,current,clusters: band-year
-all_within_5,Large waders,0.9239,0.6522,1.3088,0.6544,66.0,91.0,61.0,current,clusters: band-year
-all_within_15,Fish-eaters,0.812,0.5343,1.234,0.3248,105.0,184.0,92.0,current,clusters: band-year
-all_within_15,Large waders,0.8662,0.6237,1.2031,0.3936,105.0,184.0,92.0,current,clusters: band-year
-all_within_20,Fish-eaters,0.6519,0.4395,0.9669,0.0323,130.0,237.0,108.0,current,clusters: band-year
-all_within_20,Large waders,0.6521,0.4484,0.9483,0.0228,130.0,237.0,108.0,current,clusters: band-year
-all_within_100,Fish-eaters,0.6436,0.4298,0.9639,0.0313,186.0,361.0,141.0,current,clusters: band-year
-all_within_100,Large waders,0.7384,0.5479,0.9951,0.0465,186.0,361.0,141.0,current,clusters: band-year
-"wetlands of the 10-point sample, 25-point visits",Fish-eaters,0.7355,0.4844,1.117,0.1469,112.0,219.0,90.0,current,clusters: band-year
-check: square clusters,Fish-eaters,0.6636,0.4401,1.0007,0.0509,135.0,244.0,112.0,current,clusters: 2-degree square
-check: without pelicans,Fish-eaters,0.804,0.5978,1.0812,0.145,135.0,244.0,112.0,current,clusters: band-year
-check: pelicans only,Fish-eaters,0.606,0.4024,0.9126,0.0139,135.0,244.0,112.0,current,clusters: band-year
-check: without 2009,Fish-eaters,0.6852,0.4541,1.0339,0.0744,127.0,223.0,108.0,current,clusters: band-year
-check: without 2010,Fish-eaters,0.6154,0.409,0.9258,0.019,127.0,216.0,106.0,current,clusters: band-year
-check: without 2011,Fish-eaters,0.6625,0.4378,1.0027,0.0517,117.0,194.0,98.0,current,clusters: band-year
-check: without 2012,Fish-eaters,0.8011,0.5707,1.1246,0.2045,113.0,196.0,98.0,current,clusters: band-year
-check: without 2013,Fish-eaters,0.6209,0.4082,0.9444,0.0228,124.0,215.0,106.0,current,clusters: band-year
-check: without 2014,Fish-eaters,0.6693,0.4462,1.0038,0.0528,127.0,232.0,110.0,current,clusters: band-year
-check: without 2015,Fish-eaters,0.6189,0.3979,0.9626,0.0302,110.0,199.0,93.0,current,clusters: band-year
-check: without 2016,Fish-eaters,0.821,0.5879,1.1467,0.2298,84.0,137.0,72.0,current,clusters: band-year
-check: without 2017,Fish-eaters,0.6271,0.4077,0.9646,0.0314,118.0,199.0,97.0,current,clusters: band-year
-check: without 2018,Fish-eaters,0.7284,0.4465,1.1884,0.2217,124.0,216.0,104.0,current,clusters: band-year
-check: without 2019,Fish-eaters,0.6343,0.4026,0.9996,0.0497,108.0,197.0,94.0,current,clusters: band-year
-check: recorded area present and steady,Fish-eaters,0.7019,0.4743,1.0388,0.0826,127.0,236.0,106.0,current,clusters: band-year
-check: completely dry before,Fish-eaters,0.5992,0.3958,0.9071,0.014,109.0,197.0,93.0,current,clusters: band-year
-check: log(0.5+count),Fish-eaters,0.6351,0.409,0.9861,0.0431,135.0,244.0,112.0,current,clusters: band-year
-check: log(2+count),Fish-eaters,0.6945,0.4929,0.9785,0.0351,135.0,244.0,112.0,current,clusters: band-year
-"seen or not, percentage points, within 25",Fish-eaters,-6.2088,-14.6388,2.2212,0.1435,135.0,244.0,112.0,current,clusters: band-year
-"seen or not, percentage points, within 10",Fish-eaters,-4.4272,-12.3811,3.5268,0.3014,103.0,171.0,90.0,current,clusters: band-year
-check: within band and year,Fish-eaters,0.6072,0.1906,1.9341,0.2449,135.0,244.0,112.0,current,clusters: 2-degree square
-placebo: dry the year after,Fish-eaters,1.1228,0.7212,1.7481,0.6222,89.0,145.0,74.0,current,clusters: band-year
-seen_percent_refilled_within_25,Fish-eaters,43.0,,,,,,,current,unadjusted
-mean_count_refilled_within_25,Fish-eaters,39.0,,,,,,,current,unadjusted
-seen_percent_comparison_within_25,Fish-eaters,54.5,,,,,,,current,unadjusted
-mean_count_comparison_within_25,Fish-eaters,79.8,,,,,,,current,unadjusted
-seen_percent_refilled_within_25,Large waders,40.0,,,,,,,current,unadjusted
-mean_count_refilled_within_25,Large waders,33.3,,,,,,,current,unadjusted
-seen_percent_comparison_within_25,Large waders,43.0,,,,,,,current,unadjusted
-mean_count_comparison_within_25,Large waders,39.7,,,,,,,current,unadjusted
-seen_percent_refilled_within_25,Ducks,57.8,,,,,,,current,unadjusted
-mean_count_refilled_within_25,Ducks,802.2,,,,,,,current,unadjusted
-seen_percent_comparison_within_25,Ducks,70.1,,,,,,,current,unadjusted
-mean_count_comparison_within_25,Ducks,1182.0,,,,,,,current,unadjusted
-seen_percent_refilled_within_25,Herbivores,57.0,,,,,,,current,unadjusted
-mean_count_refilled_within_25,Herbivores,284.8,,,,,,,current,unadjusted
-seen_percent_comparison_within_25,Herbivores,69.3,,,,,,,current,unadjusted
-mean_count_comparison_within_25,Herbivores,294.1,,,,,,,current,unadjusted
-seen_percent_refilled_within_25,Shorebirds,35.6,,,,,,,current,unadjusted
-mean_count_refilled_within_25,Shorebirds,64.3,,,,,,,current,unadjusted
-seen_percent_comparison_within_25,Shorebirds,32.8,,,,,,,current,unadjusted
-mean_count_comparison_within_25,Shorebirds,161.6,,,,,,,current,unadjusted
+all_within_25,Fish-eaters,0.6736,0.4701,0.9999,0.0499,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_25,Large waders,0.6881,0.4675,1.0016,0.0516,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_25,Ducks,0.6313,0.3463,1.0562,0.0784,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_25,Herbivores,0.742,0.3869,1.4285,0.4056,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_25,Shorebirds,0.7967,0.4743,1.3354,0.4262,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_25,Fish-eaters against the other four,0.9463,0.6316,1.4106,0.7736,132.0,240.0,109.0,current,93 clusters: band-year
+all_within_10,Fish-eaters,0.86,0.6133,1.4514,0.4898,100.0,168.0,87.0,current,84 clusters: band-year
+all_within_10,Large waders,0.8697,0.6437,1.3697,0.4461,100.0,168.0,87.0,current,84 clusters: band-year
+all_within_10,Ducks,0.6513,0.3373,1.1837,0.1426,100.0,168.0,87.0,current,84 clusters: band-year
+all_within_10,Herbivores,0.6922,0.3819,1.4482,0.3043,100.0,168.0,87.0,current,84 clusters: band-year
+all_within_10,Shorebirds,0.7864,0.4655,1.3833,0.4617,100.0,168.0,87.0,current,84 clusters: band-year
+all_within_10,Fish-eaters against the other four,1.1541,0.8214,1.659,0.365,100.0,168.0,87.0,current,84 clusters: band-year
+new_within_25,Fish-eaters,0.575,0.3668,0.9138,0.0194,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_25,Large waders,0.4982,0.2142,0.9927,0.0475,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_25,Ducks,0.4406,0.1975,0.9696,0.0412,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_25,Herbivores,0.7773,0.3916,1.5549,0.4459,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_25,Shorebirds,0.8451,0.5759,1.2189,0.3832,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_25,Fish-eaters against the other four,0.9331,0.5153,1.7771,0.8235,48.0,68.0,39.0,current,61 clusters: band-year
+new_within_10,Fish-eaters,0.744,0.4579,1.1359,0.1731,32.0,43.0,27.0,current,49 clusters: band-year
+new_within_10,Large waders,0.847,0.4965,1.3811,0.5022,32.0,43.0,27.0,current,49 clusters: band-year
+new_within_10,Ducks,0.2992,0.1582,0.5327,0.0014,32.0,43.0,27.0,current,49 clusters: band-year
+new_within_10,Herbivores,0.7164,0.3378,1.5205,0.3438,32.0,43.0,27.0,current,49 clusters: band-year
+new_within_10,Shorebirds,1.0985,0.7172,1.773,0.6751,32.0,43.0,27.0,current,49 clusters: band-year
+new_within_10,Fish-eaters against the other four,1.1133,0.6607,1.7802,0.6394,32.0,43.0,27.0,current,49 clusters: band-year
+all_within_5,Fish-eaters,0.8058,0.4876,1.4764,0.4906,66.0,91.0,61.0,current,61 clusters: band-year
+all_within_5,Large waders,0.9239,0.6436,1.357,0.6555,66.0,91.0,61.0,current,61 clusters: band-year
+all_within_15,Fish-eaters,0.8374,0.5844,1.426,0.4243,102.0,181.0,89.0,current,87 clusters: band-year
+all_within_15,Large waders,0.8906,0.6611,1.3752,0.4996,102.0,181.0,89.0,current,87 clusters: band-year
+all_within_20,Fish-eaters,0.6618,0.4539,0.9847,0.0417,127.0,233.0,105.0,current,92 clusters: band-year
+all_within_20,Large waders,0.6607,0.4477,0.9543,0.0312,127.0,233.0,105.0,current,92 clusters: band-year
+all_within_100,Fish-eaters,0.6506,0.4503,0.982,0.0402,182.0,355.0,138.0,current,99 clusters: band-year
+all_within_100,Large waders,0.7391,0.5429,1.0028,0.0531,182.0,355.0,138.0,current,99 clusters: band-year
+"wetlands of the 10-point sample, 25-point visits",Fish-eaters,0.75,0.5273,1.199,0.2004,109.0,215.0,87.0,current,92 clusters: band-year
+clusters: band-year,Fish-eaters,0.6736,0.4737,1.0026,0.0522,132.0,240.0,109.0,current,93 clusters: band-year
+"clusters: band-year, within band and year",Fish-eaters,0.6181,0.4167,0.9436,0.0356,132.0,240.0,109.0,current,93 clusters: band-year
+clusters: 2-degree square,Fish-eaters,0.6736,0.4496,1.0415,0.0734,132.0,240.0,109.0,current,36 clusters: 2-degree square
+"clusters: 2-degree square, within band and year",Fish-eaters,0.6181,0.2541,1.6667,0.2578,132.0,240.0,109.0,current,36 clusters: 2-degree square
+clusters: wetland,Fish-eaters,0.6736,0.4722,0.9566,0.0275,132.0,240.0,109.0,current,109 clusters: wetland
+"clusters: wetland, within band and year",Fish-eaters,0.6181,0.3695,1.0199,0.0596,132.0,240.0,109.0,current,109 clusters: wetland
+clusters: year,Fish-eaters,0.6736,0.4543,1.1525,0.132,132.0,240.0,109.0,current,11 clusters: year
+"clusters: year, within band and year",Fish-eaters,0.6181,0.4431,1.3538,0.175,132.0,240.0,109.0,current,11 clusters: year
+new_mapped_within_25,Fish-eaters,0.7792,0.3981,1.6434,0.4644,27.0,47.0,21.0,current,46 clusters: band-year
+new_mapped_within_25,Ducks,0.5251,0.2311,1.271,0.135,27.0,47.0,21.0,current,46 clusters: band-year
+new_mapped_within_10,Fish-eaters,1.2485,0.5882,2.2543,0.5098,20.0,32.0,17.0,current,36 clusters: band-year
+new_mapped_within_10,Ducks,0.5708,0.1814,1.7446,0.2891,20.0,32.0,17.0,current,36 clusters: band-year
+new_unmapped_within_25,Fish-eaters,0.407,0.1264,2.2939,0.1727,21.0,21.0,18.0,current,33 clusters: band-year
+new_unmapped_within_25,Ducks,0.5652,0.0463,6.3292,0.5016,21.0,21.0,18.0,current,33 clusters: band-year
+new_unmapped_within_10,Fish-eaters,0.6038,0.1139,3.1997,0.3413,12.0,11.0,10.0,current,22 clusters: band-year
+new_unmapped_within_10,Ducks,0.2616,0.2068,0.3308,0.0762,12.0,11.0,10.0,current,22 clusters: band-year
+"check: no zero readings with a surveyed area, within 25",Fish-eaters,0.6892,0.4863,1.0254,0.0665,131.0,239.0,108.0,current,93 clusters: band-year
+"check: no zero readings with a surveyed area, within 10",Fish-eaters,0.8983,0.6465,1.5391,0.6227,99.0,167.0,86.0,current,84 clusters: band-year
+"check: sites merged only where the map match was checked, within 25",Fish-eaters,0.6736,0.4694,1.0026,0.0519,132.0,240.0,109.0,current,93 clusters: band-year
+"check: sites merged only where the map match was checked, within 10",Fish-eaters,0.86,0.6191,1.456,0.4877,100.0,168.0,87.0,current,84 clusters: band-year
+"check: without 2012, within 10",Fish-eaters,1.0914,0.714,1.8283,0.6869,85.0,132.0,75.0,current,76 clusters: band-year
+"check: without 2016, within 10",Fish-eaters,1.0793,0.7313,1.6649,0.6864,60.0,92.0,53.0,current,74 clusters: band-year
+"check: without pelicans, within 10",Fish-eaters,0.9784,0.758,1.4956,0.8935,100.0,168.0,87.0,current,84 clusters: band-year
+check: without pelicans,Fish-eaters,0.7975,0.6193,1.09,0.1313,132.0,240.0,109.0,current,93 clusters: band-year
+check: pelicans only,Fish-eaters,0.6343,0.435,0.9349,0.0181,132.0,240.0,109.0,current,93 clusters: band-year
+check: without 2009,Fish-eaters,0.6952,0.4822,1.0686,0.0933,124.0,220.0,105.0,current,85 clusters: band-year
+check: without 2010,Fish-eaters,0.6238,0.4301,0.9323,0.0245,124.0,212.0,103.0,current,85 clusters: band-year
+check: without 2011,Fish-eaters,0.6734,0.4679,1.0181,0.0596,114.0,190.0,95.0,current,81 clusters: band-year
+check: without 2012,Fish-eaters,0.8196,0.5699,1.1567,0.2557,110.0,192.0,95.0,current,84 clusters: band-year
+check: without 2013,Fish-eaters,0.6302,0.4276,0.9538,0.0307,121.0,211.0,103.0,current,83 clusters: band-year
+check: without 2014,Fish-eaters,0.6791,0.454,1.0209,0.0635,124.0,228.0,107.0,current,86 clusters: band-year
+check: without 2015,Fish-eaters,0.6277,0.4104,0.9761,0.0374,108.0,196.0,91.0,current,80 clusters: band-year
+check: without 2016,Fish-eaters,0.8427,0.6065,1.1852,0.2968,82.0,134.0,70.0,current,84 clusters: band-year
+check: without 2017,Fish-eaters,0.6358,0.4063,0.9789,0.0395,116.0,196.0,95.0,current,83 clusters: band-year
+check: without 2018,Fish-eaters,0.7307,0.478,1.2293,0.2273,122.0,214.0,102.0,current,84 clusters: band-year
+check: without 2019,Fish-eaters,0.6456,0.4255,1.042,0.0683,106.0,195.0,92.0,current,79 clusters: band-year
+check: recorded area present and steady,Fish-eaters,0.7178,0.4998,1.0792,0.1112,124.0,232.0,103.0,current,93 clusters: band-year
+check: completely dry before,Fish-eaters,0.6087,0.4096,0.909,0.0203,106.0,193.0,90.0,current,85 clusters: band-year
+check: log(0.5+count),Fish-eaters,0.6443,0.4343,1.0034,0.0519,132.0,240.0,109.0,current,93 clusters: band-year
+check: log(2+count),Fish-eaters,0.7051,0.5168,0.9938,0.0459,132.0,240.0,109.0,current,93 clusters: band-year
+"seen or not, percentage points, within 25",Fish-eaters,-6.3597,-13.6118,2.8633,0.1432,132.0,240.0,109.0,current,93 clusters: band-year
+"seen or not, percentage points, within 10",Fish-eaters,-4.6643,-14.1578,4.8148,0.2891,100.0,168.0,87.0,current,84 clusters: band-year
+placebo: dry the year after,Fish-eaters,1.1228,0.7075,1.8063,0.6209,89.0,145.0,74.0,current,75 clusters: band-year
+placebo: allowing for last year's water,Fish-eaters,0.9613,0.5309,1.7531,0.9007,89.0,145.0,74.0,current,75 clusters: band-year
+seen_percent_refilled_within_25,Fish-eaters,43.2,,,,,,,current,unadjusted
+mean_count_refilled_within_25,Fish-eaters,39.8,,,,,,,current,unadjusted
+seen_percent_comparison_within_25,Fish-eaters,54.6,,,,,,,current,unadjusted
+mean_count_comparison_within_25,Fish-eaters,80.4,,,,,,,current,unadjusted
+seen_percent_refilled_within_25,Large waders,40.2,,,,,,,current,unadjusted
+mean_count_refilled_within_25,Large waders,33.9,,,,,,,current,unadjusted
+seen_percent_comparison_within_25,Large waders,42.9,,,,,,,current,unadjusted
+mean_count_comparison_within_25,Large waders,40.1,,,,,,,current,unadjusted
+seen_percent_refilled_within_25,Ducks,58.3,,,,,,,current,unadjusted
+mean_count_refilled_within_25,Ducks,819.0,,,,,,,current,unadjusted
+seen_percent_comparison_within_25,Ducks,70.0,,,,,,,current,unadjusted
+mean_count_comparison_within_25,Ducks,1201.4,,,,,,,current,unadjusted
+seen_percent_refilled_within_25,Herbivores,58.3,,,,,,,current,unadjusted
+mean_count_refilled_within_25,Herbivores,291.3,,,,,,,current,unadjusted
+seen_percent_comparison_within_25,Herbivores,70.0,,,,,,,current,unadjusted
+mean_count_comparison_within_25,Herbivores,298.9,,,,,,,current,unadjusted
+seen_percent_refilled_within_25,Shorebirds,34.8,,,,,,,current,unadjusted
+mean_count_refilled_within_25,Shorebirds,65.6,,,,,,,current,unadjusted
+seen_percent_comparison_within_25,Shorebirds,32.9,,,,,,,current,unadjusted
+mean_count_comparison_within_25,Shorebirds,164.3,,,,,,,current,unadjusted
 median_fullness_refilled_within_25,all groups,80.0,,,,,,,current,
-mean_fullness_refilled_within_25,all groups,70.0,,,,,,,current,
+mean_fullness_refilled_within_25,all groups,70.5,,,,,,,current,
 median_fullness_comparison_within_25,all groups,90.0,,,,,,,current,
-mean_fullness_comparison_within_25,all groups,77.3,,,,,,,current,
-seen_percent_refilled_within_10,Fish-eaters,43.7,,,,,,,current,unadjusted
-mean_count_refilled_within_10,Fish-eaters,38.1,,,,,,,current,unadjusted
-seen_percent_comparison_within_10,Fish-eaters,52.6,,,,,,,current,unadjusted
-mean_count_comparison_within_10,Fish-eaters,89.3,,,,,,,current,unadjusted
-seen_percent_refilled_within_10,Large waders,42.7,,,,,,,current,unadjusted
-mean_count_refilled_within_10,Large waders,32.2,,,,,,,current,unadjusted
-seen_percent_comparison_within_10,Large waders,39.2,,,,,,,current,unadjusted
-mean_count_comparison_within_10,Large waders,40.3,,,,,,,current,unadjusted
-seen_percent_refilled_within_10,Ducks,57.3,,,,,,,current,unadjusted
-mean_count_refilled_within_10,Ducks,951.5,,,,,,,current,unadjusted
+mean_fullness_comparison_within_25,all groups,77.9,,,,,,,current,
+seen_percent_refilled_within_10,Fish-eaters,44.0,,,,,,,current,unadjusted
+mean_count_refilled_within_10,Fish-eaters,39.1,,,,,,,current,unadjusted
+seen_percent_comparison_within_10,Fish-eaters,53.0,,,,,,,current,unadjusted
+mean_count_comparison_within_10,Fish-eaters,90.3,,,,,,,current,unadjusted
+seen_percent_refilled_within_10,Large waders,43.0,,,,,,,current,unadjusted
+mean_count_refilled_within_10,Large waders,33.0,,,,,,,current,unadjusted
+seen_percent_comparison_within_10,Large waders,39.3,,,,,,,current,unadjusted
+mean_count_comparison_within_10,Large waders,40.7,,,,,,,current,unadjusted
+seen_percent_refilled_within_10,Ducks,58.0,,,,,,,current,unadjusted
+mean_count_refilled_within_10,Ducks,978.1,,,,,,,current,unadjusted
 seen_percent_comparison_within_10,Ducks,69.6,,,,,,,current,unadjusted
-mean_count_comparison_within_10,Ducks,1380.5,,,,,,,current,unadjusted
-seen_percent_refilled_within_10,Herbivores,58.3,,,,,,,current,unadjusted
-mean_count_refilled_within_10,Herbivores,232.5,,,,,,,current,unadjusted
-seen_percent_comparison_within_10,Herbivores,67.3,,,,,,,current,unadjusted
-mean_count_comparison_within_10,Herbivores,283.2,,,,,,,current,unadjusted
-seen_percent_refilled_within_10,Shorebirds,35.9,,,,,,,current,unadjusted
-mean_count_refilled_within_10,Shorebirds,58.6,,,,,,,current,unadjusted
+mean_count_comparison_within_10,Ducks,1405.0,,,,,,,current,unadjusted
+seen_percent_refilled_within_10,Herbivores,60.0,,,,,,,current,unadjusted
+mean_count_refilled_within_10,Herbivores,239.5,,,,,,,current,unadjusted
+seen_percent_comparison_within_10,Herbivores,67.9,,,,,,,current,unadjusted
+mean_count_comparison_within_10,Herbivores,288.1,,,,,,,current,unadjusted
+seen_percent_refilled_within_10,Shorebirds,35.0,,,,,,,current,unadjusted
+mean_count_refilled_within_10,Shorebirds,60.2,,,,,,,current,unadjusted
 seen_percent_comparison_within_10,Shorebirds,33.3,,,,,,,current,unadjusted
-mean_count_comparison_within_10,Shorebirds,104.6,,,,,,,current,unadjusted
-median_fullness_refilled_within_10,all groups,80.0,,,,,,,current,
-mean_fullness_refilled_within_10,all groups,73.1,,,,,,,current,
+mean_count_comparison_within_10,Shorebirds,106.5,,,,,,,current,unadjusted
+median_fullness_refilled_within_10,all groups,84.83695652173913,,,,,,,current,
+mean_fullness_refilled_within_10,all groups,73.9,,,,,,,current,
 median_fullness_comparison_within_10,all groups,90.0,,,,,,,current,
-mean_fullness_comparison_within_10,all groups,80.1,,,,,,,current,
-"false alarms: original_shuffle, shared 0.0, carry-over 0.0",Fish-eaters,10.7,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: studentised_shuffle, shared 0.0, carry-over 0.0",Fish-eaters,6.0,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: wild_band_year, shared 0.0, carry-over 0.0",Fish-eaters,7.2,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: original_shuffle, shared 0.25, carry-over 0.0",Fish-eaters,11.8,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: studentised_shuffle, shared 0.25, carry-over 0.0",Fish-eaters,6.8,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: wild_band_year, shared 0.25, carry-over 0.0",Fish-eaters,5.5,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: original_shuffle, shared 0.25, carry-over 0.6",Fish-eaters,16.7,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: studentised_shuffle, shared 0.25, carry-over 0.6",Fish-eaters,11.2,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: wild_band_year, shared 0.25, carry-over 0.6",Fish-eaters,7.7,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: original_shuffle, shared 0.5, carry-over 0.6",Fish-eaters,19.3,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: studentised_shuffle, shared 0.5, carry-over 0.6",Fish-eaters,14.2,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
-"false alarms: wild_band_year, shared 0.5, carry-over 0.6",Fish-eaters,6.5,,,,,,,current,percent of 600 simulated data sets without an effect that gave p < 0.05
+mean_fullness_comparison_within_10,all groups,80.8,,,,,,,current,
+fullness_gap_within_wetlands_25,all groups,-0.82,,,,,,,current,"refilled minus comparison, percentage points, each wetland weighted equally"
+smallest_decline_likely_seen_25,Fish-eaters,41.7,,,,,,,current,"percent, 80% power, normal approximation from the interval width"
+times_the_information_for_a_20_percent_decline_25,Fish-eaters,5.8,,,,,,,current,same approximation
+fullness_gap_within_wetlands_10,all groups,-0.66,,,,,,,current,"refilled minus comparison, percentage points, each wetland weighted equally"
+smallest_decline_likely_seen_10,Fish-eaters,46.0,,,,,,,current,"percent, 80% power, normal approximation from the interval width"
+times_the_information_for_a_20_percent_decline_10,Fish-eaters,7.6,,,,,,,current,same approximation
+"size: 60 wetlands, second draft, shuffle, shared 0, carry-over 0",Fish-eaters,7.2,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 60 wetlands, second draft, shuffle, shared 0.25, carry-over 0",Fish-eaters,7.4,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 60 wetlands, second draft, shuffle, shared 0.25, carry-over 0.6",Fish-eaters,9.1,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 60 wetlands, second draft, shuffle, shared 0.5, carry-over 0.6",Fish-eaters,10.7,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 135 wetlands, second draft, shuffle, shared 0, carry-over 0",Fish-eaters,7.8,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 135 wetlands, second draft, shuffle, shared 0.25, carry-over 0",Fish-eaters,12.1,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 135 wetlands, second draft, shuffle, shared 0.25, carry-over 0.6",Fish-eaters,16.9,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: 135 wetlands, second draft, shuffle, shared 0.5, carry-over 0.6",Fish-eaters,22.8,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 25 points, bootstrap, shared 0, carry-over 0",Fish-eaters,4.7,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 25 points, bootstrap, shared 0.25, carry-over 0",Fish-eaters,5.6,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 25 points, bootstrap, shared 0.25, carry-over 0.6",Fish-eaters,7.0,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 25 points, bootstrap, shared 0.5, carry-over 0.6",Fish-eaters,7.1,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 10 points, bootstrap, shared 0, carry-over 0",Fish-eaters,5.1,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 10 points, bootstrap, shared 0.25, carry-over 0",Fish-eaters,6.0,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 10 points, bootstrap, shared 0.25, carry-over 0.6",Fish-eaters,6.4,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
+"size: within 10 points, bootstrap, shared 0.5, carry-over 0.6",Fish-eaters,7.2,,,,,,,current,percent of 2000 data sets with zero effect; residuals drawn from the real ones; 499 draws per test
 corrections one at a time: as published,Fish-eaters,0.6356,0.4428,0.9123,0.007,187.0,281.0,135.0,current,999 bootstrap draws
 corrections one at a time: match both ways,Fish-eaters,0.6568,0.4531,0.9521,0.015,166.0,281.0,135.0,current,999 bootstrap draws
 corrections one at a time: + every species in the group,Fish-eaters,0.6588,0.4576,0.9485,0.024,166.0,281.0,135.0,current,999 bootstrap draws

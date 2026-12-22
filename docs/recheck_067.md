@@ -5,8 +5,14 @@ October) does not stand as a confirmed effect.** Not pre-specified: each change 
 fault that Codex or Gemini named after the result was known
 (`docs/reviews/draft_065_*.md`). Code: `scripts/recheck_067.py`.
 
-The paper quotes the final run of these estimates (`scripts/final_068.py`, 9,999 draws),
-which differs from this page in the second decimal at most.
+**Superseded in part.** A third pair of reviews (`reviews/draft_070_*.md`) led to a final run,
+`scripts/final_071.py`, which the paper quotes. Fish-eaters there are 0.67 (0.47-1.00) at 25
+points and 0.86 (0.61-1.45) at 10. Three statements below no longer stand:
+
+- the 1.28 (1.08-1.63) contrast between widths, which used an unsuitable bootstrap
+- the 11-19% false alarm rate, which used the corrected sample and crude errors. On the second
+  draft's own samples it is 7-23%.
+- the placebo as support for an effect. It is inconclusive.
 
 ## Faults confirmed
 

@@ -30,10 +30,12 @@ N = {"Pi": "Fish-eaters", "La": "Large waders", "Du": "Ducks", "He": "Herbivores
 BAD = f61.LINEAR + r"|\bRiv\b|\bRive\b|\bCree\b|\bCre\b|\bCk\b|Bore\b|Bore No|Sewage|Mokoan"
 
 
-def visits(strict=False, drop_surveyed=False):
+def visits(strict=False, drop_surveyed=False, checked_merges=False):
     """strict (used from stage 071) also drops sites named "Unnamed" and treats as unknown any
     fullness that contradicts the same visit: birds counted at 0% full, or two different readings.
-    drop_surveyed also treats 0% full as unknown where a positive area was surveyed."""
+    drop_surveyed also treats 0% full as unknown where a positive area was surveyed.
+    checked_merges merges sites only where the match to a mapped waterbody passed the checks of
+    docs/frame_031_units.csv, and otherwise keeps survey sites apart."""
     a = pd.read_csv(ROOT / "data/figshare/aws_1983_2019_1a.csv", low_memory=False)
     a = a[(a.Program == "EAWS") & (a.Year >= 2008)].rename(columns={"Wetland ID": "id", "Year": "year"})
     p = a.groupby("id").agg(name=("Name", "first"), la=("Latitude", np.ptp), lo=("Longitude", np.ptp), lat=("Latitude", "median"), lon=("Longitude", "median"))
@@ -41,6 +43,9 @@ def visits(strict=False, drop_surveyed=False):
     s = pd.read_csv(ROOT / "docs/wetland_frame_screen_026.csv").dropna(subset=["uid"]).set_index("aws_wetland_id").uid
     p["uid"] = [s.get(i, f"id{i}") for i in p.index]
     u = pd.read_csv(ROOT / "docs/frame_031_units.csv")
+    if checked_merges:
+        s = {int(i): q.uid for q in u.itertuples() for i in str(q.aws_ids).split(";")}
+        p["uid"] = [s.get(i, f"id{i}") for i in p.index]
     used = {int(x) for q in u.aws_ids.astype(str) for x in q.split(";")}
     b = a[a.id.isin(used)].groupby("id")[["Latitude", "Longitude"]].median()
     near = [np.hypot((b.Latitude - r.lat) * 111.2, (b.Longitude - r.lon) * 111.2 * np.cos(np.radians(r.lat))).min() for r in p.itertuples()]
@@ -66,6 +71,7 @@ def visits(strict=False, drop_surveyed=False):
     v = v.merge(v[["uid", "year", "percent_full"]].assign(year=lambda x: x.year + 1).rename(columns={"percent_full": "prev"}), on=["uid", "year"])
     v = v.merge(v[["uid", "year", "percent_full"]].assign(year=lambda x: x.year - 1).rename(columns={"percent_full": "next"}), on=["uid", "year"], how="left")
     v["old"] = v.uid.map(p.groupby("uid").old.any())
+    v.attrs["ids"] = dict(p.uid)
     v["mapped"] = ~v.uid.astype(str).str.startswith("id")
     return v[v.percent_full >= 10]
 
