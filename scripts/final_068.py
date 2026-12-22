@@ -5,7 +5,7 @@ Repeats the stage 067 estimates with 9,999 bootstrap draws and adds what the sec
 asked for: every matching width, the share of visits with birds, other added constants, wetlands
 with a steady recorded area, comparison within band and year, and the contrast between groups.
 Not pre-specified as a test: the main result was already known. Writes manuscript/evidence/results.csv.
-Usage: python scripts/final_068.py   (run scripts/recheck_067.py null first)
+Usage: python scripts/final_068.py   (run scripts/recheck_067.py null and ladder first)
 """
 import os
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
@@ -105,6 +105,9 @@ def main():
     for r in z.itertuples():
         for k in ("original_shuffle", "studentised_shuffle", "wild_band_year"):
             row(f"false alarms: {k}, shared {r.shared_by_band_year}, carry-over {r.carry_over}", "Fish-eaters", round(100 * getattr(r, k), 1), "percent of 600 simulated data sets without an effect that gave p < 0.05")
+    for r in pd.read_csv(ROOT / "artifacts/recheck_067_ladder.csv").itertuples():
+        R.append(dict(item=f"corrections one at a time: {r.step}", group=r.group, estimate=round(r.ratio, 4), lower=round(r.lo_bandyear, 4), upper=round(r.hi_bandyear, 4), p=round(r.p_bandyear, 3),
+                      n_refilled=r.refilled, n_comparison=r.comparison, wetlands=r.wetlands, status="current", note="999 bootstrap draws"))
     o = pd.read_csv(ROOT / "manuscript/evidence/results_draft2.csv")
     keep = o[o["item"].str.match(r"step|clean_|dry_|old_method|fresh_ratio|all_ratio|fresh_sample|all_sample")].copy()
     keep.loc[keep["item"].str.match("fresh_ratio|all_ratio|fresh_sample|all_sample"), ["status", "item"]] = np.column_stack([["superseded"] * keep["item"].str.match("fresh_ratio|all_ratio|fresh_sample|all_sample").sum(), "stage061_" + keep["item"][keep["item"].str.match("fresh_ratio|all_ratio|fresh_sample|all_sample")]])

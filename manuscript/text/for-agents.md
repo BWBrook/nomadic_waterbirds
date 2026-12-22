@@ -1,28 +1,45 @@
 # Reproducing this paper
 
-Read `manuscript/estimands.md` first. Every current number is a row of `manuscript/evidence/results.csv`, built by `scripts/paper_evidence_064.py` from outputs under `artifacts/` (ignored by Git). The first draft's evidence is kept in `manuscript/evidence/results_draft1.csv`.
+Read `manuscript/estimands.md` first. Every current number is in `manuscript/evidence/results.csv`, written by `scripts/final_068.py`, or in the record named in `manuscript/claims.csv`. Evidence for the withdrawn drafts is in `results_draft1.csv` and `results_draft2.csv` beside it.
+
+## From raw data to the main numbers
+
+1. Download `aws_1983_2019_1a.csv` from figshare (doi 10.6084/m9.figshare.11853387.v3) into `data/figshare/`.
+2. Run, from the repository root with `uv run --with pandas --with numpy python -I`: `scripts/recheck_067.py null`, `scripts/recheck_067.py ladder`, then `scripts/final_068.py`. Each takes a few minutes at most.
+3. Run `manuscript/figures.py` with matplotlib and pandas, then `make -C manuscript check` and `make -C manuscript`.
+
+Filters, in `recheck_067.visits` and `match`: programme EAWS; 2008 on, so counts from 2009; coordinates that move no more than 0.02 degrees; names not matching `BAD`; at least 10% full now; at most 5% (refilled) or at least 50% (comparison) full the October before; each visit matched to one of the other kind at the same wetland within the stated width.
 
 | Question | Claims | Code and record |
 |---|---|---|
-| Main result and samples | C21, C22, C23, C24, C28 | `scripts/fresh_061.py run`; plan `docs/plan_fresh_061.md`; result `docs/fresh_result_061.md` |
-| Behaviour on shuffled labels | C29, C34 | `scripts/fresh_061.py calibrate`; old method `R/permutation_056.R`, `R/era_057.R` |
-| Regional clustering | C32 | `scripts/fresh_check_062.py` |
-| Sensitivity checks and species | C26, C27, C33 | `scripts/robust_063.py`; `docs/robust_063.md` |
-| Clean re-test | C25 | `scripts/clean_060.py run`; `docs/plan_clean_060.md` |
+| Main estimates, samples, matching width | C35, C36, C37, C38 | `scripts/final_068.py`; `docs/recheck_067.md` |
+| Other groups and new wetlands | C39, C40 | `scripts/final_068.py` |
+| Checks, share of visits with birds, placebo | C41, C42, C43 | `scripts/final_068.py`; first placebo `docs/placebo_066.md` |
+| False alarm rates | C44 | `scripts/recheck_067.py null` |
+| Effect of each correction | C45, C48 | `scripts/recheck_067.py ladder` and `checks` |
+| Clean re-test | C25, C46 | `scripts/clean_060.py run`; `docs/plan_clean_060.md` |
+| Matched pairs | C49 | `scripts/matched_pairs_058.py`; `docs/matched_pairs_058.md` |
 | When dry lakes were recorded | C31 | `docs/frame_031_visits.csv` |
-| Volunteer surveys | C10, C11, C12 | `R/cs_test_044.R`, `R/cs_null_045.R`; plan `docs/prespec_cs_043.md` |
+| Volunteer surveys | C10, C11, C12, C47 | `R/cs_test_044.R`, `R/cs_null_045.R`; `docs/cs_replication_044.md`; plan `docs/prespec_cs_043.md` |
+| Lean of the first draft's model | C34 | `R/permutation_056.R`, `R/era_057.R` |
 | Regional water | C14 | `R/regional_context_042.R` |
-| Withdrawn estimates | C01 to C08, C13, C30 | see `docs/decision_log.md` |
+| Second draft, withdrawn | C21 to C24, C26 to C29, C32, C33 | `scripts/fresh_061.py`; `docs/fresh_result_061.md` |
+| First draft and before, withdrawn | C01 to C08, C13, C30 | `docs/decision_log.md` |
 
 ## Easy mistakes
 
-- The 70% and 78% figures, and anything on recovery time, came from withdrawn models.
-- In the public survey file, no lake in our set is recorded as 0% full before 2008. Do not mix earlier years into a drying comparison.
-- The ratio is for (1 + count) at a typical wetland. It is not a ratio of total birds.
-- "New" wetlands are new places, not a new survey.
-- The sensitivity checks were chosen after the result was known.
+- Do not quote 36%, 70% or 78% fewer, or anything on recovery time. All are withdrawn.
+- Do not quote the 25-point estimate without the 10-point one.
+- "Unresolved" does not mean "no effect". The intervals are wide.
+- The ratio is of (1 + count). It is not a ratio of bird numbers.
+- In the public file, no lake among the 224 is recorded as 0% full before 2008. Do not mix earlier years into a drying comparison.
+- `docs/taxonomy_concordance_031.csv` lacks both spoonbills and Caspian tern, because a filter for "sp." was read as a pattern. Current code uses the survey's own groups. The withdrawn analyses keep the fault.
+- `scripts/fresh_061.py` matches water one way and its shuffle test is too lenient. It is kept as run.
+- "New" wetlands are new places in the same survey.
 
 ## Still open
 
-- The full texts of Kingsford, Roshier and Porter (2010), Roshier et al. (2002), Kingsford, Jenkins and Porter (2004) and Kingsford, Bino and Porter (2017) have not been read by the drafting system. The sentence crediting the 2010 review with describing delayed fish-eater responses rests on the Codex review of the first draft, which reported reading page 879 and Figure 3. Check it against the paper.
-- Fish and other prey were not measured. Errors that persist between years, and visibility over flooded vegetation, were not tested.
+- The full texts of Kingsford, Roshier and Porter (2010), Roshier et al. (2002), Kingsford, Jenkins and Porter (2004) and Kingsford, Bino and Porter (2017) have not been read by the drafting system. The sentence crediting the 2010 paper with describing delayed fish-eater responses rests on the Codex review of the first draft, which reported reading page 879 and Figure 3. Check it against the paper.
+- No one other than the drafting system has checked the current estimates, so every claim is provisional. Codex independently reproduced the second draft's numbers and, with its own two-way match, obtained 0.66 at 25 points and 0.82 at 10 on that draft's sample.
+- The bootstrap was tested on fish-eaters only, and gives slightly too many false alarms.
+- Fish and other prey, water depth, and visibility over flooded plants were not measured.
