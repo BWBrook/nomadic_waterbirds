@@ -9,7 +9,8 @@
 #              by eastern-Australia September regional wetness (bird-independent)
 #   region   - leave river regions out, grouped into 8 folds by a fixed shuffle
 # Held-out units and years enter with their random effects set to zero
-# (allow.new.levels), so prediction cannot borrow their own counts.
+# (allow.new.levels), so prediction cannot borrow their own counts; the score
+# integrates over the variance of those unseen effects.
 #
 # Scores per held-out row: negative-binomial log predictive density (using the
 # fitted species dispersion). The decisive comparison is the paired gain in
@@ -58,7 +59,15 @@ folds <- c(
     list(type = "region", id = paste0("region", k), train = !f, test = f) })
 )
 
-nb_logdens <- function(y, mu, theta) dnbinom(y, size = theta, mu = mu, log = TRUE)
+# Marginal NB log density: integrates over the normal random effects whose levels
+# were not seen in training (sd per row), on a fixed grid. Plugging in zero for
+# them is overconfident and lets a few flocks dominate the score.
+Z <- seq(-6, 6, length.out = 121); LW <- dnorm(Z, log = TRUE); LW <- LW - log(sum(exp(LW)))
+nb_logdens <- function(y, mu, theta, sd) {
+  lp <- vapply(seq_along(Z), function(k) LW[k] + dnbinom(y, size = theta, mu = mu * exp(sd * Z[k]), log = TRUE),
+               numeric(length(y)))
+  m <- do.call(pmax, as.data.frame(lp)); m + log(rowSums(exp(lp - m)))
+}
 
 run_fold <- function(f) {
   # resume: each finished fold is saved and reused on rerun
@@ -68,29 +77,49 @@ run_fold <- function(f) {
   # keep only test species/classes/regions seen in training
   te <- te[species %in% tr$species & wetland_class %in% tr$wetland_class & trend_region %in% tr$trend_region]
   if (nrow(te) < 50) return(NULL)
-  out <- list(); preds <- list()
+  out <- list(); preds <- list(); coefs <- list()
   for (m in names(forms)) {
-    fit <- tryCatch(glmmTMB(as.formula(forms[[m]]), data = tr, family = nbinom2, dispformula = ~ species),
+    # one thread per fit: parallelism is across folds, and nested threads oversubscribe the machine
+    fit <- tryCatch(glmmTMB(as.formula(forms[[m]]), data = tr, family = nbinom2, dispformula = ~ species,
+                            control = glmmTMBControl(parallel = 1)),
                     error = function(e) NULL)
     if (is.null(fit)) next
     mu <- predict(fit, newdata = te, type = "response", allow.new.levels = TRUE)
     th <- predict(fit, newdata = te, type = "disp", allow.new.levels = TRUE)  # nbinom2 theta per row
-    ld <- nb_logdens(te$count, mu, th)
+    vc <- vapply(VarCorr(fit)$cond, function(v) v[1, 1], numeric(1))
+    stopifnot(all(c("species:uid", "species:fyear", "visit") %in% names(vc)))
+    new_uid <- !(paste(te$species, te$uid) %in% paste(tr$species, tr$uid))
+    new_yr <- !(paste(te$species, te$year) %in% paste(tr$species, tr$year))
+    sd_new <- sqrt(vc[["species:uid"]] * new_uid + vc[["species:fyear"]] * new_yr + vc[["visit"]])
+    ld <- nb_logdens(te$count, mu, th, sd_new)
+    cf <- summary(fit)$coefficients$cond
+    hk <- intersect(c("refill", "drying", "filling", "w7_12_w", "w13_24_w", "now_w:reg250"), rownames(cf))
+    if (length(hk)) coefs[[m]] <- data.table(guild = guild_sel, fold_type = f$type, fold = f$id, model = m,
+                                             term = hk, est = cf[hk, 1], z = cf[hk, 3])
     out[[m]] <- data.table(guild = guild_sel, fold_type = f$type, fold = f$id, model = m, n = nrow(te),
-                           logscore = sum(ld), converged = fit$fit$convergence == 0)
-    preds[[m]] <- data.table(te[, .(uid, species, year, count)], model = m, mu = mu, theta = th, ld = ld,
+                           logscore = sum(ld), converged = fit$fit$convergence == 0,
+                           pdHess = isTRUE(fit$sdr$pdHess))
+    preds[[m]] <- data.table(te[, .(uid, species, year, count)], model = m, mu = mu, theta = th, sd_new = sd_new, ld = ld,
                              fold_type = f$type, fold_id = f$id)
   }
-  r <- list(scores = rbindlist(out), preds = rbindlist(preds))
-  saveRDS(r, cache)
+  r <- list(scores = rbindlist(out), preds = rbindlist(preds), coefs = rbindlist(coefs))
+  tmp <- paste0(cache, ".part"); saveRDS(r, tmp); file.rename(tmp, cache)  # never leave a half-written fold
   r
 }
 
-res <- mclapply(folds, run_fold, mc.cores = cores)
+only <- Sys.getenv("NW_FOLD")  # run a single fold, for timing
+if (only == "list") { cat(paste0("FOLD ", vapply(folds, `[[`, "", "id")), sep = "\n"); quit(save = "no") }
+if (nzchar(only)) {
+  print(system.time(run_fold(Filter(function(f) f$id == only, folds)[[1]]))); quit(save = "no")
+}
+res <- mclapply(folds, run_fold, mc.cores = cores, mc.preschedule = FALSE)
+bad <- vapply(res, inherits, logical(1), what = "try-error")
+if (any(bad)) stop("folds failed: ", paste(vapply(folds[bad], `[[`, "", "id"), collapse = ", "))
 res <- res[!vapply(res, is.null, logical(1))]
 scores <- rbindlist(lapply(res, `[[`, "scores"))
 fwrite(scores, file.path(out_dir, sprintf("%s_scores.csv", guild_sel)))
 preds <- rbindlist(lapply(res, `[[`, "preds"))
 preds[, guild := guild_sel]
+fwrite(rbindlist(lapply(res, `[[`, "coefs")), file.path(out_dir, sprintf("%s_foldcoefs.csv", guild_sel)))
 write_parquet(preds, file.path(out_dir, sprintf("%s_preds.parquet", guild_sel)))
 print(scores[, .(logscore = sum(logscore)), by = .(fold_type, model)])

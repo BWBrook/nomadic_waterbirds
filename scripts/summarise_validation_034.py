@@ -57,7 +57,7 @@ def main() -> None:
          "## 1. Out-of-sample gain by model step", "",
          "| Guild | Fold type | Step | Rows | Mean gain/row (95% CI, unit bootstrap) | Median gain per unit-species | Share improved |",
          "| --- | --- | --- | ---: | --- | ---: | ---: |"]
-    anom_rows = []
+    anom_rows, gains = [], []
     for f in sorted(VAL.glob("*_preds.parquet")):
         p = pd.read_parquet(f)
         g = p.guild.iloc[0]
@@ -70,6 +70,7 @@ def main() -> None:
                 d = (x[new] - x[old]).dropna()
                 xx = x.loc[d.index]
                 lo, hi = boot_mean(d, xx.uid)
+                gains.append((g, ft, new, d.mean(), lo))
                 us = d.groupby([xx.uid.values, xx.species.values]).sum()
                 L.append(f"| {g} | {ft} | {new} vs {old} | {len(d):,} | {d.mean():+.3f} ({lo:+.3f}, {hi:+.3f}) | "
                          f"{us.median():+.3f} | {(us > 0).mean():.2f} |")
@@ -87,8 +88,27 @@ def main() -> None:
         for g, r in a.iterrows():
             L.append(f"| {g} | " + " | ".join(f"{r.get(m, np.nan):.3f}" for m in
                                                ["static", "now", "hist", "histreg"]) + f" | {n[g]} |")
-    # 3. calibrated history terms
-    L += ["", "## 3. History terms against the measurement-error null", "",
+    # pre-registered rule (Design 031, section 7)
+    L += ["", "## 3. Pre-registered test: history versus current water alone", "",
+          "Success needs a held-out gain in at least 2 of 4 fold types and the same refill sign in at least "
+          "80% of folds. `CI > 0` counts fold types whose whole interval is positive.", "",
+          "| Guild | Fold types with mean gain > 0 | Fold types with CI > 0 | Refill sign agreement | "
+          "Median refill estimate | Folds | Passes |", "| --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+    for f in sorted(VAL.glob("*_foldcoefs.csv")):
+        c = pd.read_csv(f)
+        c = c[(c.model == "hist") & (c.term == "refill")]
+        g = c.guild.iloc[0]
+        gg = [x for x in gains if x[0] == g and x[2] == "hist"]
+        pos, sure = sum(x[3] > 0 for x in gg), sum(x[4] > 0 for x in gg)
+        agree = max((c.est > 0).mean(), (c.est < 0).mean())
+        L.append(f"| {g} | {pos} of {len(gg)} | {sure} of {len(gg)} | {agree:.2f} | {c.est.median():+.3f} | "
+                 f"{len(c)} | {'yes' if pos >= 2 and agree >= 0.8 else 'no'} |")
+    bad = pd.concat([pd.read_csv(f) for f in VAL.glob("*_scores.csv")])
+    ok = bad.converged & bad.pdHess
+    L += ["", f"Fits: {len(bad)}; not converged or without a positive-definite Hessian: {int((~ok).sum())}"
+          + (" (" + ", ".join(f"{r.guild} {r.fold} {r.model}" for r in bad[~ok].itertuples()) + ")." if (~ok).any() else ".")]
+    # 4. calibrated history terms
+    L += ["", "## 4. History terms against the measurement-error null", "",
           "Null: |z| of each term when the true response is instantaneous but wetness is degraded "
           "(scenarios A and A2, simulation). `null97.5` is the 97.5th percentile of null |z|; `null mean est` "
           "shows the direction leakage pushes the estimate.", "",
