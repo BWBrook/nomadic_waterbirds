@@ -19,8 +19,10 @@ Updated: 2026-12-21
 
 > **2026-12-22, latest.** Read `docs/recheck_067.md` first. The second reviews
 > undercut the 36% result: with their faults fixed it is borderline and fades
-> under closer water matching. Do not rewrite `manuscript/` until Barry has chosen
-> the framing.
+> under closer water matching. Barry chose to write
+> it up as an unresolved effect, as a living paper, and to decide about a
+> journal once he has read it. That version is in `manuscript/`; its numbers
+> come from `scripts/final_068.py`. Do not submit it or post a preprint.
 >
 > **Superseded the same day.** See `docs/fresh_result_061.md`. Fish-eaters are
 > about 36% fewer (16-51%) at a typical wetland that was dry the previous

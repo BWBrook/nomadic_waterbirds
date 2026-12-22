@@ -54,11 +54,11 @@ Fish-eaters were seen on [43]{.C42}% of refilled visits and [54.5]{.C42}% of com
 
 ### 3.2 No sign that it is about fish-eaters
 
-Large waders had almost the same ratio as fish-eaters within 25 points ([0.68]{.C39}, [0.46]{.C39}–[1.00]{.C39}) and the same loss of strength within 10 ([0.85]{.C39}, [0.60]{.C39}–[1.20]{.C39}). We had predicted an increase. Ducks, for which we had also predicted an increase, had a ratio of [0.64]{.C39} ([0.38]{.C39}–[1.06]{.C39}). Herbivores and shorebirds were below 1 as well, with wide intervals. After adjustment for five groups, none of these differences is significant.
+Large waders had almost the same ratio as fish-eaters within 25 points ([0.68]{.C39}, [0.46]{.C39}–[1.00]{.C39}) and the same loss of strength within 10 ([0.85]{.C39}, [0.60]{.C39}–[1.20]{.C39}). We had predicted an increase. Ducks, for which we had also predicted an increase, had a ratio of [0.64]{.C39} ([0.38]{.C39}–[1.06]{.C39}), which closer matching left almost unchanged ([0.66]{.C39}, [0.38]{.C39}–[1.14]{.C39}). Herbivores and shorebirds were below 1 as well, with wide intervals. After adjustment for five groups, none of these differences is significant.
 
 Compared with the average of the other four groups, fish-eaters had a ratio of [0.93]{.C39} ([0.64]{.C39}–[1.36]{.C39}). The estimate gives no indication of a response particular to fish-eaters, though the interval leaves room for a moderate one.
 
-In the new wetlands the ratios within 25 points were lower for fish-eaters ([0.57]{.C40}, [0.36]{.C40}–[0.90]{.C40}), large waders ([0.48]{.C40}, [0.24]{.C40}–[0.95]{.C40}) and ducks ([0.46]{.C40}, [0.23]{.C40}–[0.92]{.C40}). Within 10 points, on [30]{.C38} wetlands, fish-eaters were at [0.71]{.C40} ([0.47]{.C40}–[1.07]{.C40}). These samples are small.
+In the new wetlands the ratios within 25 points were lower for fish-eaters ([0.57]{.C40}, [0.36]{.C40}–[0.90]{.C40}), large waders ([0.48]{.C40}, [0.24]{.C40}–[0.95]{.C40}) and ducks ([0.46]{.C40}, [0.23]{.C40}–[0.92]{.C40}). Within 10 points, on [30]{.C38} wetlands, fish-eaters were at [0.71]{.C40} ([0.47]{.C40}–[1.07]{.C40}) and ducks at [0.35]{.C40} ([0.18]{.C40}–[0.68]{.C40}). The duck result is the strongest single contrast among the group estimates. It rests on [35]{.C38} refilled visits, it was one of twenty such estimates, and the volunteer surveys point the other way (Section 3.5), so we treat it as a lead only.
 
 ### 3.3 Checks for and against an effect
 
@@ -97,7 +97,7 @@ The volunteer test used satellite water history and whether a species was report
 
 ## 4. Discussion
 
-We cannot say whether waterbirds use a wetland less in the year after it was dry. The estimates for fish-eaters lean that way throughout, and the placebo does not. But the evidence is borderline when current water is matched loosely, and absent when it is matched closely. It leans on pelicans and on two years, and is no stronger for fish-eaters than for the other groups together. An estimate that passes at one reasonable setting and fails at the next is not a finding.
+We cannot say whether waterbirds use a wetland less in the year after it was dry. The estimates for fish-eaters lean that way throughout, and the placebo does not. But the evidence is borderline when current water is matched loosely, and too weak to support an effect when it is matched closely. It leans on pelicans and on two years, and is no stronger for fish-eaters than for the other groups together. An estimate that passes at one reasonable setting and fails at the next is not a finding.
 
 Nor is this evidence of no effect. With water matched within 10 points, the data are compatible with anything from [45]{.C36}% lower to [26]{.C36}% higher. A decline smaller than about [44]{.C36}% could easily be missed at that width. What the data do speak against, in this index, is the very large decline we first reported.
 

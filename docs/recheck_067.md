@@ -5,6 +5,9 @@ October) does not stand as a confirmed effect.** Not pre-specified: each change 
 fault that Codex or Gemini named after the result was known
 (`docs/reviews/draft_065_*.md`). Code: `scripts/recheck_067.py`.
 
+The paper quotes the final run of these estimates (`scripts/final_068.py`, 9,999 draws),
+which differs from this page in the second decimal at most.
+
 ## Faults confirmed
 
 - **The shuffle test was too lenient.** With no effect present and the real pattern of

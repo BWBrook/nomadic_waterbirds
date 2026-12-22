@@ -26,7 +26,7 @@ Then we compared only visits with very similar water levels. The gap shrank to [
 
 ## Why we are not sure
 
-- **Water levels.** The closer we matched them, the weaker the result.
+- **Water levels.** When we matched them closely, the result faded.
 - **A few cases carry it.** The result became unclear when we left out pelicans, or left out either 2012 or 2016.
 - **Other birds shifted too.** Ducks and large waders, such as ibis and spoonbills, leaned the same way. We had expected more of them. So the pattern does not point to a shortage of fish.
 - **Nobody else has confirmed it.** Sightings by volunteers did not pass the test we had set. They showed *more* ducks near refilled lakes, not fewer.
@@ -47,4 +47,7 @@ Counting birds from the air for longer would help only slowly. It would be quick
 
 ## Sources and credits
 
-Bird counts: Kingsford and colleagues, *Scientific Data*, 2020. Volunteer sightings: BirdLife Australia's Birdata, and eBird. The code and our full record, including the mistakes, are at https://github.com/BWBrook/nomadic_waterbirds. Claude (Anthropic) did the analysis and writing under Barry Brook's direction. Codex (OpenAI) and Gemini (Google) reviewed the design and both earlier drafts, but not this one.
+Bird counts: Kingsford and colleagues, *Scientific Data*, 2020. Volunteer sightings: BirdLife Australia's Birdata, and eBird. Claude (Anthropic) did the analysis and writing under Barry Brook's direction. Codex (OpenAI) and Gemini (Google) reviewed the design and both earlier drafts, but not this one.
+
+The code and our full record, including the mistakes:
+https://github.com/BWBrook/nomadic_waterbirds

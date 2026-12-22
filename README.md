@@ -7,8 +7,11 @@ nomadic waterbirds".
 
 The project aims to estimate how Australian waterbird species and functional groups respond to current and lagged wetland inundation, and to classify wetlands by ecological roles such as drought refugia, flood-pulse foraging sites, breeding-support wetlands, stepping-stones, and uncertain or weakly used sites.
 
+The current paper asks whether waterbirds use a wetland less in the year after it was dry. The answer is unresolved.
+
 Start with:
 
+- [two-page summary](manuscript/build/brief.pdf), [draft article](manuscript/build/manuscript.pdf) and [reproduction guide](manuscript/text/for-agents.md)
 - [docs/project_brief.md](docs/project_brief.md)
 - [AGENTS.md](AGENTS.md)
 - [docs/README.md](docs/README.md)

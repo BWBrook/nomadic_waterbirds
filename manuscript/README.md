@@ -1,6 +1,6 @@
 # Manuscript
 
-> **Draft for review. Not for citation.** The main result was weakened by a later recheck (`docs/recheck_067.md`), and the text has not yet been updated. This version replaces a first draft whose headline (78% fewer) was withdrawn. See
+> **Draft for review. Not for citation.** This version reports an unresolved effect. It replaces two drafts whose headlines (78% and 36% fewer) were withdrawn. See
 > section 3.4 of the article.
 
 Draft paper, supplement, two-page brief and reproduction guide. Build from the
