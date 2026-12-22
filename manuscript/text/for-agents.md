@@ -1,28 +1,28 @@
 # Reproducing this paper
 
-Read `manuscript/estimands.md` first. Every quoted number is a row of `manuscript/evidence/results.csv`, built by `scripts/paper_evidence_053.py` from model outputs under `artifacts/` (ignored by Git). Run R fits with `OMP_NUM_THREADS=1`; nested threads overload the machine.
+Read `manuscript/estimands.md` first. Every current number is a row of `manuscript/evidence/results.csv`, built by `scripts/paper_evidence_064.py` from outputs under `artifacts/` (ignored by Git). The first draft's evidence is kept in `manuscript/evidence/results_draft1.csv`.
 
-| Question | Claims | Code |
+| Question | Claims | Code and record |
 |---|---|---|
-| Lakes, visits and exclusions | C02 | `scripts/frame_031.py`, `scripts/aerial_table_032.py` |
-| Refill ratio, each lake compared with itself | C01, C03 | `R/within_lake_046.R aerial <guild> all` |
-| By species; differences between groups | C04 | `R/species_within_052.R` |
-| Confirmed water | C05 | `R/aerial_confirmed_048.R` |
-| Dispersal after rain | C06 | `R/dispersal_check_051.R` |
-| Observer error | C07 | `R/null_observer_047.R` |
-| Years since dry | C08 | `R/recovery_049.R`; plan in `docs/recovery_049.md` |
-| Volunteer surveys | C10, C11, C12 | `scripts/cs_design_043.py`, `R/cs_test_044.R`, `R/cs_null_045.R`; plan in `docs/prespec_cs_043.md` |
-| Held-out prediction | C13 | `R/validate_aerial_history_041.R` |
+| Main result and samples | C21, C22, C23, C24, C28 | `scripts/fresh_061.py run`; plan `docs/plan_fresh_061.md`; result `docs/fresh_result_061.md` |
+| Behaviour on shuffled labels | C29, C34 | `scripts/fresh_061.py calibrate`; old method `R/permutation_056.R`, `R/era_057.R` |
+| Regional clustering | C32 | `scripts/fresh_check_062.py` |
+| Sensitivity checks and species | C26, C27, C33 | `scripts/robust_063.py`; `docs/robust_063.md` |
+| Clean re-test | C25 | `scripts/clean_060.py run`; `docs/plan_clean_060.md` |
+| When dry lakes were recorded | C31 | `docs/frame_031_visits.csv` |
+| Volunteer surveys | C10, C11, C12 | `R/cs_test_044.R`, `R/cs_null_045.R`; plan `docs/prespec_cs_043.md` |
 | Regional water | C14 | `R/regional_context_042.R` |
+| Withdrawn estimates | C01 to C08, C13, C30 | see `docs/decision_log.md` |
 
 ## Easy mistakes
 
-- `R/fit_guild_033.R` and `docs/validation_034_summary.md` use a comparison group that includes dry lakes. Their refill results do not answer the paper's question.
-- Models without the lake-average terms (`R/aerial_history_040.R`) mix differences between lakes into the refill effect.
-- Satellite-based history creates false deficits (`docs/null_refill_037.md`).
-- Several R scripts evaluate the setup lines of `R/aerial_history_040.R`, which assigns `a`, `g`, `v`, `d` and `f`. Set your own variables afterwards.
-- The held-out test (C13) used the simpler model.
+- The 70% and 78% figures, and anything on recovery time, came from withdrawn models.
+- In the public survey file, no lake in our set is recorded as 0% full before 2008. Do not mix earlier years into a drying comparison.
+- The ratio is for (1 + count) at a typical wetland. It is not a ratio of total birds.
+- "New" wetlands are new places, not a new survey.
+- The sensitivity checks were chosen after the result was known.
 
 ## Still open
 
-Fish were not measured. Errors that persist between years were not simulated. The review by Kingsford, Roshier and Porter (2010, doi 10.1071/MF09088) and the full text of Kingsford, Jenkins and Porter (2004) have not been read, and could change what the paper can call new.
+- The full texts of Kingsford, Roshier and Porter (2010), Roshier et al. (2002), Kingsford, Jenkins and Porter (2004) and Kingsford, Bino and Porter (2017) have not been read by the drafting system. The sentence crediting the 2010 review with describing delayed fish-eater responses rests on the Codex review of the first draft, which reported reading page 879 and Figure 3. Check it against the paper.
+- Fish and other prey were not measured. Errors that persist between years, and visibility over flooded vegetation, were not tested.

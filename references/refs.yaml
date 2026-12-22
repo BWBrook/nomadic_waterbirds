@@ -97,6 +97,26 @@ references:
     date-parts:
     - - 2004
   DOI: 10.1890/03-0470
+- id: kingsford2010AustralianWaterbirdsTime
+  citation-key: kingsford2010AustralianWaterbirdsTime
+  type: article-journal
+  title: Australian waterbirds – time and space travellers in dynamic desert landscapes
+  author:
+  - family: Kingsford
+    given: R. T.
+  - family: Roshier
+    given: D. A.
+  - family: Porter
+    given: J. L.
+  issued:
+    date-parts:
+    - - 2010
+  container-title: Marine and Freshwater Research
+  volume: '61'
+  issue: '8'
+  page: 875–884
+  publisher: CSIRO Publishing
+  DOI: 10.1071/mf09088
 - id: kingsford2017ContinentalImpactsWater
   citation-key: kingsford2017ContinentalImpactsWater
   type: article-journal
@@ -139,4 +159,24 @@ references:
   article-number: '172'
   publisher: Springer Science and Business Media LLC
   DOI: 10.1038/s41597-020-0512-9
+- id: roshier2002ResponsesWaterbirdsFlooding
+  citation-key: roshier2002ResponsesWaterbirdsFlooding
+  type: article-journal
+  title: Responses of waterbirds to flooding in an arid region of Australia and implications for conservation
+  author:
+  - family: Roshier
+    given: D.A.
+  - family: Robertson
+    given: A.I.
+  - family: Kingsford
+    given: R.T.
+  issued:
+    date-parts:
+    - - 2002
+  container-title: Biological Conservation
+  volume: '106'
+  issue: '3'
+  page: 399–411
+  publisher: Elsevier BV
+  DOI: 10.1016/s0006-3207(01)00268-3
 ...

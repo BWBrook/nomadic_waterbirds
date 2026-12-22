@@ -1,47 +1,58 @@
-# Supplement: Fish-eating waterbirds are scarcer on Australian lakes in the first year after refilling
+# Supplement: Fewer fish-eating birds, led by pelicans, on Australian wetlands that were dry a year earlier
 
 <div id="authors"></div>
 
 ## S1. Order of analysis
 
-The order matters, because several choices followed earlier results. Each step is recorded with its date in the repository's decision log.
+Dates and reasons for each decision are in the repository's decision log. All steps took place on 21 and 22 December 2026.
 
-1. The project began as a general study of how waterbirds respond to water. Two AI systems from other companies reviewed that design and called for a narrower question. The question about recent history at similar current water was adopted then, with the predictions stated in the Introduction.
-2. The first models compared refilled lakes with all other lakes and used satellite images for water history. Ducks appeared to favour refilled lakes. The comparison group included dry lakes, so it did not match the stated question.
-3. With only wet lakes compared, the duck effect disappeared and a fish-eater deficit appeared.
-4. Simulations showed that satellite error could create part of that deficit. We moved to the aerial observers' own record of water one year earlier. The deficit remained.
-5. The volunteer-survey test was specified, published in the repository and then run.
-6. One of its simulations showed that lasting differences between lakes could pass as an effect of refilling. The within-lake terms were added to the aerial model. The deficit remained.
-7. The simulations of observer error and the checks on confirmed water and dispersal followed. The time-since-dry test was specified before it was run.
+1. The project began as a general study of how waterbirds respond to water. Two AI systems from other companies reviewed the design, and the question was narrowed to recent water history at similar current water. The predictions in the Introduction date from then. That design also proposed tests of rising against falling water, of memory at several time scales and of regional scarcity.
+2. The first models compared refilled lakes with every other lake, including dry ones. Ducks appeared to gain. Restricting the comparison to wet lakes removed that effect and produced a large apparent decline in fish-eaters.
+3. Simulations showed that satellite error could create part of the decline, so water history was taken from the aerial observers instead.
+4. The volunteer-survey test was fixed in advance and run (S2).
+5. Terms were added to compare each lake with itself. Further checks on observer error, confirmed water and time since drying followed. A first draft reported [78]{.C01 .superseded}% fewer fish-eaters.
+6. Two independent reviews judged that draft unready. Our own checks confirmed that dry lakes were not recorded before 2008, that the model leaned towards declines, and that a few large flocks dominated some comparisons.
+7. A clean re-test on [49]{.C25} lakes was fixed in advance. It did not support a decline ([0.74]{.C25}, [0.45]{.C25}–[1.23]{.C25}, p = [0.28]{.C25}).
+8. We then found that the observers' own record allowed a test on wetlands we had not analysed. The rules were fixed in advance and the test was run. It confirmed a decline.
 
-## S2. Replication rules and outcome
+While planning step 8 we changed the definition of a new wetland. It first excluded wetlands that had only been screened for a map match, which left 20. We widened it to every wetland outside the [224]{.C31} lakes whose birds had been related to water history. This was done before any result was seen.
 
-The plan (docs/prespec_cs_043.md) set three conditions for replication: an interval wholly below 1, an estimate below the lowest 5% of simulations with satellite error alone, and an estimate below 1 when the lake with most refilled surveys was left out. It set failure as an estimate of 1 or more, or an interval wholly above the aerial benchmark on the same scale ([0.44]{.C12}, [0.32]{.C12}–[0.60]{.C12}). Anything else was inconclusive.
+Results on rising against falling water, on memory at longer time scales, on held-out prediction and on time since drying came from the withdrawn models. We do not rely on them. In the last versions of those models, refill history improved prediction slightly for unseen places and not for later years.
 
-| | Birdata | eBird |
+## S2. Volunteer surveys
+
+The plan (docs/prespec_cs_043.md) required an interval wholly below 1, an estimate lower than satellite error would produce in 95% of simulations, and an estimate below 1 without the most influential lake. It set failure as an estimate of 1 or more, or an interval wholly above an aerial benchmark of [0.44]{.C12}.
+
+| | Birdata (main test) | eBird |
 |---|---|---|
-| Surveys, refilled and long-wet | [191]{.C10} and [1,249]{.C10} | [806]{.C10} and [6,494]{.C10} |
-| Odds ratio (95% interval) | [0.59]{.C10} ([0.43]{.C10}–[0.83]{.C10}) | [0.69]{.C10} ([0.46]{.C10}–[1.03]{.C10}) |
-| Satellite-error threshold | [0.44]{.C10} | [0.62]{.C10} |
-| Verdict | Inconclusive | Fails to replicate |
+| Surveys, refilled and comparison | [191]{.C10} and [1,249]{.C10} | [806]{.C10} and [6,494]{.C10} |
+| Odds ratio for fish-eaters | [0.59]{.C10} ([0.43]{.C10}–[0.83]{.C10}) | [0.69]{.C10} ([0.46]{.C10}–[1.03]{.C10}) |
+| Simulation threshold | [0.44]{.C10} | [0.62]{.C10} |
+| Verdict | Inconclusive | Failed |
 
-eBird failed narrowly: the lower end of its interval lay just above the benchmark. Ducks were seen more often on refilled lakes in both volunteer datasets. The aerial counts do not show this, and we treat it as a lead for later work.
+The simulated threshold also reflects lasting differences between lakes, which the model did not separate from refilling. The benchmark came from an aerial model that has since been withdrawn. The verdicts stand as written, but the test says less than we intended. In both datasets ducks were reported more often near refilled lakes, which the aerial counts do not show. eBird lists were rebuilt from public occurrence records, and we could not verify that they were complete.
 
-## S3. Prediction for lakes and years left out
+## S3. Every sensitivity check
 
-Gains are differences in log score per held-out row when refill history is added to a model of current water, for fish-eaters, without linear trends. Positive values mean better prediction. The models did not include the within-lake terms.
+All checks were made after the main result was known. Ratios are for log(1 + count) with the same method. The full table, including single species and large waders, is in docs/robust_063.md.
 
-| Left out | Gain (95% interval) |
-|---|---|
-| Survey bands | [0.0020]{.C13} ([0.0005]{.C13} to [0.0036]{.C13}) |
-| River regions | [0.0018]{.C13} ([0.0004]{.C13} to [0.0033]{.C13}) |
-| Later years | [−0.0519]{.C13} ([−0.1138]{.C13} to [−0.0040]{.C13}) |
-| Driest and wettest years | [0.0065]{.C13} ([−0.0267]{.C13} to [0.0324]{.C13}) |
+| Check, fish-eaters | New wetlands | All wetlands |
+|---|---|---|
+| Main result | [0.61]{.C23} ([0.44]{.C23}–[0.84]{.C23}) | [0.64]{.C21} ([0.49]{.C21}–[0.84]{.C21}) |
+| Without pelicans | [0.68]{.C33} ([0.50]{.C33}–[0.92]{.C33}) | [0.76]{.C26} ([0.59]{.C26}–[1.01]{.C26}) |
+| Without gulls and terns | [0.74]{.C33} ([0.55]{.C33}–[1.01]{.C33}) | [0.63]{.C26} ([0.49]{.C26}–[0.80]{.C26}) |
+| Water matched within 10 points | [0.73]{.C33} ([0.53]{.C33}–[1.02]{.C33}) | [0.77]{.C26} ([0.56]{.C26}–[1.06]{.C26}) |
+| At least half full now | [0.61]{.C33} ([0.41]{.C33}–[0.89]{.C33}) | [0.66]{.C26} ([0.48]{.C26}–[0.91]{.C26}) |
+| Without 2016 | [0.74]{.C33} ([0.49]{.C33}–[1.09]{.C33}) | [0.72]{.C26} ([0.51]{.C26}–[1.01]{.C26}) |
+| Completely dry a year before | [0.63]{.C33} ([0.43]{.C33}–[0.91]{.C33}) | [0.57]{.C26} ([0.42]{.C26}–[0.77]{.C26}) |
+| Comparison at least 80% full before | [0.58]{.C33} ([0.37]{.C33}–[0.88]{.C33}) | [0.66]{.C26} ([0.47]{.C26}–[0.92]{.C26}) |
+| Named wetlands only | [0.53]{.C33} ([0.37]{.C33}–[0.76]{.C33}) | [0.59]{.C26} ([0.44]{.C26}–[0.80]{.C26}) |
+| More than 2 km from any lake used before | [0.63]{.C33} ([0.44]{.C33}–[0.89]{.C33}) | |
 
 ## S4. Regional water
 
-We expected birds to respond more steeply to local water when the surrounding region was dry. Across five bird groups and three distances, no interaction between regional water and either local water or refilling remained convincing after allowing for the number of tests (smallest adjusted p value [0.09]{.C14}).
+We expected a steeper response to local water when the surrounding region was dry. No such interaction was convincing after allowing for the number of tests (smallest adjusted p value [0.09]{.C14}). This analysis also used the withdrawn comparison period and should be repeated.
 
 ## S5. How AI was used
 
-Claude (Anthropic; Opus 5.5 and Opus 5.6) proposed and ran the analyses, wrote the code and drafted the text. Codex (OpenAI; Astra 6.3) and Gemini (Google; Neon) reviewed the design before the main models were fitted, and reviewed the draft. Their design reviews are kept verbatim in the repository. Barry W. Brook set the direction, required that all data be public, and endorsed the final question.
+Claude (Anthropic; Opus 5.5 and Opus 5.6) proposed and ran the analyses, wrote the code and drafted the text. Codex (OpenAI; Astra 6.3) and Gemini (Google; Neon) reviewed the design before the main models were fitted, and reviewed the first draft. Their reviews are kept word for word in the repository (docs/reviews). Barry W. Brook set the direction, required that all data be public, and endorsed the question.

@@ -1,65 +1,141 @@
-item,group,estimate,lower,upper,n_refilled,n_comparison,note
-sample_lake_years,all,1967.0,,,157.0,1810.0,lake-years with water now and known history
-within_lake,Piscivores,0.22,0.11,0.44,157.0,105.0,215 lakes; n_comparison = lakes seen in both states
-between_lake,Piscivores,0.05,0.01,0.18,,,"share of a lake's visits that were refilled, 0 to 1"
-within_lake,Ducks,0.64,0.32,1.27,157.0,105.0,215 lakes; n_comparison = lakes seen in both states
-within_lake,Herbivores,0.54,0.29,0.99,157.0,105.0,215 lakes; n_comparison = lakes seen in both states
-within_lake,Large waders,0.4,0.15,1.08,157.0,105.0,215 lakes; n_comparison = lakes seen in both states
-within_lake,Shorebirds,1.51,0.71,3.23,157.0,105.0,215 lakes; n_comparison = lakes seen in both states
-confirmed_confirmed,Ducks,0.9,0.43,1.87,123.0,,
-confirmed_half,Ducks,0.85,0.43,1.71,93.0,,
-confirmed_history,Ducks,0.74,0.22,2.49,61.0,,
-confirmed_confirmed,Piscivores,0.3,0.15,0.62,123.0,,
-confirmed_half,Piscivores,0.47,0.23,0.93,93.0,,
-confirmed_history,Piscivores,0.13,0.03,0.49,61.0,,
-dispersal_bandyear,Ducks,0.58,0.29,1.17,157.0,,
-dispersal_base,Ducks,0.62,0.31,1.24,157.0,,
-dispersal_regional,Ducks,0.6,0.3,1.2,157.0,,
-dispersal_bandyear,Piscivores,0.22,0.11,0.44,157.0,,
-dispersal_base,Piscivores,0.22,0.11,0.43,157.0,,
-dispersal_regional,Piscivores,0.22,0.11,0.45,157.0,,
-species_within,Australian pelican,0.13887,0.05629,0.34257,,,
-species_within,Darter,0.10528,0.03373,0.32864,,,
-species_within,Great cormorant,0.25471,0.07357,0.88182,,,
-species_within,Gull-billed tern,0.21405,0.02953,1.55139,,,
-species_within,Little black cormorant,0.27987,0.08909,0.8792,,,
-species_within,Little pied cormorant,0.11196,0.02334,0.53696,,,
-species_within,Pied cormorant,0.23696,0.06927,0.81055,,,
-species_within,Silver gull,0.2666,0.08227,0.86394,,,
-species_within,Whiskered tern,0.38843,0.08835,1.70774,,,
-years_since_dry_1,Piscivores,0.40932,0.19353,0.86576,157.0,114.0,"n = lake-years, lakes"
-years_since_dry_2,Piscivores,0.88982,0.40841,1.93872,81.0,65.0,"n = lake-years, lakes"
-years_since_dry_3,Piscivores,1.10771,0.46344,2.64763,37.0,31.0,"n = lake-years, lakes"
-years_since_dry_4-5,Piscivores,0.82896,0.30699,2.23842,31.0,16.0,"n = lake-years, lakes"
-years_since_dry_trend,Piscivores,1.32297,1.03849,1.68537,,,ratio per year
-share_seen_6+,Piscivores,0.282,,,607.0,83.0,share of species counts above zero
-share_seen_1,Piscivores,0.082,,,157.0,114.0,share of species counts above zero
-share_seen_2,Piscivores,0.131,,,81.0,65.0,share of species counts above zero
-share_seen_3,Piscivores,0.184,,,37.0,31.0,share of species counts above zero
-share_seen_4-5,Piscivores,0.135,,,31.0,16.0,share of species counts above zero
-years_since_dry_1,Ducks,0.62871,0.21983,1.79814,157.0,114.0,"n = lake-years, lakes"
-years_since_dry_2,Ducks,1.06148,0.36049,3.12554,81.0,65.0,"n = lake-years, lakes"
-years_since_dry_3,Ducks,0.55954,0.16288,1.92214,37.0,31.0,"n = lake-years, lakes"
-years_since_dry_4-5,Ducks,2.11682,0.57587,7.7811,31.0,16.0,"n = lake-years, lakes"
-years_since_dry_trend,Ducks,1.31767,0.95759,1.81316,,,ratio per year
-share_seen_6+,Ducks,0.179,,,607.0,83.0,share of species counts above zero
-share_seen_1,Ducks,0.139,,,157.0,114.0,share of species counts above zero
-share_seen_2,Ducks,0.191,,,81.0,65.0,share of species counts above zero
-share_seen_3,Ducks,0.186,,,37.0,31.0,share of species counts above zero
-share_seen_4-5,Ducks,0.274,,,31.0,16.0,share of species counts above zero
-observer_error_null_0.07,Piscivores,0.83106,0.57088,1.21972,24.0,,"mean, lowest, highest of simulations"
-observer_error_null_0.15,Piscivores,0.81625,0.40602,1.28308,24.0,,"mean, lowest, highest of simulations"
-observer_error_null_0.15d,Piscivores,0.49702,0.27487,0.78793,24.0,,"mean, lowest, highest of simulations"
-observer_error_null_0.30,Piscivores,0.8514,0.59248,1.19715,24.0,,"mean, lowest, highest of simulations"
-observer_error_null_0,Piscivores,0.82139,0.44265,1.50208,24.0,,"mean, lowest, highest of simulations"
-birdata_odds_ratio,Piscivores,0.59442,0.42657,0.82832,191.0,1249.0,
-birdata_threshold,Piscivores,0.436,,,,,
-birdata_within_lake,Piscivores,0.7,0.49,1.01,118.0,21.0,
-ebird_odds_ratio,Piscivores,0.69341,0.46474,1.0346,806.0,6494.0,
-ebird_threshold,Piscivores,0.624,,,,,
-ebird_within_lake,Piscivores,0.77,0.5,1.19,184.0,22.0,
-aerial_benchmark_odds_ratio,Piscivores,0.43995,0.3218,0.60147,,,
-heldout_band,Piscivores,0.002,0.0005,0.0036,,,"log-score gain per row, no linear trends"
-heldout_region,Piscivores,0.0018,0.0004,0.0033,,,"log-score gain per row, no linear trends"
-heldout_forward,Piscivores,-0.0519,-0.1138,-0.004,,,"log-score gain per row, no linear trends"
-heldout_episode,Piscivores,0.0065,-0.0267,0.0324,,,"log-score gain per row, no linear trends"
+item,group,estimate,lower,upper,p,n_refilled,n_comparison,wetlands,status,note
+fresh_sample,all groups,,,,,82.0,99.0,60.0,current,visits 2009-2019
+fresh_ratio,Fish-eaters,0.6103,0.4405,0.8442,0.0033,82.0,99.0,60.0,current,Holm p 0.0132
+fresh_ratio,Ducks,0.6981,0.4168,1.1905,0.1934,82.0,99.0,60.0,current,Holm p 0.3868
+fresh_ratio,Herbivores,0.8785,0.5657,1.3655,0.5771,82.0,99.0,60.0,current,Holm p 0.5771
+fresh_ratio,Large waders,0.5976,0.4311,0.8262,0.002,82.0,99.0,60.0,current,Holm p 0.0100
+fresh_ratio,Shorebirds,0.7102,0.4913,1.0341,0.081,82.0,99.0,60.0,current,Holm p 0.2430
+fresh_ratio,Fish-eaters against the other four,0.8545,,,0.3828,82.0,99.0,60.0,current,Holm p nan
+fresh_seen_percent_refilled,Fish-eaters,37.8,,,,,,,current,percent of visits with any bird
+fresh_mean_count_refilled,Fish-eaters,18.0,,,,,,,current,
+fresh_percent_100plus_refilled,Fish-eaters,4.9,,,,,,,current,
+fresh_seen_percent_comparison,Fish-eaters,49.5,,,,,,,current,percent of visits with any bird
+fresh_mean_count_comparison,Fish-eaters,40.4,,,,,,,current,
+fresh_percent_100plus_comparison,Fish-eaters,6.1,,,,,,,current,
+fresh_seen_percent_refilled,Large waders,31.7,,,,,,,current,percent of visits with any bird
+fresh_mean_count_refilled,Large waders,7.5,,,,,,,current,
+fresh_percent_100plus_refilled,Large waders,1.2,,,,,,,current,
+fresh_seen_percent_comparison,Large waders,39.4,,,,,,,current,percent of visits with any bird
+fresh_mean_count_comparison,Large waders,9.7,,,,,,,current,
+fresh_percent_100plus_comparison,Large waders,2.0,,,,,,,current,
+all_sample,all groups,,,,,187.0,281.0,135.0,current,visits 2009-2019
+all_ratio,Fish-eaters,0.6356,0.4866,0.8356,0.0012,187.0,281.0,135.0,current,Holm p 0.0060
+all_ratio,Ducks,0.7754,0.5307,1.1345,0.1976,187.0,281.0,135.0,current,Holm p 0.5432
+all_ratio,Herbivores,0.8788,0.6345,1.2225,0.444,187.0,281.0,135.0,current,Holm p 0.5432
+all_ratio,Large waders,0.7605,0.6192,0.9339,0.009,187.0,281.0,135.0,current,Holm p 0.0360
+all_ratio,Shorebirds,0.8107,0.5956,1.0976,0.1811,187.0,281.0,135.0,current,Holm p 0.5432
+all_ratio,Fish-eaters against the other four,0.7895,,,0.1305,187.0,281.0,135.0,current,Holm p nan
+all_seen_percent_refilled,Fish-eaters,42.8,,,,,,,current,percent of visits with any bird
+all_mean_count_refilled,Fish-eaters,26.5,,,,,,,current,
+all_percent_100plus_refilled,Fish-eaters,7.0,,,,,,,current,
+all_seen_percent_comparison,Fish-eaters,56.2,,,,,,,current,percent of visits with any bird
+all_mean_count_comparison,Fish-eaters,108.7,,,,,,,current,
+all_percent_100plus_comparison,Fish-eaters,13.5,,,,,,,current,
+all_seen_percent_refilled,Large waders,31.6,,,,,,,current,percent of visits with any bird
+all_mean_count_refilled,Large waders,20.7,,,,,,,current,
+all_percent_100plus_refilled,Large waders,2.7,,,,,,,current,
+all_seen_percent_comparison,Large waders,36.3,,,,,,,current,percent of visits with any bird
+all_mean_count_comparison,Large waders,9.0,,,,,,,current,
+all_percent_100plus_comparison,Large waders,2.5,,,,,,,current,
+fresh_check: log(1+count),Base,0.6103,0.4435,0.8402,0.0053,82.0,,60.0,current,
+fresh_check: log(1+count),Without gulls and terns,0.7444,0.5476,1.0085,0.0633,82.0,,60.0,current,
+fresh_check: log(1+count),Gulls and terns only,0.7584,0.6176,0.9474,0.0123,82.0,,60.0,current,
+fresh_check: log(1+count),Water within 10 points,0.732,0.5346,1.0152,0.0656,64.0,,45.0,current,
+fresh_check: log(1+count),At least half full now,0.6122,0.409,0.8907,0.0183,50.0,,42.0,current,
+fresh_check: log(1+count),Without 2016,0.736,0.4901,1.0938,0.1563,53.0,,43.0,current,
+fresh_check: log(1+count),Named wetlands only,0.5331,0.3682,0.7633,0.002,61.0,,45.0,current,
+fresh_check: log(1+count),Comparison at least 80% full before,0.5755,0.3695,0.8828,0.0163,52.0,,40.0,current,
+fresh_check: log(1+count),Completely dry before (0%),0.6324,0.4322,0.9105,0.0223,63.0,,48.0,current,
+fresh_check: log(1+count),Without pelicans,0.6843,0.5038,0.9246,0.0173,82.0,,60.0,current,
+fresh_check: log(1+count),"Without pelicans, gulls or terns",0.8827,0.667,1.1524,0.4009,82.0,,60.0,current,
+fresh_check: log(1+count),More than 2 km from any lake used before,0.6302,0.4442,0.8872,0.008,77.0,,57.0,current,
+fresh_check: seen or not (difference),Base,-0.1273,-0.2316,-0.0229,0.0237,82.0,,60.0,current,
+fresh_check: species,Australian pelican,0.6753,0.524,0.8769,0.004,82.0,,60.0,current,
+fresh_check: species,Darter,0.9839,0.8845,1.0955,0.7852,82.0,,60.0,current,
+fresh_check: species,Great cormorant,0.9546,0.7888,1.161,0.6713,82.0,,60.0,current,
+fresh_check: species,Little black cormorant,0.809,0.6614,0.9888,0.044,82.0,,60.0,current,
+fresh_check: species,Little pied cormorant,1.0191,0.9467,1.0977,0.6274,82.0,,60.0,current,
+fresh_check: species,Pied cormorant,1.0131,0.8588,1.208,0.9181,82.0,,60.0,current,
+fresh_check: species,Silver gull,0.9372,0.7774,1.1333,0.5165,82.0,,60.0,current,
+fresh_check: species,Whiskered tern,0.7926,0.6294,1.0097,0.0659,82.0,,60.0,current,
+fresh_check: large wader species,Australian white ibis,0.883,0.7456,1.0681,0.2238,82.0,,60.0,current,
+fresh_check: large wader species,Great egret,1.0135,0.948,1.0814,0.6963,82.0,,60.0,current,
+fresh_check: large wader species,Pacific heron,0.8927,0.7668,1.0263,0.1149,82.0,,60.0,current,
+fresh_check: large wader species,Straw-necked Ibis,0.8408,0.654,1.0622,0.1668,82.0,,60.0,current,
+fresh_check: large wader species,White-faced heron,0.8205,0.6816,0.9869,0.05,82.0,,60.0,current,
+fresh_check: large waders,Water within 10 points,0.7819,0.5943,1.041,0.0906,64.0,,45.0,current,
+fresh_check: large waders,Without 2016,0.5673,0.3669,0.8657,0.0143,53.0,,43.0,current,
+fresh_check: range,Leave one band out,,0.5626,0.6755,,82.0,,60.0,current,
+fresh_check: range,Leave one year out,,0.5486,0.736,,82.0,,60.0,current,
+all_check: log(1+count),Base,0.6356,0.4856,0.8391,0.0007,187.0,,135.0,current,
+all_check: log(1+count),Without gulls and terns,0.6274,0.4898,0.797,0.0003,187.0,,135.0,current,
+all_check: log(1+count),Gulls and terns only,0.9374,0.7597,1.1697,0.5705,187.0,,135.0,current,
+all_check: log(1+count),Water within 10 points,0.7711,0.5629,1.0562,0.1176,154.0,,110.0,current,
+all_check: log(1+count),At least half full now,0.6556,0.477,0.905,0.011,129.0,,109.0,current,
+all_check: log(1+count),Without 2016,0.7205,0.5093,1.0066,0.063,116.0,,91.0,current,
+all_check: log(1+count),Named wetlands only,0.5911,0.4418,0.8031,0.0003,162.0,,118.0,current,
+all_check: log(1+count),Comparison at least 80% full before,0.6569,0.4699,0.9163,0.0147,137.0,,104.0,current,
+all_check: log(1+count),Completely dry before (0%),0.5737,0.4201,0.774,0.001,146.0,,114.0,current,
+all_check: log(1+count),Without pelicans,0.7639,0.5877,1.0064,0.0553,187.0,,135.0,current,
+all_check: log(1+count),"Without pelicans, gulls or terns",0.7847,0.6205,0.9786,0.04,187.0,,135.0,current,
+all_check: seen or not (difference),Base,-0.0777,-0.1502,-0.0028,0.041,187.0,,135.0,current,
+all_check: species,Australian pelican,0.5874,0.4775,0.736,0.001,187.0,,135.0,current,
+all_check: species,Darter,0.8953,0.8157,0.987,0.027,187.0,,135.0,current,
+all_check: species,Great cormorant,0.8373,0.7023,1.013,0.0609,187.0,,135.0,current,
+all_check: species,Gull-billed tern,0.9547,0.8598,1.0654,0.4306,187.0,,135.0,current,
+all_check: species,Little black cormorant,0.922,0.7739,1.0921,0.3816,187.0,,135.0,current,
+all_check: species,Little pied cormorant,0.9885,0.9209,1.0544,0.7313,187.0,,135.0,current,
+all_check: species,Pied cormorant,0.8883,0.7709,1.0236,0.1139,187.0,,135.0,current,
+all_check: species,Silver gull,0.9061,0.7623,1.0728,0.2817,187.0,,135.0,current,
+all_check: species,Whiskered tern,0.971,0.7959,1.1883,0.8002,187.0,,135.0,current,
+all_check: large wader species,Australian white ibis,0.9581,0.8528,1.0682,0.4486,187.0,,135.0,current,
+all_check: large wader species,Brolga,1.0095,0.9187,1.115,0.9111,187.0,,135.0,current,
+all_check: large wader species,Glossy ibis,1.0175,0.8972,1.1508,0.7672,187.0,,135.0,current,
+all_check: large wader species,Great egret,1.0273,0.9465,1.1122,0.5285,187.0,,135.0,current,
+all_check: large wader species,Pacific heron,0.8949,0.8216,0.9707,0.01,187.0,,135.0,current,
+all_check: large wader species,Straw-necked Ibis,0.9173,0.8079,1.0383,0.1998,187.0,,135.0,current,
+all_check: large wader species,White-faced heron,0.8939,0.8016,0.9864,0.038,187.0,,135.0,current,
+all_check: large waders,Water within 10 points,0.8564,0.6815,1.069,0.1709,154.0,,110.0,current,
+all_check: large waders,Without 2016,0.815,0.6077,1.0997,0.1889,116.0,,91.0,current,
+all_check: range,Leave one band out,,0.6038,0.6827,,187.0,,135.0,current,
+all_check: range,Leave one year out,,0.5942,0.7982,,187.0,,135.0,current,
+fresh_within_band_year,Fish-eaters,0.45,,,0.001,,,,current,
+fresh_band_year_bootstrap,Fish-eaters,,0.47,0.84,,,,,current,
+fresh_within_band_year,Ducks,0.33,,,0.004,,,,current,
+fresh_band_year_bootstrap,Ducks,,0.43,1.05,,,,,current,
+fresh_within_band_year,Herbivores,0.56,,,0.061,,,,current,
+fresh_band_year_bootstrap,Herbivores,,0.6,1.26,,,,,current,
+fresh_within_band_year,Large waders,0.43,,,0.001,,,,current,
+fresh_band_year_bootstrap,Large waders,,0.45,0.83,,,,,current,
+fresh_within_band_year,Shorebirds,0.74,,,0.297,,,,current,
+fresh_band_year_bootstrap,Shorebirds,,0.57,0.93,,,,,current,
+all_within_band_year,Fish-eaters,0.63,,,0.002,,,,current,
+all_band_year_bootstrap,Fish-eaters,,0.5,0.87,,,,,current,
+all_within_band_year,Ducks,0.62,,,0.037,,,,current,
+all_band_year_bootstrap,Ducks,,0.5,1.2,,,,,current,
+all_within_band_year,Herbivores,0.75,,,0.142,,,,current,
+all_band_year_bootstrap,Herbivores,,0.58,1.3,,,,,current,
+all_within_band_year,Large waders,0.74,,,0.015,,,,current,
+all_band_year_bootstrap,Large waders,,0.62,1.01,,,,,current,
+all_within_band_year,Shorebirds,0.69,,,0.044,,,,current,
+all_band_year_bootstrap,Shorebirds,,0.6,1.13,,,,,current,
+clean_ratio,Fish-eaters,0.74,0.4513,1.2251,0.2769,65.0,110.0,49.0,current,
+clean_ratio,Ducks,0.8309,0.4364,1.6662,0.6062,65.0,110.0,49.0,current,
+clean_ratio,Herbivores,0.5612,0.3251,1.0057,0.0505,65.0,110.0,49.0,current,
+clean_ratio,Large waders,0.841,0.587,1.2096,0.3488,65.0,110.0,49.0,current,
+clean_ratio,Shorebirds,0.7402,0.3787,1.3775,0.3553,65.0,110.0,49.0,current,
+clean_ratio,Fish-eaters against the other four,1.0081,,,0.967,65.0,110.0,49.0,current,
+dry_readings_before_2008,all groups,0.0,,,,,2007.0,,current,224 lakes; n_comparison = readings
+dry_readings_2008_on,all groups,532.0,,,,,1872.0,,current,224 lakes; n_comparison = readings
+old_method_shuffles_1988-2019,Fish-eaters,0.78,0.32,1.512,,,,,superseded,"mean, lowest and highest of 100 shuffles; an unbiased method would average 1"
+old_method_shuffles_2009-2019,Fish-eaters,0.626,0.267,1.241,,,,,superseded,"mean, lowest and highest of 60 shuffles; an unbiased method would average 1"
+step1_first_models,Fish-eaters,0.848,0.505,1.425,,,,,superseded,comparison included dry lakes; satellite history
+step2_wet_lakes_only,Fish-eaters,0.17,0.11,0.26,,,,,superseded,satellite history
+step3_observer_history,Fish-eaters,0.3,0.2,0.45,,,,,superseded,
+step5_within_lake_1988_2019,Fish-eaters,0.22,0.11,0.44,,,,,superseded,headline of the first draft
+step1_first_models,Ducks,5.609,2.968,10.597,,,,,superseded,comparison included dry lakes; satellite history
+step2_wet_lakes_only,Ducks,1.03,0.61,1.74,,,,,superseded,satellite history
+step3_observer_history,Ducks,0.82,0.48,1.4,,,,,superseded,
+step5_within_lake_1988_2019,Ducks,0.64,0.32,1.27,,,,,superseded,headline of the first draft
+step4_birdata_odds_ratio,Fish-eaters,0.5944,0.4266,0.8283,,191.0,1249.0,,current,
+step4_ebird_odds_ratio,Fish-eaters,0.6934,0.4647,1.0346,,806.0,6494.0,,current,
