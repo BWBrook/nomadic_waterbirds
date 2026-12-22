@@ -52,3 +52,16 @@ between about 0.66 and 1.55, so it can miss drops smaller than about 40%.
    Holm-adjusted p value is below 0.05. It is labelled secondary.
 4. Results for all five groups and both methods are reported whatever they show.
    The other groups are judged by the same rule as fish-eaters.
+
+## Result (added after the run)
+
+| Group | Typical lake: ratio (95% interval), p | Total birds: ratio, p |
+| --- | --- | --- |
+| Fish-eaters | 0.74 (0.45-1.23), 0.28 | 0.32, 0.16 |
+| Ducks | 0.83 (0.44-1.67), 0.61 | 1.20, 0.67 |
+| Herbivores | 0.56 (0.33-1.01), 0.05 | 1.05, 0.96 |
+| Large waders | 0.84 (0.59-1.21), 0.35 | 2.96, 0.17 |
+| Shorebirds | 0.74 (0.38-1.38), 0.36 | 0.24, 0.44 |
+
+No Holm-adjusted p value was below 0.25. Rule 1 is not met, so this test does not
+support a drop in fish-eaters. Rules 2 and 3 are not met either.

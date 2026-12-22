@@ -17,6 +17,12 @@ Updated: 2026-12-21
 > (`docs/gbif_downloads_026_manifest.json`) to wetlands, then build
 > checklist-level data for the observation model.
 
+> **2026-12-22, latest.** Read `docs/fresh_result_061.md` first. Fish-eaters are
+> about 36% fewer (16-51%) at a typical wetland that was dry the previous
+> October. Large waders fall too. The 70% and 78% figures below and in the first
+> draft are withdrawn. Next: rewrite `manuscript/` around this, then a second
+> round of Codex and Gemini reviews.
+>
 > **2026-12-22 state.** The design is `docs/analysis_design_031.md`. First
 > result: at similar current water, piscivores are about 70% fewer on lakes
 > that were dry a year earlier (`docs/aerial_history_040.md`). Ducks show no

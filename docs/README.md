@@ -42,8 +42,11 @@ waterbirds project.
   inconclusive, eBird fails to replicate; also the within-lake check.
 - [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed
   before outcomes were seen.
+- [fresh_result_061.md](fresh_result_061.md): **current main result**, with its
+  plan in [plan_fresh_061.md](plan_fresh_061.md). Replaces earlier effect sizes.
+- [plan_clean_060.md](plan_clean_060.md): the smaller clean test, not supported.
 - [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
-  observers' own water history, with no satellite history. Main result so far.
+  observers' own water history, with no satellite history. Superseded; overstates the effect.
 - [regional_context_042.md](regional_context_042.md): regional water scarcity and
   the local response (preliminary).
 - [null_refill_037.md](null_refill_037.md), [error_level_039.md](error_level_039.md):
