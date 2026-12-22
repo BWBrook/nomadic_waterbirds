@@ -30,11 +30,14 @@ N = {"Pi": "Fish-eaters", "La": "Large waders", "Du": "Ducks", "He": "Herbivores
 BAD = f61.LINEAR + r"|\bRiv\b|\bRive\b|\bCree\b|\bCre\b|\bCk\b|Bore\b|Bore No|Sewage|Mokoan"
 
 
-def visits():
+def visits(strict=False, drop_surveyed=False):
+    """strict (used from stage 071) also drops sites named "Unnamed" and treats as unknown any
+    fullness that contradicts the same visit: birds counted at 0% full, or two different readings.
+    drop_surveyed also treats 0% full as unknown where a positive area was surveyed."""
     a = pd.read_csv(ROOT / "data/figshare/aws_1983_2019_1a.csv", low_memory=False)
     a = a[(a.Program == "EAWS") & (a.Year >= 2008)].rename(columns={"Wetland ID": "id", "Year": "year"})
     p = a.groupby("id").agg(name=("Name", "first"), la=("Latitude", np.ptp), lo=("Longitude", np.ptp), lat=("Latitude", "median"), lon=("Longitude", "median"))
-    p = p[p.name.notna() & (p.la <= .02) & (p.lo <= .02) & ~p.name.fillna("").str.contains(BAD, case=False)]
+    p = p[p.name.notna() & (p.la <= .02) & (p.lo <= .02) & ~p.name.fillna("").str.contains(BAD + ("|Unnamed" if strict else ""), case=False)]
     s = pd.read_csv(ROOT / "docs/wetland_frame_screen_026.csv").dropna(subset=["uid"]).set_index("aws_wetland_id").uid
     p["uid"] = [s.get(i, f"id{i}") for i in p.index]
     u = pd.read_csv(ROOT / "docs/frame_031_units.csv")
@@ -43,6 +46,13 @@ def visits():
     near = [np.hypot((b.Latitude - r.lat) * 111.2, (b.Longitude - r.lon) * 111.2 * np.cos(np.radians(r.lat))).min() for r in p.itertuples()]
     p["old"] = p.index.isin(used) | p.uid.isin(set(u.uid)) | (np.array(near) <= 2)
     a = a[a.id.isin(p.index)].merge(p[["uid", "lat", "lon"]], left_on="id", right_index=True)
+    if strict:
+        k = a.groupby(["id", "year"])
+        zero = k.Percent_full.transform("min") == 0
+        bad = (zero & (k.Sum_of_count.transform("sum") > 0)) | (k.Percent_full.transform("nunique") > 1)
+        if drop_surveyed:
+            bad |= zero & (k.Survey_Wetland_Area.transform("max") > 0)
+        a.loc[bad, "Percent_full"] = np.nan
     w = a.groupby(["uid", "id", "year"]).agg(pf=("Percent_full", "first"), area=("Wetland_Area", "max"), band=("Band", "first"), lat=("lat", "first"), lon=("lon", "first")).reset_index()
     w = w[w.pf.between(0, 100)]
     n = w.groupby("uid").id.nunique()
@@ -56,6 +66,7 @@ def visits():
     v = v.merge(v[["uid", "year", "percent_full"]].assign(year=lambda x: x.year + 1).rename(columns={"percent_full": "prev"}), on=["uid", "year"])
     v = v.merge(v[["uid", "year", "percent_full"]].assign(year=lambda x: x.year - 1).rename(columns={"percent_full": "next"}), on=["uid", "year"], how="left")
     v["old"] = v.uid.map(p.groupby("uid").old.any())
+    v["mapped"] = ~v.uid.astype(str).str.startswith("id")
     return v[v.percent_full >= 10]
 
 
