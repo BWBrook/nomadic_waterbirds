@@ -38,4 +38,4 @@ Mean log-score gain per held-out row; 95% interval from a bootstrap over lakes. 
 - Piscivores: far fewer birds on refilled lakes, with the same sign in every fold. H1 allowed for fewer or no difference.
 - Large waders: H1 predicted more birds. The estimates point to fewer, and depend on the variant.
 - Predictive gain is not settled. Forward and episode scores are dominated by extreme extrapolations (gains of several units per row, in both directions). In the steadier band and region folds the piscivore gain is small and its interval includes zero.
-- Not yet done: a measurement-error null for this corrected contrast.
+- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate the effect. See null_refill_037.md.

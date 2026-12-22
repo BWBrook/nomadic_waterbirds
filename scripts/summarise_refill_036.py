@@ -50,6 +50,7 @@ L += ["", "## Reading", "",
       "- Predictive gain is not settled. Forward and episode scores are dominated by extreme extrapolations "
       "(gains of several units per row, in both directions). In the steadier band and region folds the piscivore "
       "gain is small and its interval includes zero.",
-      "- Not yet done: a measurement-error null for this corrected contrast."]
+      "- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate "
+      "the effect. See null_refill_037.md."]
 (ROOT / "docs/refill_check_035.md").write_text("\n".join(L) + "\n")
 print("\n".join(L))
