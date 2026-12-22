@@ -60,6 +60,6 @@ L += ["", "## Reading", "",
       "instability. A few hundred rows per guild at most still have extreme scores. A predictive gain is also not "
       "proof of memory, because refill can stand in for mismeasured current water.",
       "- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate "
-      "the effect. See null_refill_037.md."]
+      "the effect. See null_refill_037.md, and aerial_history_040.md for a version without satellite history."]
 (ROOT / "docs/refill_check_035.md").write_text("\n".join(L) + "\n")
 print("\n".join(L))

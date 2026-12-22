@@ -32,6 +32,10 @@ waterbirds project.
   003 public metadata and product-access checks.
 - [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
   the frozen Birdata and EOD download.
+- [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
+  observers' own water history, with no satellite history. Main result so far.
+- [null_refill_037.md](null_refill_037.md), [error_level_039.md](error_level_039.md):
+  how much of the satellite-based effect error alone could create.
 - [refill_check_035.md](refill_check_035.md): refill effect at matched current
   water, with its held-out test. Read before validation_034_summary.md.
 - [validation_034_summary.md](validation_034_summary.md): blocked validation of

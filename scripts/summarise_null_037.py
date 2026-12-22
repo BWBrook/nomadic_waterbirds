@@ -12,7 +12,7 @@ L = ["# Can Satellite Error Create The Piscivore Refill Deficit? (Stages 037-038
      f"Observed: ratio {obs.ratio:.2f} (log effect {obs.est:.2f}), {obs.refill_years} refill lake-years.", "",
      "| Error level | Clean fits | Median refill years | Mean artefact ratio | Range | At least as strong as observed |",
      "| --- | ---: | ---: | ---: | --- | ---: |"]
-for lv in ("base", "harsh"):
+for lv in ("base", "harsh", "noise"):
     r = pd.read_csv(ROOT / f"artifacts/null_037/null_{lv}.csv"); n = len(r); r = r[r.ok]
     L.append(f"| {lv} | {len(r)} of {n} | {r.refill_years.median():.0f} | {np.exp(r.est.mean()):.2f} | "
              f"{np.exp(r.est.min()):.2f}-{np.exp(r.est.max()):.2f} | {(r.est <= obs.est).sum()} |")
@@ -29,5 +29,19 @@ L += ["", f"Removing the mean base-level artefact on the log scale leaves a rati
       "| --- | --- | ---: | ---: |"]
 for r in pd.read_csv(ROOT / "artifacts/refill_035/Pi_species.csv").sort_values("ratio").itertuples():
     L.append(f"| {r.species} | {r.ratio:.2f} ({r.lo:.2f}-{r.hi:.2f}) | {r.seen_refilled} | {r.seen_sustained} |")
-L += ["", "Species ratios are not corrected for the artefact above."]
+sn = pd.read_csv(ROOT / "artifacts/null_037/null_base_species.csv"); sn = sn[sn.ok & (sn.est.abs() < 10)]
+so = pd.read_csv(ROOT / "artifacts/refill_035/Pi_species.csv").set_index("species").ratio
+L += ["", "## Does error alone mimic the species pattern?", "",
+      "Same base-level simulations, refitted with a refill effect per species.", "",
+      "| Species | Observed ratio | Mean artefact ratio | Simulations at least as low as observed |", "| --- | ---: | ---: | ---: |"]
+for k in so.sort_values().index:
+    e = sn[sn.species == k].est
+    L.append(f"| {k} | {so[k]:.2f} | {np.exp(e.mean()):.2f} | {(np.exp(e) <= so[k]).sum()} of {len(e)} |")
+FISH = ["Australian pelican", "Darter", "Great cormorant", "Little black cormorant", "Little pied cormorant", "Pied cormorant"]
+SURF = ["Silver gull", "Whiskered tern", "Gull-billed tern"]
+w = sn.pivot(index="rep", columns="species", values="est").dropna(subset=FISH + SURF)
+gap = w[FISH].mean(axis=1) - w[SURF].mean(axis=1); og = np.log(so[FISH]).mean() - np.log(so[SURF]).mean()
+L += ["", f"Pelican, darter and cormorants against gull and terns, difference in mean log ratio: observed {og:.2f}; "
+      f"simulated mean {gap.mean():.2f}, range {gap.min():.2f} to {gap.max():.2f}. Error alone therefore produces part of this "
+      "contrast as well. The grouping was chosen after seeing the species results."]
 (ROOT / "docs/null_refill_037.md").write_text("\n".join(L) + "\n"); print("\n".join(L))

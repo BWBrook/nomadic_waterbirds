@@ -17,6 +17,13 @@ Updated: 2026-12-21
 > (`docs/gbif_downloads_026_manifest.json`) to wetlands, then build
 > checklist-level data for the observation model.
 
+> **2026-12-22 state.** The design is `docs/analysis_design_031.md`. First
+> result: at similar current water, piscivores are about 70% fewer on lakes
+> that were dry a year earlier (`docs/aerial_history_040.md`). Ducks show no
+> clear effect. Not done: citizen-science transfer test, regional scarcity
+> (H4) at matched water, breeding module, reference checks, manuscript. Run
+> model fits with one thread each (`OMP_NUM_THREADS=1`).
+
 This is the restart note for a fresh agent working directly in
 `/Users/bwbrook/papers/nomadic_waterbirds`. Start here rather than rebuilding
 context from old orchestration threads. Historical goal records are scientific

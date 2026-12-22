@@ -18,7 +18,7 @@ import hydro_windows_032 as hw  # noqa: E402
 import simulate_memory_032 as sm  # noqa: E402
 
 REPS = 40
-LEVEL = sys.argv[1] if len(sys.argv) > 1 else "base"  # "base" as in stage 032, or "harsh"
+LEVEL = sys.argv[1] if len(sys.argv) > 1 else "base"  # "base" as in stage 032, "harsh" or "noise"
 if LEVEL == "harsh":  # more gaps, near-total concealment in old wet spells, noisier readings
     def degrade(rel, vegetated, rng):
         r = rel.copy()
@@ -31,6 +31,12 @@ if LEVEL == "harsh":  # more gaps, near-total concealment in old wet spells, noi
             r = r * (1 - 0.9 * np.clip(age / 6, 0, 1) * rng.uniform(0.5, 1, len(r)))
         return np.clip(r + rng.normal(0, 0.08, len(r)), 0, 1).where(r.notna())
     sm.degrade, sm.PF_SD = degrade, 0.35
+if LEVEL == "noise":  # no concealment (stage 039 finds none in the real record), noisier satellite reading
+    def degrade(rel, vegetated, rng):
+        r = rel.copy()
+        r[rng.random(len(r)) < 0.15] = np.nan
+        return np.clip(r + rng.normal(0, 0.15, len(r)), 0, 1).where(r.notna())
+    sm.degrade, sm.PF_SD = degrade, 0.30
 
 
 def one(rep: int) -> None:

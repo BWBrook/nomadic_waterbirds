@@ -51,4 +51,4 @@ Species-by-region linear trends removed, year random effects kept. Run after the
 - Large waders: H1 predicted more birds. The estimates point to fewer, and depend on the variant.
 - Predictive gain: with trends removed, refill improves piscivore prediction in the forward and band folds (intervals above zero), is borderline in the region folds and unclear in the episode folds. No other guild gains consistently.
 - Limits: removing the trends was decided after seeing the first scores, and it only partly fixed the instability. A few hundred rows per guild at most still have extreme scores. A predictive gain is also not proof of memory, because refill can stand in for mismeasured current water.
-- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate the effect. See null_refill_037.md.
+- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate the effect. See null_refill_037.md, and aerial_history_040.md for a version without satellite history.
