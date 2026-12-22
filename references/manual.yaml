@@ -1,0 +1,15 @@
+# Works without a DOI, or whose Crossref title is in capitals, as CSL-JSON-style YAML entries with an explicit id.
+references:
+- id: kingsford2004ImposedHydrologicalStability
+  type: article-journal
+  title: Imposed hydrological stability on lakes in arid Australia and effects on waterbirds
+  author:
+  - {family: Kingsford, given: R. T.}
+  - {family: Jenkins, given: K. M.}
+  - {family: Porter, given: J. L.}
+  container-title: Ecology
+  volume: '85'
+  issue: '9'
+  page: 2478-2492
+  issued: {date-parts: [[2004]]}
+  DOI: 10.1890/03-0470

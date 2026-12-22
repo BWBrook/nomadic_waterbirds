@@ -1,0 +1,142 @@
+---
+references:
+- id: bino2015PrioritizingWetlandsWaterbirds
+  citation-key: bino2015PrioritizingWetlandsWaterbirds
+  type: article-journal
+  title: 'Prioritizing Wetlands for Waterbirds in a Boom and Bust System: Waterbird Refugia and Breeding in the Murray-Darling Basin'
+  author:
+  - family: Bino
+    given: Gilad
+  - family: Kingsford
+    given: Richard T.
+  - family: Porter
+    given: John
+  issued:
+    date-parts:
+    - - 2015
+  container-title: PLOS ONE
+  volume: '10'
+  issue: '7'
+  page: e0132682
+  publisher: Public Library of Science (PLoS)
+  DOI: 10.1371/journal.pone.0132682
+- id: caley2022InferringPopulationTrends
+  citation-key: caley2022InferringPopulationTrends
+  type: article-journal
+  title: On inferring population trends of mobile waterbirds from aerial transect surveys in variable environments
+  author:
+  - family: Caley
+    given: Peter
+  - family: Reid
+    given: Julian R. W.
+  - family: Colloff
+    given: Matthew J.
+  - family: Barry
+    given: Simon C.
+  issued:
+    date-parts:
+    - - 2022
+  container-title: Environmental and Ecological Statistics
+  volume: '29'
+  issue: '1'
+  page: 3–31
+  publisher: Springer Science and Business Media LLC
+  DOI: 10.1007/s10651-021-00510-7
+- id: fleming2026FortyYearsSurveys
+  citation-key: fleming2026FortyYearsSurveys
+  type: article-journal
+  title: Forty years of surveys reveal hydrological drivers of waterbird populations at a large ephemeral wetland of international significance
+  author:
+  - family: Fleming
+    given: Patricia A.
+  - family: Rouillard
+    given: Alexandra
+  - family: Halse
+    given: Stuart A.
+  - family: Douglas
+    given: Tegan
+  - family: Kissane
+    given: Zoe M.
+  - family: Harper
+    given: Jesse
+  - family: d’Auvergne
+    given: Marie-Gabrielle
+  - family: Roque-Albelo
+    given: Lazaro
+  - family: Grierson
+    given: Pauline
+  - family: Riley
+    given: Karen J.
+  - family: Shephard
+    given: Jill M.
+  issued:
+    date-parts:
+    - - 2026
+  container-title: Emu - Austral Ornithology
+  volume: '126'
+  issue: '3'
+  page: 248–261
+  publisher: Informa UK Limited
+  DOI: 10.1080/01584197.2026.2690994
+- id: kingsford2004ImposedHydrologicalStability
+  citation-key: kingsford2004ImposedHydrologicalStability
+  type: article-journal
+  title: Imposed hydrological stability on lakes in arid Australia and effects on waterbirds
+  author:
+  - family: Kingsford
+    given: R. T.
+  - family: Jenkins
+    given: K. M.
+  - family: Porter
+    given: J. L.
+  container-title: Ecology
+  volume: '85'
+  issue: '9'
+  page: 2478-2492
+  issued:
+    date-parts:
+    - - 2004
+  DOI: 10.1890/03-0470
+- id: kingsford2017ContinentalImpactsWater
+  citation-key: kingsford2017ContinentalImpactsWater
+  type: article-journal
+  title: 'Continental impacts of water development on waterbirds, contrasting two Australian river basins: Global implications for sustainable water use'
+  author:
+  - family: Kingsford
+    given: Richard T.
+  - family: Bino
+    given: Gilad
+  - family: Porter
+    given: John L.
+  issued:
+    date-parts:
+    - - 2017
+  container-title: Global Change Biology
+  volume: '23'
+  issue: '11'
+  page: 4958–4969
+  publisher: Wiley
+  DOI: 10.1111/gcb.13743
+- id: kingsford2020AerialSurveysWaterbirds
+  citation-key: kingsford2020AerialSurveysWaterbirds
+  type: article-journal
+  title: Aerial surveys of waterbirds in Australia
+  author:
+  - family: Kingsford
+    given: Richard T.
+  - family: Porter
+    given: John L.
+  - family: Brandis
+    given: Kate J.
+  - family: Ryall
+    given: Sharon
+  issued:
+    date-parts:
+    - - 2020
+  container-title: Scientific Data
+  volume: '7'
+  issue: '1'
+  article-number: '172'
+  publisher: Springer Science and Business Media LLC
+  DOI: 10.1038/s41597-020-0512-9
+...

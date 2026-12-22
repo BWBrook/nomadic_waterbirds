@@ -1,8 +1,7 @@
-# Manuscript Directory
+# Manuscript
 
-This directory is reserved for manuscript source files once drafting begins.
-
-The manuscript build should use `/Users/bwbrook/work/makedoc` after a later
-goal creates the source structure, profile, references, figure inputs, and
-build instructions. Generated `.pdf`, `.docx`, LaTeX, and cache outputs should
-remain untracked unless a release goal explicitly approves them.
+Draft paper, supplement, two-page brief and reproduction guide. Build from the
+repository root with `make -C manuscript` and check with
+`make -C manuscript check`. Figures come from `manuscript/figures.py`, numbers
+from `manuscript/evidence/results.csv`, and claims from `manuscript/claims.csv`.
+Release and submission are Barry W. Brook's decision.

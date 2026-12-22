@@ -1,0 +1,6 @@
+# One DOI per line, each checked against Crossref. Rebuild with: uv run tools/refs.py build
+10.1111/gcb.13743
+10.1371/journal.pone.0132682
+10.1007/s10651-021-00510-7
+10.1080/01584197.2026.2690994
+10.1038/s41597-020-0512-9

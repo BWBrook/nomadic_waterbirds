@@ -1,0 +1,9 @@
+title_note: Internal research draft from a living repository. Release and submission are Barry W. Brook's decision.
+authors:
+  - name: Barry W. Brook
+    affiliations: [utas]
+    corresponding: true
+  # Add the actual co-authors and affiliations for this project.
+affiliations:
+  utas: University of Tasmania, Hobart, Tasmania, Australia
+# Credit participating AI systems, versions and tasks in the roles statement.
