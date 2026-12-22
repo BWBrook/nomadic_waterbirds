@@ -9,7 +9,7 @@ Observed: ratio 0.17 (log effect -1.78), 195 refill lake-years.
 | base | 39 of 40 | 136 | 0.42 | 0.26-0.77 | 0 |
 | harsh | 20 of 40 | 84 | 0.32 | 0.14-1.77 | 2 |
 
-Removing the mean base-level artefact on the log scale leaves a ratio of about 0.40. This is a rough guide, not an estimate: it assumes the error model is right and that artefact and effect add.
+Removing the mean base-level artefact on the log scale leaves a ratio of about 0.40. This is a rough guide, not an estimate: it assumes the error model is right and that artefact and effect add. Using the 10th to 90th percentile of the simulated artefacts instead of their mean gives 0.27 to 0.58, and the harsh level's mean gives 0.53. None of these include sampling error in the observed ratio.
 
 The error levels are assumptions, not calibrated to a known truth. The harsh level loses over half the real number of refill years and many of its fits are unstable, so it is a stress test, not a likely case.
 

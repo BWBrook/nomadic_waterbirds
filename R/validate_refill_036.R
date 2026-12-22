@@ -8,6 +8,10 @@ chk <- readLines("R/check_refill_035.R"); val <- readLines("R/validate_guild_034
 commandArgs <- function(trailingOnly = TRUE) c(g, "matched")
 eval(parse(text = chk[1:(grep("^fit <- glmmTMB", chk) - 1)]))
 eval(parse(text = val[grep("^yr_reg <- ", val):(grep("^run_fold <- ", val) - 1)]))  # folds and nb_logdens
+# NW_TREND=none drops the species-by-region linear trends, whose extrapolation
+# dominated the forward and wet-year folds; year random effects remain.
+no_trend <- Sys.getenv("NW_TREND") == "none"
+if (no_trend) { f0 <- f; f <- sub("+ species:trend_region:yr ", "", f, fixed = TRUE); stopifnot(f != f0) }
 fm <- list(water = sub("+ refill ", "", f, fixed = TRUE), refill = f); stopifnot(fm$water != f)
 library(parallel); cores <- as.integer(Sys.getenv("NW_CORES", "1"))
 one <- function(k) {
@@ -32,4 +36,4 @@ one <- function(k) {
 }
 res <- mclapply(folds, one, mc.cores = cores, mc.preschedule = FALSE)
 if (any(vapply(res, inherits, logical(1), what = "try-error"))) stop("a fold failed")
-fwrite(rbindlist(res), sprintf("artifacts/refill_035/%s_heldout.csv.gz", g))
+fwrite(rbindlist(res), sprintf("artifacts/refill_035/%s_heldout%s.csv.gz", g, if (no_trend) "_notrend" else ""))

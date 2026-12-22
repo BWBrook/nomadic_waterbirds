@@ -32,10 +32,23 @@ Mean log-score gain per held-out row; 95% interval from a bootstrap over lakes. 
 | Piscivores | +0.3160 (+0.0677, +0.6729) | +0.0096 (-0.0018, +0.0211) | -0.0769 (-0.4070, +0.2026) | +0.0060 (-0.0094, +0.0176) | 1.00 | 26 | 0 |
 | Shorebirds | -0.1832 (-0.4898, +0.1101) | -0.0032 (-0.0057, -0.0009) | +6.8601 (-0.1162, +19.4833) | -0.0012 (-0.0027, +0.0000) | 0.96 | 26 | 5 |
 
+### Without the linear population trends
+
+Species-by-region linear trends removed, year random effects kept. Run after the table above showed extreme scores in the wet years following drought.
+
+| Guild | Forward | Band | Episode | Region | Same sign across folds | Folds | Folds with a fit warning |
+| --- | --- | --- | --- | --- | ---: | ---: | ---: |
+| Ducks | -0.0003 (-0.0308, +0.0312) | -0.0097 (-0.0259, -0.0015) | -0.0107 (-0.1153, +0.0797) | -0.0016 (-0.0049, +0.0027) | 0.58 | 26 | 3 |
+| Herbivores | -0.0406 (-0.0642, -0.0198) | -0.0002 (-0.0009, +0.0004) | +0.3002 (+0.1135, +0.5990) | -0.0007 (-0.0017, +0.0002) | 0.96 | 26 | 0 |
+| Large waders | +0.0036 (-0.0205, +0.0339) | -0.0045 (-0.0144, +0.0005) | -0.0148 (-0.0348, +0.0017) | +0.0019 (-0.0016, +0.0081) | 0.81 | 26 | 1 |
+| Piscivores | +0.1417 (+0.0344, +0.2615) | +0.0102 (+0.0019, +0.0196) | -0.0055 (-0.2047, +0.1893) | +0.0086 (-0.0001, +0.0170) | 1.00 | 26 | 0 |
+| Shorebirds | -0.0677 (-0.2167, +0.0927) | -0.0019 (-0.0041, +0.0000) | -0.5707 (-1.5449, +0.1493) | -0.0018 (-0.0038, +0.0001) | 1.00 | 26 | 4 |
+
 ## Reading
 
 - Ducks: the large Stage 033 refill effect disappears at matched water. H1 is not supported for ducks, though the interval does not rule out a moderate effect either way.
 - Piscivores: far fewer birds on refilled lakes, with the same sign in every fold. H1 allowed for fewer or no difference.
 - Large waders: H1 predicted more birds. The estimates point to fewer, and depend on the variant.
-- Predictive gain is not settled. Forward and episode scores are dominated by extreme extrapolations (gains of several units per row, in both directions). In the steadier band and region folds the piscivore gain is small and its interval includes zero.
+- Predictive gain: with trends removed, refill improves piscivore prediction in the forward and band folds (intervals above zero), is borderline in the region folds and unclear in the episode folds. No other guild gains consistently.
+- Limits: removing the trends was decided after seeing the first scores, and it only partly fixed the instability. A few hundred rows per guild at most still have extreme scores. A predictive gain is also not proof of memory, because refill can stand in for mismeasured current water.
 - Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate the effect. See null_refill_037.md.

@@ -28,8 +28,14 @@ L += ["", "## Held-out gain from adding refill to current water", "",
       "| Guild | Forward | Band | Episode | Region | Same sign across folds | Folds | Folds with a fit warning |",
       "| --- | --- | --- | --- | --- | ---: | ---: | ---: |"]
 rng = np.random.default_rng(36)
-for g in NAMES:
-    h = pd.read_csv(D / f"{g}_heldout.csv.gz")
+for suf, g in [(s, g) for s in ("", "_notrend") for g in NAMES]:
+    if suf and g == "Du":
+        L += ["", "### Without the linear population trends", "",
+              "Species-by-region linear trends removed, year random effects kept. Run after the table above showed "
+              "extreme scores in the wet years following drought.", "",
+              "| Guild | Forward | Band | Episode | Region | Same sign across folds | Folds | Folds with a fit warning |",
+              "| --- | --- | --- | --- | --- | ---: | ---: | ---: |"]
+    h = pd.read_csv(D / f"{g}_heldout{suf}.csv.gz")
     h["gain"] = h.ld_refill - h.ld_water
     cells = []
     for t in ["forward", "band", "episode", "region"]:
@@ -47,9 +53,12 @@ L += ["", "## Reading", "",
       "- Piscivores: far fewer birds on refilled lakes, with the same sign in every fold. H1 allowed for fewer or "
       "no difference.",
       "- Large waders: H1 predicted more birds. The estimates point to fewer, and depend on the variant.",
-      "- Predictive gain is not settled. Forward and episode scores are dominated by extreme extrapolations "
-      "(gains of several units per row, in both directions). In the steadier band and region folds the piscivore "
-      "gain is small and its interval includes zero.",
+      "- Predictive gain: with trends removed, refill improves piscivore prediction in the forward and band folds "
+      "(intervals above zero), is borderline in the region folds and unclear in the episode folds. No other guild "
+      "gains consistently.",
+      "- Limits: removing the trends was decided after seeing the first scores, and it only partly fixed the "
+      "instability. A few hundred rows per guild at most still have extreme scores. A predictive gain is also not "
+      "proof of memory, because refill can stand in for mismeasured current water.",
       "- Satellite error alone produces a sizeable piscivore deficit in simulations, so the ratios above overstate "
       "the effect. See null_refill_037.md."]
 (ROOT / "docs/refill_check_035.md").write_text("\n".join(L) + "\n")

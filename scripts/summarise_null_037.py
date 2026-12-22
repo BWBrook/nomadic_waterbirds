@@ -17,8 +17,12 @@ for lv in ("base", "harsh"):
     L.append(f"| {lv} | {len(r)} of {n} | {r.refill_years.median():.0f} | {np.exp(r.est.mean()):.2f} | "
              f"{np.exp(r.est.min()):.2f}-{np.exp(r.est.max()):.2f} | {(r.est <= obs.est).sum()} |")
 b = pd.read_csv(ROOT / "artifacts/null_037/null_base.csv"); b = b[b.ok]
+harsh = pd.read_csv(ROOT / "artifacts/null_037/null_harsh.csv"); harsh = harsh[harsh.ok]
 L += ["", f"Removing the mean base-level artefact on the log scale leaves a ratio of about {np.exp(obs.est - b.est.mean()):.2f}. "
-      "This is a rough guide, not an estimate: it assumes the error model is right and that artefact and effect add.", "",
+      "This is a rough guide, not an estimate: it assumes the error model is right and that artefact and effect add. "
+      f"Using the 10th to 90th percentile of the simulated artefacts instead of their mean gives "
+      f"{np.exp(obs.est - b.est.quantile(.9)):.2f} to {np.exp(obs.est - b.est.quantile(.1)):.2f}, and the harsh level's mean gives "
+      f"{np.exp(obs.est - harsh.est.mean()):.2f}. None of these include sampling error in the observed ratio.", "",
       "The error levels are assumptions, not calibrated to a known truth. The harsh level loses over half the real "
       "number of refill years and many of its fits are unstable, so it is a stress test, not a likely case.", "",
       "## Piscivores by species", "", "| Species | Count ratio, refilled / sustained (95% CI) | Lake-years seen: refilled | Sustained |",
