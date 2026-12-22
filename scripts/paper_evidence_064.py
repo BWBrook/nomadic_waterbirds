@@ -61,5 +61,5 @@ for g in ("Pi", "Du"):
 for s in ("birdata", "ebird"):
     m = pd.read_csv(A / f"cs_043/test_{s}_primary.csv").iloc[0]
     add(f"step4_{s}_odds_ratio", "Fish-eaters", *[round(float(np.exp(q)), 4) for q in (m.est, m.est - 1.96 * m.se, m.est + 1.96 * m.se)], n_refilled=m.surveys_refilled, n_comparison=m.surveys_sustained)
-d = pd.DataFrame(R); d.to_csv(ROOT / "manuscript/evidence/results.csv", index=False)
+d = pd.DataFrame(R); d.to_csv(ROOT / "manuscript/evidence/results_draft2.csv", index=False)
 print(d[~d["item"].str.contains("check|bootstrap|band_year")].drop(columns="note").to_string(index=False))
