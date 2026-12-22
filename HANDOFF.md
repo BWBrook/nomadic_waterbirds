@@ -22,8 +22,9 @@ Updated: 2026-12-21
 > that were dry a year earlier (`docs/aerial_history_040.md`). Ducks show no
 > clear effect. The result holds within lakes but was not confirmed by citizen
 > science (`docs/cs_replication_044.md`). Regional scarcity (H4) shows no clear
-> interaction (`docs/regional_context_042.md`). Not done: observer-error test of
-> the aerial result, breeding module, reference checks, manuscript. Run
+> interaction (`docs/regional_context_042.md`). Observer error does not
+> explain it (`docs/observer_error_047.md`), and it looks confined to the first
+> year (`docs/recovery_049.md`). Not done: breeding module, manuscript. Run
 > model fits with one thread each (`OMP_NUM_THREADS=1`).
 
 This is the restart note for a fresh agent working directly in

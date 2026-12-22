@@ -34,7 +34,10 @@ waterbirds project.
   the frozen Birdata and EOD download.
 - [observer_error_047.md](observer_error_047.md): observer error does not explain
   the aerial piscivore deficit.
-- [recovery_049.md](recovery_049.md): do piscivores return gradually? Plan first.
+- [recovery_049.md](recovery_049.md): do piscivores return gradually? Plan, then
+  result: low in year 1, near normal from year 2.
+- [reference_check_050.md](reference_check_050.md): which suggested references
+  exist. None read in full yet.
 - [cs_replication_044.md](cs_replication_044.md): result of that plan. Birdata
   inconclusive, eBird fails to replicate; also the within-lake check.
 - [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed
