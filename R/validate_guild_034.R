@@ -20,7 +20,10 @@
 # where whole units or many years are held out.
 #
 # Output: artifacts/validation_034/<guild>_scores.csv (one row per fold x model)
-# and <guild>_anomaly.csv.
+# and <guild>_preds.parquet (one row per held-out row x model, with its log
+# score), summarised by scripts/summarise_validation_034.py. Summed log scores
+# are dominated by a few huge flocks, so the summary uses paired, unit-level
+# comparisons rather than raw sums.
 
 suppressPackageStartupMessages({ library(glmmTMB); library(data.table); library(arrow); library(parallel) })
 args <- commandArgs(trailingOnly = TRUE)
@@ -34,6 +37,8 @@ prep_end <- grep("^res <- list\\(\\)", src) - 1
 commandArgs <- function(trailingOnly = TRUE) c(guild_sel)
 eval(parse(text = src[1:prep_end]))
 rm(commandArgs)
+out_dir <- "artifacts/validation_034"  # the fitting script's preamble sets its own out_dir
+fold_dir <- file.path(out_dir, "folds"); dir.create(fold_dir, showWarnings = FALSE, recursive = TRUE)
 
 # fold definitions -----------------------------------------------------------
 yr_reg <- d[, .(regw = mean(reg250)), by = year]
@@ -56,6 +61,9 @@ folds <- c(
 nb_logdens <- function(y, mu, theta) dnbinom(y, size = theta, mu = mu, log = TRUE)
 
 run_fold <- function(f) {
+  # resume: each finished fold is saved and reused on rerun
+  cache <- file.path(fold_dir, sprintf("%s_%s.rds", guild_sel, f$id))
+  if (file.exists(cache)) return(readRDS(cache))
   tr <- d[f$train]; te <- d[f$test]
   # keep only test species/classes/regions seen in training
   te <- te[species %in% tr$species & wetland_class %in% tr$wetland_class & trend_region %in% tr$trend_region]
@@ -70,18 +78,19 @@ run_fold <- function(f) {
     ld <- nb_logdens(te$count, mu, th)
     out[[m]] <- data.table(guild = guild_sel, fold_type = f$type, fold = f$id, model = m, n = nrow(te),
                            logscore = sum(ld), converged = fit$fit$convergence == 0)
-    preds[[m]] <- data.table(te[, .(uid, species, year, count)], model = m, mu = mu)
+    preds[[m]] <- data.table(te[, .(uid, species, year, count)], model = m, mu = mu, theta = th, ld = ld,
+                             fold_type = f$type, fold_id = f$id)
   }
-  list(scores = rbindlist(out), preds = rbindlist(preds))
+  r <- list(scores = rbindlist(out), preds = rbindlist(preds))
+  saveRDS(r, cache)
+  r
 }
 
 res <- mclapply(folds, run_fold, mc.cores = cores)
 res <- res[!vapply(res, is.null, logical(1))]
 scores <- rbindlist(lapply(res, `[[`, "scores"))
 fwrite(scores, file.path(out_dir, sprintf("%s_scores.csv", guild_sel)))
-preds <- rbindlist(lapply(seq_along(res), function(i) res[[i]]$preds[, fold := i]))
-anom <- preds[, if (.N >= 4 && sd(count) > 0) .(rho = suppressWarnings(cor(mu, count, method = "spearman"))),
-              by = .(model, fold, uid, species)]
-fwrite(anom[, .(mean_rho = mean(rho, na.rm = TRUE), n = .N), by = model][, guild := guild_sel],
-       file.path(out_dir, sprintf("%s_anomaly.csv", guild_sel)))
+preds <- rbindlist(lapply(res, `[[`, "preds"))
+preds[, guild := guild_sel]
+write_parquet(preds, file.path(out_dir, sprintf("%s_preds.parquet", guild_sel)))
 print(scores[, .(logscore = sum(logscore)), by = .(fold_type, model)])

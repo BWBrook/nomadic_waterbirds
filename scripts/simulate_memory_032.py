@@ -110,6 +110,8 @@ def main() -> None:
         seen = build(series, vegetated, rng, degrade_it=True).set_index(["unit_id", "year"])
         a_u = pd.Series(rng.normal(1.5, 1.0, len(series)), index=list(series))
         for name, beta in SCEN.items():
+            if _os.environ.get("SIM_SCEN") and name not in _os.environ["SIM_SCEN"].split(","):
+                continue
             t = truth.copy()
             eta = a_u.reindex(t.index.get_level_values(0)).values.copy()
             for k, b in beta.items():
@@ -139,6 +141,9 @@ def main() -> None:
         if rep % 10 == 0:
             print(f"rep {rep}", flush=True)
     r = pd.DataFrame(results)
+    raw = _os.environ.get("SIM_RAW")
+    if raw:
+        r.to_csv(ROOT / raw, index=False)
     tab = r.groupby(["scenario", "term"]).agg(reject=("p", lambda p: (p < 0.05).mean()),
                                                mean_est=("est", "mean"), n=("n", "median")).reset_index()
     true = {(s, k): v for s, b in SCEN.items() for k, v in b.items() if not k.startswith("_")}
