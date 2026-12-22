@@ -34,6 +34,8 @@ waterbirds project.
   the frozen Birdata and EOD download.
 - [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
   observers' own water history, with no satellite history. Main result so far.
+- [regional_context_042.md](regional_context_042.md): regional water scarcity and
+  the local response (preliminary).
 - [null_refill_037.md](null_refill_037.md), [error_level_039.md](error_level_039.md):
   how much of the satellite-based effect error alone could create.
 - [refill_check_035.md](refill_check_035.md): refill effect at matched current
