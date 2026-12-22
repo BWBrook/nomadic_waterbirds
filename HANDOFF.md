@@ -20,8 +20,10 @@ Updated: 2026-12-21
 > **2026-12-22 state.** The design is `docs/analysis_design_031.md`. First
 > result: at similar current water, piscivores are about 70% fewer on lakes
 > that were dry a year earlier (`docs/aerial_history_040.md`). Ducks show no
-> clear effect. Not done: citizen-science transfer test, regional scarcity
-> (H4) at matched water, breeding module, reference checks, manuscript. Run
+> clear effect. The result holds within lakes but was not confirmed by citizen
+> science (`docs/cs_replication_044.md`). Regional scarcity (H4) shows no clear
+> interaction (`docs/regional_context_042.md`). Not done: observer-error test of
+> the aerial result, breeding module, reference checks, manuscript. Run
 > model fits with one thread each (`OMP_NUM_THREADS=1`).
 
 This is the restart note for a fresh agent working directly in

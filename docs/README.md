@@ -32,6 +32,8 @@ waterbirds project.
   003 public metadata and product-access checks.
 - [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
   the frozen Birdata and EOD download.
+- [cs_replication_044.md](cs_replication_044.md): result of that plan. Birdata
+  inconclusive, eBird fails to replicate; also the within-lake check.
 - [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed
   before outcomes were seen.
 - [aerial_history_040.md](aerial_history_040.md): refill effect using the aerial
