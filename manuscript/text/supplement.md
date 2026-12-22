@@ -116,6 +116,8 @@ New wetlands, split by whether the site could be matched to a mapped waterbody:
 | Unmapped, within 25 points | [18]{.C38} | [0.41]{.C40} ([0.13]{.C40}–[2.29]{.C40}) | [0.57]{.C40} ([0.05]{.C40}–[6.33]{.C40}) |
 | Unmapped, within 10 points | [10]{.C38} | [0.60]{.C40} ([0.11]{.C40}–[3.20]{.C40}) | [0.26]{.C40} ([0.21]{.C40}–[0.33]{.C40}) |
 
+The unmapped samples are too small for these intervals to be reliable. For ducks within 10 points, the interval leaves out 1 although the test itself gave p = [0.08]{.C40}.
+
 Matching width:
 
 | Current water matched | Wetlands | Fish-eaters | Large waders |

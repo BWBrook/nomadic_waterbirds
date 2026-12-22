@@ -42,7 +42,7 @@ Floods refill many wetlands at once, so visits in the same region and year are n
 
 ### 2.4 What was and was not fixed in advance
 
-Three comparisons of refilled and other wetlands had rules fixed in advance: the volunteer surveys, a clean re-test and a test on new wetlands (steps 4, 6 and 7 of Table 1). So did a test of recovery over time, since withdrawn with the model it used. The estimates in Sections 3.1 to 3.3 did not. They repeat step 7 after correcting faults that independent reviews had found, so the earlier result was known. The list of final estimates was committed before they were computed, and all of them are in the supplement. They should be read as a corrected description and not as a fresh test.
+Three comparisons of refilled and other wetlands had rules fixed in advance: the volunteer surveys, a clean re-test and a test on new wetlands (steps 4, 6 and 7 of Table 1). So did a test of recovery over time, since withdrawn with the model it used. The estimates in Sections 3.1 to 3.3 did not. They repeat step 7 after correcting faults that independent reviews had found, so the earlier result was known. The list of final estimates was committed before they were computed, apart from two small additions noted in Supplement S1, and all of them are in the supplement. They should be read as a corrected description and not as a fresh test.
 
 ## 3. Results
 

@@ -24,7 +24,7 @@ Then we compared only visits with very similar water levels. The gap shrank to [
 
 <div id="figures"></div>
 
-![Points left of the dark line mean a lower count index after a dry October. Bars show the plausible range. The more closely we matched the water, the less there was to see, and nothing was left once either of two single years was removed.](../figures/fig_brief.png){#fig-brief width=88%}
+![Points left of the dark line mean a lower count index after a dry October. Bars show the plausible range. With water matched more closely there was less to see, and nothing was left once either of two single years was removed.](../figures/fig_brief.png){#fig-brief width=88%}
 
 ## Why we are not sure
 
