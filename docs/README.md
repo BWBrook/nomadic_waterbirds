@@ -32,6 +32,9 @@ waterbirds project.
   003 public metadata and product-access checks.
 - [bird_intake_profile_028.md](bird_intake_profile_028.md): first profile of
   the frozen Birdata and EOD download.
+- [observer_error_047.md](observer_error_047.md): observer error does not explain
+  the aerial piscivore deficit.
+- [recovery_049.md](recovery_049.md): do piscivores return gradually? Plan first.
 - [cs_replication_044.md](cs_replication_044.md): result of that plan. Birdata
   inconclusive, eBird fails to replicate; also the within-lake check.
 - [prespec_cs_043.md](prespec_cs_043.md): citizen-science replication plan, fixed

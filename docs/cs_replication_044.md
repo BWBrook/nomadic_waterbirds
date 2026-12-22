@@ -41,7 +41,7 @@ No refill effect is built in, so any deficit is an artefact.
 | eBird | base | 0.81 | 0.68 |
 | eBird | noise | 0.76 | 0.62 |
 
-`none` adds no error and should give about 1. It gives less because lasting differences between lakes also feed the refill term: lakes that often dry out are poorer for piscivores in every year.
+`none` adds no error and should give about 1. A likely reason it gives less is that lasting differences between lakes also feed the refill term: lakes that often dry out are poorer for piscivores in every year.
 
 ## Each lake compared with itself (not pre-specified)
 

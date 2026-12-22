@@ -41,8 +41,8 @@ L += ["", "## Simulated satellite error", "", "No refill effect is built in, so 
       "| Dataset | Error level | Mean OR | 5th percentile |", "| --- | --- | ---: | ---: |"]
 for (s, l), g in n[n.ok].groupby(["source", "level"]):
     L.append(f"| {NAME[s]} | {l} | {x(g.est.mean()):.2f} | {x(g.est.quantile(.05)):.2f} |")
-L += ["", "`none` adds no error and should give about 1. It gives less because lasting differences between lakes also feed the refill "
-      "term: lakes that often dry out are poorer for piscivores in every year.", "", "## Each lake compared with itself (not pre-specified)", "",
+L += ["", "`none` adds no error and should give about 1. A likely reason it gives less is that lasting differences between "
+      "lakes also feed the refill term: lakes that often dry out are poorer for piscivores in every year.", "", "## Each lake compared with itself (not pre-specified)", "",
       "Added after the `none` result. Each lake's share of refilled visits and mean current water enter separately. Aerial values are count "
       "ratios; the others are odds ratios.", "", "| Dataset | Guild | Lakes used | Lakes seen in both states | Within-lake ratio (95% CI) |", "| --- | --- | --- | ---: | --- |"]
 for r in w.sort_values(["guild", "source", "lakes"], ascending=[False, True, True]).itertuples():
