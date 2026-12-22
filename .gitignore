@@ -41,3 +41,5 @@ credentials/
 # living-paper build outputs (PDFs are tracked)
 manuscript/build/*.docx
 manuscript/build/*_build_manifest.json
+manuscript/build/*.docx
+manuscript/build/*_manifest.json

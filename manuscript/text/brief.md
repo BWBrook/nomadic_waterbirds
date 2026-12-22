@@ -1,5 +1,9 @@
 # After a lake refills, fish-eating birds are slow to show up
 
+> **Under major revision. Do not cite.** Two independent reviews (`docs/reviews/draft_054_*.md`) found that the headline
+> estimate is overstated: the survey only began recording dry lakes in 2008, water levels were not matched closely enough, and the
+> model leans towards finding a drop. The size of the effect, and whether it is limited to fish-eating birds, are being re-estimated.
+
 **A two-page summary.** Barry W. Brook, University of Tasmania, with AI systems named below. Draft of 22 December 2026. Not peer reviewed.
 
 ## The question
